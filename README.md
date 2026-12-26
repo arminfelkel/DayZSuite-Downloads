@@ -6,14 +6,16 @@ DayZ Suite is an independent community tool with Retexture Studio, Item Configur
 
 ## Windows downloads
 
-- [Latest published Windows portable release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/latest)
+- [DayZ Suite 0.9.9.9.87 Alpha — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.87-alpha)
+- [Download the portable Windows ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v0.9.9.9.87-alpha/DayZSuite-0.9.9.9.87-Windows-x64.zip)
+- [Release manifest and checksum](RELEASE_MANIFEST_0.9.9.9.87.md)
 - [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases)
 
-The last published Windows release is .40. Windows .85 is undergoing CI verification. Older releases have different interfaces.
+The latest published Windows alpha is .87. Native Windows tests and the portable runtime audit passed; physical Windows GUI/GPU and DayZ testing remain required. Older releases have different interfaces.
 
 ## Manuals and user guides
 
-Current documentation describes .85. For earlier versions, consult the documentation included in the matching release or repository history.
+The online documentation below describes .85. For .87, consult the matching manuals and guides included in the portable ZIP.
 
 | Language | Quick guide | User manual |
 |---|---|---|
@@ -26,6 +28,6 @@ Current documentation describes .85. For earlier versions, consult the documenta
 
 [Windows installation guide](Manuals/WINDOWS_USER_GUIDE.md)
 
-Extract the complete portable ZIP and start the bundled launcher. Keep the executable, DLLs, Qt plugins, Python runtime and helpers together. Back up projects and test exports in DayZ.
+Extract the complete portable ZIP and start `Run-DayZSuite.cmd`. Keep the executable, DLLs, Qt plugins, Python runtime and helpers together. Back up projects and test exports in DayZ.
 
 DayZ is a trademark of Bohemia Interactive a.s. DayZ Suite is independent, unofficial and freeware. Only use authorized assets. Third-party components retain their own licenses.
