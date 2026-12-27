@@ -1,35 +1,120 @@
-# DayZ Suite — 使用者指南與手冊
-**0.9.9.9.85 Alpha · 2026 年 12 月 26 日。** 獨立非官方社群工具。Windows .85 需要獨立編譯與驗證。
+# DayZ Suite — 使用者手冊
 
-## 快速開始
-- 在 Home 點選 Rescan，掃描已安裝的 DayZ 和 Workshop 模組。只使用獲得授權的素材。在 Linux/Bazzite 解壓縮原始碼、進入 dayz-dev distrobox，執行下方編譯指令。
-- 在上方切換 Retexture Studio、Item Studio 或 Vehicle Studio。資源庫共用；工作室工具在右側面板，可浮動或停駐。
-- Collection Wizard → Mod setup（模組設定）：新增或開啟 .dzcollection，設定模組識別碼、名稱、作者、版本、類別名稱前綴、匯出位置與效能設定。儲存專案。
-- Collections（套裝）：選擇 Retexture、Item configuration 或 Vehicles，匯入已儲存的套裝或選取組合，使用右側對應工具。
-- Export settings（匯出設定）集中所有匯出、經濟、載具、發佈與簽章選項。Review & export（檢查與匯出）修正警告、確認匯出已儲存版本，再匯出模組。務必在遊戲內測試。
+**1.0.0 RC3（已提供）· RC4 預覽 · 2026 年 12 月 27 日**
 
-## Retexture Studio
-選擇模型、原始類別與材質插槽，匯入圖樣或顏色，調整比例、旋轉、不透明度及細節。使用遮罩保護拉鍊、背帶等元件。Collections → Retexture → Tools 複製組合，於 Set settings 更換圖樣並以 Add / save variant 儲存。Gameplay 調整支援的遊戲屬性。Configure in Item Studio 將外觀連結至已驗證的生成類別。
+RC3 為目前公開的 Windows 下載版本；RC4 仍在驗證，尚未發佈。保留英文介面名稱以便在不同語言中找到功能。以下皆為真實截圖，部分來自較早的版本；僅 RC4 提供的功能以文字說明。
 
-## Item Studio
-選擇容器與相容物品。在 Edit slots → New slot / icon 選擇單一物品、相容群組或原生插槽。群組包含藥錠、藥瓶、注射筆、血袋與生理食鹽水袋、繃帶。模組物品必須先掃描並驗證類別；原生插槽可接受宣告相同插槽 ID 的物品。設定數量、標籤及圖示並儲存。
-如需套用至所有 Mountain 背包或 Cargo 長褲，選擇 Entire item family 並確認類別清單。Family settings → Apply all inventory settings to family 將插槽及尺寸套用至已驗證的原版和重製外觀。確認受影響類別數。Fill missing icons 提供已安裝的圖示建議，不覆寫已選圖示。
+## 1. 安裝及啟動
 
-## Vehicle Studio
-選擇載具與車身面板，解析來源類別，套用顏色、材質、遮罩及貼花。在 Review / export preview 比較草稿與驗證結果及共用 UV。已驗證 PBO 仍可能略過不相容的表面或貼花；請閱讀報告。
+Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行 `Run-DayZSuite.cmd`。EXE、DLL、Qt 外掛、Python 執行環境與輔助程式須放在一起。勿直接從 ZIP 執行。參閱 [Windows 安裝](WINDOWS_USER_GUIDE_ZH_TW.md)。Linux/Bazzite：在已設定的 `dayz-dev` distrobox 編譯對應原始碼，Windows ZIP 並非 Linux 版本。僅使用有權修改的遊戲及模組資產。
 
-## 匯出
-Export settings 可選擇描述、類別清單、相依項目、types.xml、詳細資訊、拼貼、備份、PBO 原始檔、PNG、經濟設定、載具配件、Workshop ZIP、版本與簽章。Collection names and PBO filenames 可分別修改套裝與 PBO 檔名。預設 inventory.pbo 不會改變內部附加元件識別碼及類別名稱。
+**Home** 提供三個工作室：左側資產庫、中央工作區、右側屬性／工具、下方資源庫。Settings 設定語言和主題；拖曳工具或用 `…` → Customize toolbar 自訂工具列。Export Mod 保持容易操作。由工具列開啟及儲存專案。
 
+![首頁三個工作室](screenshots/home-studios.jpg)
+
+## 2. 建立主專案及集合
+
+**Collection Wizard → Mod setup → New unified project**：設定模組識別碼、顯示名稱、作者、版本、描述、類別前綴、匯出位置及效能設定。儲存 `.dzcollection`，Save as 另存副本。保留舊專案備份。
+
+**Collections** 順序：**Retexture → Zombies → Animals → Item configuration → Vehicles**。使用 Add asset、Import saved collections、Edit in Studio 及 Configure in Item Studio。展開集合及變體後選取物品；右側 Equipment/Models、Set settings、Gameplay、Tools 依類別變化。右鍵點變體標題：New variant、Rename variant、Duplicate variant；右鍵點物品：Move to new variant / Move to variant。Ctrl/Shift 多選，當前精靈可復原移動／移除。重新命名及移動保留既有類別識別，複製才建立新變體。物品欄群組整理類別，不複製網格。移除前確認相依連結。
+
+![集合類別及工具](screenshots/collection-categories.jpg)
+
+![變體右鍵選單（較早截圖）](screenshots/variant-context.jpg)
+
+## 3. 材質重製、資產及遮罩
+
+**Rescan** 掃描已安裝的 DayZ 和 Workshop PBO；依來源、類別、類型及能力篩選，支援檔名、類別、父類別或本地化顯示名稱 (Assault Backpack / `boulder_m53`)。搜尋結果不代表已驗證可匯出。選取原始類別／來源變體及正確的可編輯色彩材質插槽。地面、男性、女性模型可能使用不同 UV 圖集。
+
+**Artwork / import** 匯入圖案、材質或純色；**Pattern / adjustments** 設定智慧重製／替換、平鋪／配合、大小、旋轉、替換強度。**Colour / details / graphics / masks** 保護拉鍊、皮帶、護膝及束帶。檢查 UV、3D、原色、法線／環境材質與輸出。Patterns、Textures、Masks、Decals、Materials、Icons 支援圖檔匯入、資料夾及搜尋。勿修改遊戲原始檔案。
+
+![資源庫標籤](screenshots/resource-tabs.jpg)
+
+![G3 褲子的圖案與替換強度](screenshots/g3-material-adjustments.jpg)
+
+## 4. 貼花及一次建立 50 個布章
+
+在正確 UV 插槽開啟 **Decals / graphics → Edit decal layers…**。新增透明圖像、選取圖層，於 UV 或 Place on 3D model 定位。拖曳控制點或調整座標、標誌大小、旋轉、不透明度、磨損。Flip artwork horizontally/vertically 翻轉圖案；Flip UV position X 則移動位置。RC3 的 **Fit decal** 位於圖層清單下方或右鍵選單，將所選圖層置中並保持比例及旋轉來配合 UV 畫布。Fit artwork 是底圖功能。方形畫布的方形布章可以 100%；非圓形圖案可能需留邊及純色底。透明區域顯示底圖，Fit decal 不會偵測圓形 UV 島。共用／鏡像 UV 可能重複圖案；檢查雙面、PAA 及遊戲。
+
+![圖層位置及大小控制（Fit decal 新增前截圖）](screenshots/decal-layer-controls.jpg)
+
+**批次替換貼花 (RC3)：**
+
+1. 建立布章範本，將已定位的貼花圖層命名並儲存套裝。
+2. Collection Wizard → Retexture：右鍵點父變體（非模型）→ **Duplicate variant…**，或 Tools → Duplicate selected set。
+3. 在目標圖層選 **Replace logo (multiple variants)**。Keep existing base 自動選定並鎖定；Replace base from resource library 是替換底圖而非批次貼花。
+4. Choose artwork → Decals → All folders。Ctrl 點選個別、Shift 選範圍、Ctrl+A 全選目前的資源清單／篩選結果。確認選取及選用的名稱前綴，例如 `Patch_`。每張圖建立一個變體；名稱碰撞會略過並回報，保留原範本。
+5. 儲存。位置、大小、旋轉、翻轉、其他圖層、遮罩、遊戲設定及已驗證連結物品欄規則會保留。每批限單一套裝的一個具名圖層；不同形狀需檢查。
+
+![多選貼花](screenshots/batch-decal-selection.jpg)
+
+## 5. 感染者、動物及遊戲設定
+
+在 Retexture 以 Infected 或 Animals 類別編輯生物，在集合精靈的專屬標籤管理。Move to dedicated creature collection 可移動舊的純生物套裝，會驗證模型類型。衣物／裝備 Gameplay 支援已確認的耐久、保暖及容量。生物的傷害、偵測／攻擊及行為取決於來源類別；僅儲存的偏好不保證匯出。確認支援的參數。預設 PBO：`zombies.pbo`、`animals.pbo`。
+
+![裝備遊戲設定及 Apply to all（較早截圖）](screenshots/gameplay-gear-settings.jpg)
+
+## 6. Item Configuration Studio
+
+選擇已驗證的主物品或由已儲存外觀 Configure in Item Studio。連結生成的外觀類別而非無意建立另一獨立物品欄類別。**Edit slots → New slot / icon**：相容物品、群組或原生插槽，以及後綴、數量、標籤、圖示、內部插槽。編輯容量／物品大小及插槽順序。Fill missing icons 推薦圖示，保留明確指定的圖示。Apply settings to 可選物品、連結外觀或完整已驗證系列（可能在生成模組中修改原色類別）。已連結的容量由 Item Studio 管理；移動時保留連結。沒有已驗證原生代理模型時，自訂 3D 位置僅供預覽。以 Apply/Done 或 Back 完成子表單。
+
+![插槽設計及圖示（較早截圖）](screenshots/inventory-slots.jpg)
+
+## 7. Vehicle Paint Studio
+
+開啟完整車輛，驗證車身、門、引擎蓋、面板、來源色彩及類別。Source → Resolve source classes / Panel diagnostics；Surfaces 選可塗裝面，Paint 塗色／圖案，Decals / masks 新增獨立圖層。輪胎上方的車身只要 UV 及隱藏選取可寫入，也可放標誌。保護玻璃、飾條、燈具。Review / export preview 比較原始、草稿及已驗證結果與共用 UV 範圍。確認共用圖集衝突；成功生成 PBO 仍可能略過未驗證項目。加入車輛集合並儲存。
+
+![車輛來源與面板預覽（較早截圖）](screenshots/vehicle-source-preview.jpg)
+
+## 8. 安全匯出
+
+**Mod setup** 預設 Compatibility — DXT5 及 Original resolution。Auto — DXT1 opaque / DXT5 alpha 只對完全不透明的最終像素採 DXT1。LZO 僅於縮小檔案時無損壓縮 mipmap；Maximum 2048 保護貼花及 Alpha；已驗證才共用完全相同材質；PBO 達 1.5 GiB 僅能安全分割時分割。Reuse unchanged encoded textures 使用有限本機快取，不跳過類別、UV、貼花驗證。低記憶體電腦選保守效能設定；估計值非保證。
+
+**Export settings**：類別/types/相依性、描述、細節、拼貼圖、備份、PBO 原始檔、編碼前 PNG、經濟、簽章、交付。In-game item names：原始本地化名稱或加上變體色彩；無法解析時繼承原名。短類別名可選，變更既有類別可能破壞伺服器持久化。PBO 別名不改變類別／插槽。`vehicle.pbo`、`inventory.pbo`、Extras 子資料夾 `ItemConfiguration`。
+
+儲存所有編輯及專案。**Review & export** 檢查警告／相依項目；Export Mod 不再逐模組要求例行確認。已驗證子集允許有報告的略過項目；如需完整匯出請關閉。檢查 `Addons`、`Extras/Validation_Summary.json`、`Release_Manifest.json`、`Export_Report*.txt` 及失敗報告。Workshop ZIP 不會自動發佈到 Steam。DayZ 內驗證相依性、地面／穿戴材質、損壞、文字、車身／門、容量／插槽／圖示、生物及重啟後持久化。
+
+![匯出選項（較早截圖）](screenshots/collection-export-991.jpg)
+
+## 9. RC4 預覽 — 尚未包含在 RC3 下載
+
+- Save project 儲存已驗證修改並保持編輯器。三個工作室的工具列或主選單 **Done editing** 儲存及釋放物品編輯，返回集合精靈。切換工作室、開啟精靈或匯出會先完成有效修改。未完成的物品欄表單、未定位貼花、未驗證來源、寫入失敗仍會阻止操作；使用 Apply/Done 或 Back、完成／取消定位、解決來源。獨立車輛草稿先加入集合或另存。
+- **G3：** 開啟確切男性 Altitude G3 變體，Model / texture slot 選 CombatPants 色彩槽，非 Belt。檢查 Replacement strength 及遮罩。RC4 使編輯器與匯出的已驗證來源／UV 別名一致，優先選褲子。之前明確儲存 0% 且確實想替換時設為 100%，儲存並 Done editing。保留皮帶和遮罩。重開專案、檢查報告及男女／地面模型、遊戲效果；不會自動覆蓋明確的 0%。
+- 多選回饋改善；RC3 貼花方向、PAA 與匯出核心保留。Windows 原生測試 57/57；Linux 編譯成功、56/57，一項緊湊按鈕測試未通過。仍需實機 GUI/GPU 與 DayZ 驗證；RC4 尚未發佈。
+
+## 10. 參考與疑難排解
+
+### 貼圖與材質
+
+在 UV 與 3D 檢視比較 Source 和 Output。Normal/Ambient 參考、工作室光照及輔助三角形清理僅用於預覽，不修改已安裝模型。確認來源類別、隱藏選取、圖集尺寸、插槽專用設定及遮罩。如果 T 恤穿著正確，但物品欄或地面顯示錯誤，檢查地面、男性、女性模型的色彩插槽，以及匯出的 hiddenSelectionsTextures。勿將圖集直接複製至不同 UV。若對應不明確（例如 Dingo Desert 車門），從實際安裝的模組解析來源類別，不可猜測選取或覆蓋玻璃。若只改變腰帶，請檢查 CombatPants 插槽。
+
+![圖樣控制（較早截圖）](screenshots/texture-adjustments.jpg)
+
+![細節與遮罩（較早截圖）](screenshots/texture-details.jpg)
+
+### 貼花
+
+區分圖案翻轉及 UV 位置翻轉。比較已儲存方向、PAA 前的 PNG、編碼貼圖與正確遊戲表面。共用 UV 島可能在另一面重複或鏡射圖案；獨立放置需有不同可寫 UV 範圍。遇到衝突，在 Vehicle Studio 檢視共用圖集，僅在預期重複時接受共用設計。不要刪除報告以掩蓋錯誤。若圖案適合畫布卻超出布章，縮小或調整中心；透明區域保留底色。
+
+### 物品欄及大型專案
+
+主物品接收相容附件。原生插槽依安裝的 CfgSlots 定義；專用插槽使用唯一名稱。每個內部插槽容納一件物品，避免重複後綴。急救包可使用已驗證的藥錠、注射筆、輸液袋及繃帶群組；保護盒可放修理用品。使用已驗證圖示。家族設定不一致時重新套用；整個家族可能包含原始色系的類別覆寫。刪除連結外觀前先處理物品欄規則。備份 .dzcollection、.dzitems、.dzvehiclecollection。數千筆資料時使用搜尋、篩選、節省記憶體的設定、限制快取及足夠磁碟空間；Workshop 更新後重新掃描。效能取決於硬體、貼圖尺寸及來源資料。
+
+### 發布前檢查
+
+比較拼貼及單獨照片與編碼結果。檢查類別、相依項目、types、遮罩、UV、缺失圖示及簽章。已驗證的部分匯出不等於完整模組。必要時使用本機可信工具簽章，不要分享私密金鑰。實際啟動 DayZ 與相依模組：檢查 RPT、地面/物品欄/穿著狀態、損傷、附件、動物、感染者、車輛板件、重啟後保存及經濟設定。保留上一個已測試版本。
+
+![合集預覽（較早截圖）](screenshots/collection-preview-993.jpg)
+
+### Linux / Bazzite
+
+若持有對應且獲授權的原始碼套件，請設定 C++20、CMake、Ninja、Qt 6（Widgets、OpenGL、SVG、SQL、Concurrent）、OpenCV 及 Python 3。在解壓後的目錄執行：
 
 ```bash
 distrobox enter dayz-dev
-cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
-cmake --build build --parallel 4
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
+cmake --build build --target DayZRetextureStudio --parallel 4
 ./build/DayZRetextureStudio
 ```
 
-## 參考與疑難排解
-匯出前儲存模組與主專案。Home 的 Close project 可選擇儲存、放棄修改或取消，不會刪除專案檔。繼續支援 .dzcollection、.dzitems 和 .dzvehiclecollection。主前綴留空會保留原有模組前綴；外觀由組合名稱區別。PBO 改名不會變更類別與插槽。
-若系列設定不同，從 Review & export 開啟警告，選擇代表性物品，重新套用所有設定並儲存。若缺少圖示，開啟指定插槽、選擇已安裝圖示。連結的物品配置需要有效生成類別；先解除連結再刪除外觀。自訂 3D 位置僅為預覽，不產生新網格。
-檢查類別、相依項目、Extras/Validation_Summary.json 與 Release_Manifest.json。模組失敗時不發佈，現有模組不覆寫。若使用已驗證的子集，須檢查略過內容。合併 cfgspawnabletypes.xml 草稿前先檢查。在遊戲內驗證物品欄、材質與損壞狀態。簽章在本機進行，請勿分享私密金鑰。
+低規格電腦可降低平行編譯數量。Windows 下載儲存庫未提供 Linux 執行檔。DayZ Suite 為獨立社群工具，非 Bohemia Interactive 官方產品。

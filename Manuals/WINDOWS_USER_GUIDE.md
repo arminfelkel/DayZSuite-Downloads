@@ -1,6 +1,22 @@
-# DayZ Suite — Windows portable user guide (0.9.9.9.85 Alpha)
-Download a completed Windows x64 portable ZIP from [DayZSuite-Downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases) only when the .85 build has passed. Older releases use a different interface. Extract the entire ZIP into a writable folder, then run DayZRetextureStudio.exe; keep the accompanying Qt plugins, DLLs and ODOL helper together. The executable retains its legacy name for compatibility. The CI portable package includes an embedded Python runtime; retain it beside the application. If using a separately built package, see its dependency audit for Python requirements.
+# DayZ Suite — Windows installation
 
-Choose Home → Rescan and locate installed DayZ and Workshop sources. Open the unified Collection Wizard. Set mod identity, import or edit collections in the right-hand tools, choose Export settings including PBO filename aliases, then Review & export. Save before export. Test the actual results in DayZ. See the six-language manuals in Manuals/ for studio-specific steps. Do not run from inside the ZIP. On a clean Windows 10/11 x64 system, smoke-test launch, 3D view, asset scan and PBO generation; compatibility with every GPU, Workshop mod and game version is not guaranteed.
+**1.0.0 RC3 · RC4 preview · 27 December 2026**
 
-Independent community tool; not affiliated with Bohemia Interactive. Only edit authorized content.
+RC3 is the available x64 portable Windows build. RC4 is not yet published; do not use an older alpha to follow the new steps.
+
+- [RC3 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc3)
+- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc3/DayZSuite-1.0.0-rc3-Windows-x64.zip)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc3/RC3-SHA256SUMS.txt)
+
+1. Download the complete ZIP and checksum from the release page. In PowerShell, compare its SHA-256 to the line in RC3-SHA256SUMS.txt. If it differs, download again.
+
+   ```powershell
+   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc3-Windows-x64.zip
+   ```
+
+2. Extract all files to a writable folder, e.g. Documents\DayZSuite-RC3. Start Run-DayZSuite.cmd in that folder, not inside the ZIP. Keep the executable, DLLs, Qt plugins, Python and helpers together. No installer or administrator account is normally needed. Do not overwrite your existing projects.
+3. If it does not start, check extraction, free space, security software quarantine and the launch diagnostics. Do not disable security protections; confirm the file is from the official download repository. Scan the locally installed DayZ and Workshop content. Back up projects, test your mod and keep the reports. Physical Windows GUI/GPU and DayZ validation remain required.
+
+![Home — DayZ Suite](screenshots/home-studios.jpg)
+
+[Guide](USER_GUIDE.md) · [Manual](USER_MANUAL.md)

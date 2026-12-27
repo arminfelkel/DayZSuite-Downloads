@@ -1,114 +1,120 @@
-# DayZ Suite — User guide and reference
+# DayZ Suite — User manual
 
-**Edition 0.9.9.9.85 Alpha · 26 December 2026.** This guide describes the Linux/Bazzite development source package. The last public Windows portable release is .40; its interface is different. No Windows .85 build or in-game verification is claimed.
+**1.0.0 RC3 (available) · RC4 preview · 27 December 2026**
 
-## Quick start
+RC3 is the current public Windows release. RC4 is under validation, not a download yet. English UI labels are shown so the steps also work with translated interfaces. Real screenshots below include earlier builds where the illustrated controls are still relevant; RC4-only controls are described in text, not simulated.
 
-1. Install the required Qt 6 Widgets/OpenGL/SVG/SQL/Concurrent, OpenCV, C++20 compiler, CMake, Ninja and Python 3 development/runtime dependencies in your build environment. Extract the complete `DayZSuite-0.9.9.9.85-alpha.zip` into a writable directory.
-2. On Bazzite use your configured `dayz-dev` distrobox. Build and run from the extracted source directory:
+## 1. Install and open
 
-   ```bash
-   distrobox enter dayz-dev
-   cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
-   cmake --build build --parallel 4
-   ./build/DayZRetextureStudio
-   ```
+On Windows, extract the complete x64 portable archive into a writable folder and run `Run-DayZSuite.cmd`. Keep the EXE, DLLs, Qt plugins, Python runtime and helpers together. Do not run inside the ZIP. See [Windows installation](WINDOWS_USER_GUIDE.md). On Linux/Bazzite, build the matching source release in your configured `dayz-dev` distrobox; the Windows ZIP is not a Linux build. Use only game and mod assets you are authorized to edit.
 
-   On a smaller machine reduce the parallel build count. The source ZIP is not an executable distribution.
-3. Start on **Home**. Use **Rescan** to discover installed DayZ and Workshop archives; add an asset folder if required. Only use game/mod material you are authorized to edit. Choose Retexture Studio, Item Studio or Vehicle Studio from the upper tabs. The left Asset Library and bottom Resource Library are shared; properties and wizard tools live in the right-hand dock.
-4. Open **Collection Wizard → Mod setup**. Create or open a unified `.dzcollection`, enter mod identifier, display name, author, version, description, master classname prefix and export destination. Choose a performance profile suitable for your RAM. Use **Save project** to save the unified file, and **Save as…** for a separate copy.
-5. Under **Collections**, choose **Retexture**, **Item configuration** or **Vehicles**, add/import a saved collection or select an existing entry. The right-hand **Collection Wizard Tools** change with the selected studio. Do not confuse a complete set with one item in it.
-6. Complete the collection tools, save each editor's changes and save the master project. Under **Export settings**, choose the output files and delivery options. Under **Review & export**, resolve warnings, acknowledge saved-revision export and click **Export Mod**. Inspect the actual report and test the mod in DayZ.
+Start at **Home**. Three studios share the left Asset Library, central workspace, right properties/tools and lower Resource Library. Use Settings for language/theme; use `…` → Customize toolbar or drag commands to reorganize the adaptive toolbar. Export Mod stays prominent. Open or save your project using the toolbar.
 
-## Retexture Studio
+![Home — three studios](screenshots/home-studios.jpg)
 
-- Find a P3D by source, category and capability; the model may have several original colour variants and texture slots. A visible preview alone does not establish a valid class override.
-- Choose the actual original texture slot and colour reference. Import a pattern, texture or solid colour as artwork; use smart retexture to preserve UV details, or full replacement deliberately. Adjust scale, rotation, offsets, opacity, brightness, contrast and detail. Keep normal/ambient maps and functional textures where needed.
-- Use component masks to protect zippers, straps, buckles, kneepads or other details. Edit masks on the UV or 3D view, use brush or polygon selection, inspect protected pixels, apply recolour to masked components and save. Use undo or cancel to recover a draft.
-- To create another camouflage set from an existing one: **Collections → Retexture → select set → right Tools → Duplicate selected set…**. Name it, choose **Set settings → Choose / replace artwork…**, review its equipment/UV masks, select the desired texture and **Add / save variant**. Save the master project. **Gameplay** controls the selected set's supported item settings.
-- To configure a retextured item, select its saved appearance and choose **Configure in Item Studio**. It must link to the same verified generated classname; do not make an unrelated second class by accident.
+## 2. Create the master collection
 
-## Item Studio
+**Collection Wizard → Mod setup → New unified project**: choose mod identifier, display name, author, version, description, classname prefix, export destination and performance profile. Save the `.dzcollection` in a writable location. Use Save as for a backup. Open old collections and keep the original backup before conversion.
 
-- Select the original class/model in the shared Asset Library, or link a saved Retexture appearance. Verify the source and use **Link retextured item** when the matching generated appearance is available. **Create inventory-only variant…** produces a different inherited item in its original colour; pending recolour plans do not bypass export verification.
-- At **Edit slots… → New slot / icon**, choose a single compatible item, a compatibility group or an installed native slot. Enter a slot suffix, inventory label and count. Choose **Internal inventory slot** for a container slot. Add slots, review the proposed inventory, and save. Distinct new slots get unique IDs; use the Slots tab to edit existing ones.
-- One-click groups include pills/tablets and bottles, injection pens, blood/saline bags, bandages, and tools. Installed Workshop items are candidates only after their server source/configuration is available and verified. Native slots can already accept a modded item that declares the matching inventory slot (for example, knife sheath or tool slots). Review the actual compatible class list, not just its group name.
-- Set **Apply settings to** to the selected item, linked retextures or the entire verified family. The last option includes original installed colour siblings and linked appearances. **Family settings → Apply all inventory settings to family…** copies slots, compatibility, icons and dimensions from the chosen representative after confirmation. Check the affected class count.
-- From the **Slots** tab use **Fill missing icons…** to review decoded installed icon suggestions. Existing explicit icons stay unchanged. Manually assign any unresolved icon by browsing the installed icons, then save both the module and unified project.
+In **Collections**, the order is **Retexture → Zombies → Animals → Item configuration → Vehicles**. Use Add asset, Import saved collections, Edit in Studio and Configure in Item Studio. Expand the collection and variant to select an actual item. The right dock provides Equipment/Models, Set settings, Gameplay and Tools appropriate to the selected category. Right-click the parent variant for New variant, Rename variant or Duplicate variant; right-click the item for Move to new variant / Move to variant. Ctrl/Shift selects multiple rows; undo moves/removals in the current wizard. Renaming/moving preserves existing generated identities; duplication makes new variants. Inventory-only groups organize classes rather than duplicating meshes or appearance classes. Remove only selected items and inspect dependencies.
 
-## Vehicle Studio
+![Collection categories and tools](screenshots/collection-categories.jpg)
 
-- Choose the source model and open the vehicle or its collection. Verify the chassis and detachable panels; use **Resolve source classes…** and diagnostics for unclear sources. Select **Select exterior / chassis** only for identified paintable geometry.
-- Paint surfaces with colour or UV artwork and protect details with masks. Apply decals to the intended surface and verify orientation and scale. Factory overlays, glass, lights and other functional sections should remain original unless the mapping is independently verified.
-- Open **Review / export preview…**. Compare **Final export preview**, **Painted draft (all edits)**, **Original model**, masks and **Shared UV coverage**. Resolve a shared hidden selection using common verified paint/decal layers or **Transfer overlay artwork…** to a verified writable surface, with explicit review. A possible shared-selection warning is not proof of a conflict.
-- Save the design to its collection, then export from the master wizard. A partial verified vehicle may include base paint while an incompatible decal remains omitted; inspect the per-surface report. Do not treat the presence of a vehicle PBO as proof that every surface was included.
+![Variant context menu — earlier capture](screenshots/variant-context.jpg)
 
-## Export and verification
+## 3. Retexture: assets, materials and masks
 
-- **Export settings** is the single menu for mod descriptions, classnames/dependencies/types.xml, item/vehicle details, collages, project backup, unpacked PBO source, final pre-PAA PNGs, combined types, vehicle verified-only policy, economy usage, optional attachment/spawnable drafts, Workshop ZIP, versioned delivery folder, server addon list and optional signing. Review details only when needed.
-- The table **Collection names and PBO filenames** allows independent names. Double-click the collection title or PBO filename to rename it; the Item configuration default is `inventory.pbo`. Existing custom aliases are retained. Internal addon IDs, slot IDs, references and classname prefix strategy do not change when a PBO filename changes.
-- In **Review & export**, check readable modules, saved host counts, missing/default icons and vehicle review hints. Double-click an actionable warning to open its host/slot or vehicle surface. After making changes, save again. Family coverage is finally verified against installed source classes at export.
-- Select the saved-revision acknowledgement. Choose verified subsets only if you accept and inspect the omitted edits. A module failure, cancellation, missing required class, conflicting classname or unsafe export blocks combined publication; existing mods are never overwritten. Do not weaken a validator to force inclusion.
-- A successful export creates `@ModName/addons/*.pbo` and selected `Extras` files. Confirm actual PBOs, generated classes, linked item identities, economy entries, required addon dependencies, validation/report details and signing status. Install with the original required dependencies and verify gameplay, inventory, textures, vehicle damage states and economy in DayZ before distributing.
+Use **Rescan** to index installed DayZ and Workshop PBOs, then filter Source, Category and asset type/capability. Search model filename, class, parent or localized display name (e.g. Assault Backpack / `boulder_m53`); indexed does not mean exportable. Choose the original class/source variant and the exact editable colour texture slot. Ground, male and female models can use different atlases.
 
+Use **Artwork / import** for patterns, textures or solid colours; **Pattern / adjustments** for smart retexture vs replacement, tiling/fit, size, rotation and replacement strength. **Colour / details / graphics / masks** protects zippers, straps, belt, knee pads and other details. Review UV and 3D preview, original colour, normal/ambient material references and output. Resource tabs organize Patterns, Textures, Masks, Decals, Materials and Icons; add images, folders, search and select. Do not overwrite functional textures or the installed game.
 
+![Resource library](screenshots/resource-tabs.jpg)
 
-## Detailed reference
+![Pattern and replacement strength on G3 pants](screenshots/g3-material-adjustments.jpg)
 
-### Project management and interface
+## 4. Decals and 50 patches in one batch
 
-The Home Close project command closes the open master project using the same save/discard/cancel guard as the three editors. It does not remove saved files. If disabled, finish the current operation or open a project. Do not close or force-stop the application while an export is writing its staging files.
+Open **Decals / graphics → Edit decal layers…** on the correct UV slot. Add a transparent image from file or library. Select the layer, click UV or use Place on 3D model, drag handles or adjust UV coordinates, logo size, rotation, opacity and weathering. Flip artwork horizontally/vertically for readable text; Flip UV position X moves the position, not the artwork. In RC3, **Fit decal** (button below the layer list or context menu) centres the selected layer, keeps aspect and rotation, and fits the canvas. It is not Fit artwork, which affects base art. A square unrotated patch on a square canvas can fit at 100%; a non-circular logo needs margin and possibly a plain base colour. Transparent pixels reveal the base; Fit decal does not infer a circular UV island. Shared/mirrored UVs can repeat artwork. Verify both sides, the encoded output and the in-game item.
 
-The four master tabs are **Mod setup**, **Collections**, **Export settings** and **Review & export** (no numbered step labels and no separate delivery/export wizard). Under Collections the submenus are **Retexture**, **Item configuration** and **Vehicles**. Retexture's right tools are Equipment, Set settings, Gameplay and Tools; Item configuration has Items / rules, Inventory slots, Dimensions, Family settings and Tools; Vehicles has Vehicles, Paint settings, Gameplay and Tools. Click a heading or a saved item to enable its matching actions. The Properties dock can float or dock; restore the Resource Library when choosing artwork. Wizard tab, columns and per-studio dock preferences can be restored. A disabled action's tooltip explains the required selection or operation.
+![Independent layer position, size and rotation — before Fit decal was added](screenshots/decal-layer-controls.jpg)
 
-Unified collections embed native modules and cached resources. Legacy `.dzcollection`, `.dzitems`, `.dzvehiclecollection` and supported vehicle projects can still be imported/opened. Keep originals and backups. Removing a retextured appearance with a linked inventory configuration requires removing its linked configuration first; deletion never silently drops rules. Rename collection display names independently from source addon identifiers. Classname prefix is set once in Mod setup; use a stable unique prefix and variant names, e.g. `RC_MountainBag_Winter`. Existing module prefixes are retained when the master field is blank. Renaming classes requires rechecking economy entries and dependencies; filename aliases do not rename classes.
+**Batch decal replacement (RC3):**
 
-### Retexture editing and review
+1. Prepare one patch model with one correctly positioned named decal. Add/save the intended set.
+2. In **Collection Wizard → Retexture**, right-click the parent set (not the model) → **Duplicate variant…**, or Tools → Duplicate selected set.
+3. For that named layer choose **Replace logo (multiple variants)**. Keep existing base is selected automatically; “Replace base from resource library (multiple variants)” is a different batch operation.
+4. Choose artwork → Decals → All folders. Ctrl-click for individual choices, Shift for a range or Ctrl+A for the current gallery/filter. Select the desired images, confirm and choose an optional name prefix (e.g. `Patch_`). One image = one new variant; duplicate/colliding names are skipped and reported. The source set is preserved.
+5. Save the project; retain the same UV placement, size, rotation, flips, other layers, masks, gameplay and verified linked inventory rules. Batch only one named layer of one template at a time. Review any different-shaped artwork before export.
 
-Use the original source variant chooser to avoid retaining unwanted camouflage from a different base. A P3D can have ground, male/female, worn and separate functional slots. A texture slot may correspond to more than one hidden selection; preserve original textures unless a verified override is known. Normal/ambient/material lighting and 3D scenes are preview aids; the colour texture is the exported artwork unless an independently supported material route is selected. A preview-only feature is not an export guarantee.
+![Multiple decals selected in the gallery](screenshots/batch-decal-selection.jpg)
 
-Use the library tabs Patterns, Textures, Masks, Decals and Materials. Organize files in folders; import an image rather than replacing the actual original PAA unless replacement is intended. The UV view is useful for text and badge orientation, seamless repeats and edge details; the 3D view is useful for fit and protected components. Decal layers have placement, scale, rotation and opacity; check all model variants before applying a set-wide change. Keep a separate backup before syncing all variants or masks. Preview-only helper-triangle cleanup never modifies original mesh/export evidence; use model diagnostics when a Gorka or other garment looks incorrect.
+## 5. Zombies, animals and equipment settings
 
-Set settings control the selected set; per-item or texture-slot overrides may remain more specific. In Gameplay review inherited durability, insulation, footprint and cargo dimensions where supported, rather than blindly applying a value to incompatible assets. Inspect the original versus proposed inventory. Check export previews and optional final PNGs for texture differences, mask retention and orientation; PAA compression can change appearance.
+Edit creatures in Retexture Studio using the Infected or Animals category, but manage each in its dedicated wizard tab. Legacy creature-only sets can be moved with Move to dedicated creature collection; type is verified, not guessed from the set name. Clothing/gear Gameplay supports inherited durability, insulation and cargo where verified. Creature Gameplay has source-derived damage, detection/attack or behaviour fields; saved-only preferences are not guaranteed to export. Review each source class and supported overrides. Default verified creature packages are `zombies.pbo` and `animals.pbo`.
 
-### Inventory configuration reference
+![Gear gameplay — individual values and Apply to all (earlier capture)](screenshots/gameplay-gear-settings.jpg)
 
-Host = item receiving an attachment; compatible child = item accepted in the slot; native slot = a named installed CfgSlots definition; dedicated slot = a new unique named slot added by the export. Each internal dedicated slot accepts one item at a time. Extra visual 3D positions remain preview-only unless there is an existing verified proxy; no new mesh is generated. A slot whitelist is based on verified class configuration or native slot identity, not arbitrary model filenames. Installed source list must match the server's actual dependencies. New/updated Workshop content may require rescan, group review and reapplication before export.
+## 6. Item Configuration Studio
 
-For mountain backpacks or cargo pants, open a representative, choose the entire family and confirm the affected class list. This intentionally patches the original installed colour variants in the generated mod as well as eligible retextures, not the installed game files. For a retaining-only override choose the linked-retexture scope instead. When validation reports family settings differ or a new sibling, select the intended representative and reapply all settings; check the number of affected classes and save. Do not use class prefixes as the family definition.
+Select a verified host or use Configure in Item Studio on a saved appearance. Link the generated appearance rather than making a duplicate inventory-only class unless intended. In **Edit slots → New slot / icon**, pick a compatible item, group or installed native slot; choose suffix, count, label, icon and internal inventory setting. Edit cargo/item dimensions and use Slots to reorder, edit or remove. Fill missing icons suggests available references and preserves explicit icons. Apply settings to Selected item, linked retextures or entire verified family; the last may patch original colour classes in the generated mod. A linked Item Studio rule owns inventory dimensions; retargeting a set must preserve links. Custom 3D placement is preview-only unless verified native proxies exist. Apply/Done or Back finishes a nested editor.
 
-For a first aid kit, create e.g. several Pills, Pens, IV bags and Bandage slots; select the appropriate reviewed compatibility groups, set labels/counts and choose installed icons. Each compatibility group may contain several child classes. Native slots are useful to inherit established compatibility, but an extended native slot may affect all items declaring it. Review source dependencies and do not assume arbitrary new medicine mods auto-match. An explicit group or custom group can be updated as installed types change.
+![Slot designer, cargo, family options and missing icons (earlier capture)](screenshots/inventory-slots.jpg)
 
-For a protector case, link the saved retexture and verify its original class. Add sewing kit, leather sewing kit, whetstone, cleaning kit, duct tape and battery slots as appropriate. If **Slot already exists** appears, use a unique suffix or edit the existing slot. In .85, **Fill missing icons…** proposes actual decoded installed icons, including representative repair/cooking/medical icons. Confirm them individually. If no compatible installed image is verified, leave the warning visible or manually pick a valid icon; never invent an image reference. FirstAidKit and SmallProtectorCase verified derivatives use the containers economy category; original inventory patches do not automatically create new economy types.
+## 7. Vehicle Paint Studio
 
-### Vehicle paint reference
+Open the complete vehicle; verify chassis, doors, hood, cargo panels, source colour and compatible classes. Use Source → Resolve source classes and Panel diagnostics, Surfaces to select a verified paintable surface, Paint for colour/artwork and Decals / masks for independent layers. A chassis above a wheel can carry decals when its UV and hidden selection are writable; do not restrict placement to doors. Protect glass, trim and lights. Review / export preview compares original, painted draft and final verified result; shared UV coverage explains overlaps. Resolve shared atlas conflicts deliberately; repeated graphics can be unavoidable. A successful PBO may still omit unverified edits. Add the design to the vehicle collection and save.
 
-Verify the actual vehicle source class, panel classes, source texture and material routes. The original model checksum guards saved paint assignments. A moved archive may be relinked only after model identity is reverified. Chassis panels, detachable doors, hood/bonnet and trunk/boot can share a texture or hidden selection. Paint all linked portions consistently where required. A texture reference alone is insufficient if the configured selection or material route cannot be proven.
+![Vehicle source and verified panel preview (earlier capture)](screenshots/vehicle-source-preview.jpg)
 
-Use saved masks to protect trim, lamps and windows. An incompatible decal on shared UVs can be transferred to a verified paint surface or shared as one common layout only after reviewing the overlap. A factory overlay without a writable selection cannot simply be overwritten. Compare UV coverage and final preview; if only base paint is verified, the review lists unresolved decals and retains the draft. .85 improves navigation, not guaranteed automatic recovery of the remaining HMVEE surface. Vehicle assembly/spawnabletypes settings are optional drafts and must be tested with the server's real CE setup.
+## 8. Export safely
 
-### Packaging and server checklist
+In **Mod setup**, Compatibility — DXT5 and original resolution are safe defaults. Auto — DXT1 opaque / DXT5 alpha uses DXT1 only for fully opaque final pixels. Optional LZO compresses mipmaps losslessly only when smaller; Maximum 2048 protects decals and alpha; share byte-identical generated textures only when verified; split oversized PBOs at 1.5 GiB only if safe. Reuse unchanged encoded textures uses a bounded local cache while all class/UV/decal checks still run. Pick a conservative performance profile on low-memory systems. Estimates are not exact.
 
-1. Save all modules and the master revision. Confirm the mod identifier is valid and choose a new output folder/name if an existing output would be overwritten.
-2. Review unique class and addon identities, the stable prefix, PBO aliases, economy flags and required addon sources. Choose output extras based on your distribution needs, and keep a project backup. Do not use an unknown server addon list as proof of compatibility.
-3. For a strict complete export turn off verified-subset acceptance. For a deliberate partial export, record omissions; partial means some paint/items did not pass verification. No failed module is silently published in a combined mod.
-4. Read `Extras/Validation_Summary.json`, `Release_Manifest.json`, export reports and any `Export_Failed_*.txt`. If reported as unsigned, sign with a locally configured trusted tool/key if needed; never share private keys. A Workshop ZIP contains runtime files; it does not upload to Steam.
-5. Compare expected versus verified generated type names, economy categories, item rules and vehicle surfaces. Inspect missing/default slot icon warnings and PBO count. Check actual file presence, not just the progress percentage.
-6. Test loading the mod with its required dependencies, verify RPT logs, loot spawning, attachment behaviour and icons, cargo and item size, texture orientation, vehicle panels/damage, restart persistence and removal. Only after testing should you deploy to your live server.
+In **Export settings**, choose classnames/types/dependencies, descriptions, individual details, collages, project backup, unpacked PBO sources, pre-PAA PNGs, economy, signing and delivery options. In-game item names: keep original localized display name or append variant colour; unresolved localization inherits the original. Short generated classnames are optional; changing existing classnames can break server persistence. Use stable prefix and names. PBO filename aliases do not rename internal classes/slots. Default vehicle PBO is `vehicle.pbo`; inventory is `inventory.pbo`, its extras folder `ItemConfiguration`.
 
-### Troubleshooting
+Save every active edit and project. In **Review & export**, review warnings and dependency/selection conflicts; Export Mod runs verified modules without routine per-module confirmations. Verified subsets permit reported omissions, not a complete export; turn them off for strict completeness. Inspect PBOs under `Addons`, `Extras/Validation_Summary.json`, `Release_Manifest.json`, `Export_Report*.txt` and any failure report. Runtime-only Workshop ZIP does not publish to Steam. Test actual DayZ with dependencies, ground/worn appearances, damage, readable text, chassis/door logos, cargo/slots/icons, creatures and restart persistence before deployment.
 
-| Symptom | Next action |
-|---|---|
-| Cannot link a retextured case or kit | Open the saved Retexture appearance, verify its actual original class/model, hand it to Item Studio, save both modules. A missing generated classname still blocks export. |
-| Family member differs | Open the intended representative, apply all inventory settings to the verified entire family, check the class count and save. |
-| Missing/default icons | Open the issue in Studio, use the exact slot or Fill missing icons; check the proposed image and choose a valid installed reference. |
-| Vehicle surface blocked | Check source class/selection binding and UV coverage in vehicle review. Resolve or accept a specifically documented verified subset. |
-| Long export/error report | Use the scrollable Review & export report and Copy/Open failure report; do not dismiss an unverified result as success. |
-| Distorted garment / model | Inspect original source, ground/worn model and Model diagnostics. Preview cleanup is deliberately conservative; .85 does not certify a particular Gorka render. |
-| No build or source discovery | Check build dependencies, run the native build; make sure DayZ/Workshop archives are installed, rescan and wait for class verification. |
-| PBO filename duplicate | In Export settings double-click the offending filename, choose a unique alias, then save. |
+![Collection export controls — earlier capture](screenshots/collection-export-991.jpg)
 
-### Release validation and limitations
+## 9. RC4 preview — not in the RC3 download
 
-The .85 source ZIP passed archive integrity, 105/119 Python regression scripts (14 pre-existing historical failures), and 20 master packaging/delivery tests. The native C++/Qt build, GUI, installed DayZ asset and runtime tests remain pending. The actual 11 backpack icon assignments, HMVEE shared UV decal and Gorka preview need local verification. No source/model geometry from the game is distributed. DayZ Suite is an independent community tool, not an official Bohemia Interactive application. Use only authorized assets.
+- **Save project** persists validated edits while leaving the editor open. **Done editing** (toolbar or main menu of all three studios) saves/stages validated edits, releases the item and returns to Collection Wizard. Switching studios, opening the wizard or exporting commits valid collection edits before release. Unfinished inventory forms, unplaced decals, unresolved sources or failed writes remain blocked. Use the form's Apply/Done or Back, complete/cancel placement, or resolve the source. Add standalone vehicle drafts to the collection before master export, or save them separately.
+- **G3 combat pants:** reopen the exact male Altitude G3 variant, expand Model / texture slot and choose the CombatPants colour slot, not Belt. In Pattern / adjustments inspect Replacement strength and the mask. RC4 aligns the editor with the verified export source/UV alias and chooses the pants material first. If a previously saved slot shows 0%, set 100% if intended, save and press Done editing. Do not change the belt or discard masks. Reopen and inspect the report, ground/female/male and in-game results; existing explicit 0% overrides are not silently overwritten.
+- Batch gallery selection feedback is improved. The RC3 decal orientation and PAA/export engine are retained. RC4 Windows native tests passed (57/57); Linux built and passed 56/57, with a compact-button test outstanding. Physical GUI/GPU and DayZ validation remain required. No RC4 release asset has been published.
+
+## 10. Reference and troubleshooting
+
+### Texture and material diagnosis
+
+Use the Source thumbnail versus Output and inspect both UV and 3D views. Normal/Ambient references, studio lighting and helper-triangle cleanup are preview aids; they do not change the installed mesh. Check the configured source class, hidden selection, decoded atlas size, slot-specific preset and mask. If a T-shirt looks correct when worn but not in inventory or on the ground, compare the ground, male and female colour slots and the exported hiddenSelectionsTextures arrays. Do not blindly copy one atlas to another UV layout. If a named-selection mapping is ambiguous (e.g. a Dingo door Desert variant), resolve source classes with the actual installed mod; do not force a guessed mapping or replace glass. If only the belt changed, inspect the CombatPants slot, not just the active slider.
+
+![Pattern controls — earlier capture](screenshots/texture-adjustments.jpg)
+
+![Detail and mask controls — earlier capture](screenshots/texture-details.jpg)
+
+### Decal diagnosis
+
+If text reads backwards in 3D, distinguish the artwork flip from the UV position flip. Confirm the saved layer orientation and compare the pre-PAA image with the encoded output and correct in-game surface. A single shared UV island can display a mirrored or repeated copy on another face; independent placement requires distinct writable UV coverage. If the export reports unverified layers or overlap, review the shared atlas in Vehicle Studio; accept a common layout only when its repeated appearance is intentional. Do not hide export failures by deleting reports. If a decal fits a canvas but not the patch face, reduce size or adjust centre; transparent non-circular artwork preserves the base behind it.
+
+### Inventory and large projects
+
+A host receives a compatible child. A native slot is an installed CfgSlots identity; a dedicated slot adds a unique name. Each internal dedicated slot takes one item. Avoid duplicate suffixes. First-aid kits can group pills, pens, IV bags and bandages; protector cases can group repair items. Use verified compatibility groups and native or supplied icon references. Reapply the intended family settings if members differ; changing the full family can affect installed original colour classes via the generated mod. Removing a linked appearance requires resolving its inventory rule first. Keep old module backups when importing .dzcollection, .dzitems or .dzvehiclecollection. For thousands of entries, use search/category filters, conservative memory settings and bounded cache, and export to a writable drive with free space. Avoid reopening the same operation while indexing/exporting; rescan after a Workshop update. Performance depends on hardware, decoded texture sizes and source data.
+
+### Release checklist
+
+Review the generated collage and individual photos against the actual encoded output. Check output paths/classes, dependencies, number of generated types, masks, UV orientation, missing/default icon notices and unsigned status. Compare files with the report; a successful verified subset is not a complete mod. Use your local trusted signing tools if required and never share signing keys. DayZ test: load required addons, inspect RPT logs, spawn on ground/in inventory/on character, check damage, attachments, animals and infected, vehicle panels, restart persistence, and economy entries. Keep the last tested mod backup.
+
+![Collection review — earlier capture](screenshots/collection-preview-993.jpg)
+
+### Linux / Bazzite source build
+
+If you have the matching authorized source package, use a configured environment with C++20, CMake, Ninja, Qt 6 (Widgets, OpenGL, SVG, SQL, Concurrent), OpenCV and Python 3. From its extracted directory:
+
+```bash
+distrobox enter dayz-dev
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
+cmake --build build --target DayZRetextureStudio --parallel 4
+./build/DayZRetextureStudio
+```
+
+Reduce parallelism on small systems. The Windows download repo does not supply a Linux executable. DayZ Suite is an independent community application, not an official Bohemia Interactive product.
