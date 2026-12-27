@@ -6,16 +6,16 @@ DayZ Suite is an independent community tool with Retexture Studio, Item Configur
 
 ## Windows downloads
 
-- [DayZ Suite 0.9.9.9.87 Alpha — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.87-alpha)
-- [Download the portable Windows ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v0.9.9.9.87-alpha/DayZSuite-0.9.9.9.87-Windows-x64.zip)
-- [Release manifest and checksum](RELEASE_MANIFEST_0.9.9.9.87.md)
+- [DayZ Suite 1.0.0 RC3 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc3)
+- [Download the portable Windows ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc3/DayZSuite-1.0.0-rc3-Windows-x64.zip)
+- [SHA-256 checksum](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc3/RC3-SHA256SUMS.txt)
 - [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases)
 
-The latest published Windows alpha is .87. Native Windows tests and the portable runtime audit passed; physical Windows GUI/GPU and DayZ testing remain required. Older releases have different interfaces.
+The current Windows release candidate is **1.0.0 RC3**. All 56 native Windows tests and the portable runtime audit passed. Physical Windows GUI/GPU and DayZ testing remain required. Retired Windows application ZIPs are archived privately; [third-party source archives](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha) remain publicly accessible.
 
 ## Manuals and user guides
 
-The online documentation below describes .85. For .87, consult the matching manuals and guides included in the portable ZIP.
+The online documentation below describes the earlier .85 alpha. See the bundled manuals and RC3 release notes for recent changes, including batch decal replacement.
 
 | Language | Quick guide | User manual |
 |---|---|---|
