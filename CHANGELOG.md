@@ -1,5 +1,29 @@
 # DayZ Suite — Changelog
 
+## 1.0.0 RC4 — unreleased preview
+
+- Shared Done editing workflow in all three studios; validated active edits are committed and released before master export.
+- Verified source-colour/UV selection parity for the G3 combat-pants slot; explicit saved overrides are retained.
+- Windows native tests: 57/57 passed; Linux build succeeded, 56/57 tests passed (compact button label outstanding). Physical GUI/GPU and DayZ testing remain required. No RC4 download yet.
+
+## 1.0.0 RC3 — Windows x64 portable
+
+- Batch duplicate one template set using selected replacement decals; preserve positioning, masks, orientation and linked settings.
+- Ctrl/Shift/Ctrl+A selection, optional variant-name prefix and collision reporting.
+- 56 native Windows tests and portable runtime audit passed. See the [RC3 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc3) and [updated manuals](Manuals/README.md).
+
+## 1.0.0 RC2 — source hotfix
+
+- Resolve reported crash on closing the saved Master Project wizard.
+- Fit decal centres and scales the selected layer within its UV canvas, retaining aspect and orientation.
+
+## 1.0.0 RC1 — source candidate
+
+- Optional DXT1 opaque/DXT5 alpha, lossless LZO, protected resolution limit, verified texture sharing and PBO splitting; compatibility defaults remain.
+- Bounded incremental PAA cache, single-pass validation and delivery, disk checks and improved large collections.
+- Three studios, five collection categories, linked inventory, readable decal orientation validation and configurable display names.
+
+
 ## 0.9.9.9.85 Alpha — rebrand / development documentation
 
 - DayZ Suite now covers Retexture, Item Configuration and Vehicle Paint in one shared workspace.
@@ -32,4 +56,5 @@
 - Existing equipment collections, masks and export engine remain unchanged by this update.
 
 The candidate was built and tested in CI, but physical Windows/GPU and in-game verification remain required. Public binary distribution is pending review of dependency licenses.
+
 
