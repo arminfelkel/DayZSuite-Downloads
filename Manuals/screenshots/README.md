@@ -1,6 +1,6 @@
 # Screenshot notes
 
-Illustrations are real DayZ Suite captures, not simulated RC4 screens. Some were captured before RC3 and show the corresponding controls rather than the exact current labels. The guides indicate earlier captures where relevant. The batch-decal selection screenshot shows the tested multi-selection workflow. New images are cropped to emphasize controls and omit local paths. The original five previously published images remain available.
+Illustrations are real DayZ Suite captures, not simulated RC6 screens. Some were captured before RC3 and show the corresponding controls rather than the exact current labels. The guides indicate earlier captures where relevant. The batch-decal selection screenshot shows the tested multi-selection workflow. New images are cropped to emphasize controls and omit local paths. The original five previously published images remain available.
 
 | Screenshot | Subject |
 |---|---|
@@ -19,5 +19,4 @@ Illustrations are real DayZ Suite captures, not simulated RC4 screens. Some were
 | texture-adjustments.jpg | Texture adjustments (earlier capture) |
 | texture-details.jpg | Texture detail and masking controls (earlier capture) |
 
-RC4-specific controls not yet captured are described in text. The Linux installation guide uses the existing Home screenshot. Actual physical GPU and in-game validation are still required. Images illustrate the app's interface; game and Workshop content remains subject to its owners' permissions.
-
+RC4–RC6-specific controls not yet captured are described in text. The Linux installation guide uses the existing Home screenshot. Actual physical GPU and in-game validation are still required. Images illustrate the app's interface; game and Workshop content remains subject to its owners' permissions.
