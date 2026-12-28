@@ -1,8 +1,8 @@
 # DayZ Suite — Documentation
 
-**1.0.0 RC4 · Windows & Linux · 28 December 2026**
+**1.0.0 RC6 · Windows & Linux · 28 December 2026**
 
-All six language editions cover the three studios, collection categories, batch decal replacement, export settings and validation. The RC4 editing-session and G3 improvements are included. See the [screenshot notes](screenshots/README.md).
+All six language editions cover the three studios, collection categories, batch decal replacement, export settings and validation. RC4 editing-session and G3 improvements, RC5 appearance duplication and Linux workspace controls, and RC6 hover previews, folder drag-and-drop and docking are included. The tested packages retain older embedded manuals; [download the separate updated RC6 documentation ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Manuals.zip) or use these online guides. See the [screenshot notes](screenshots/README.md).
 
 | Language | Quick guide | User manual | Windows | Linux |
 |---|---|---|---|---|
@@ -12,4 +12,3 @@ All six language editions cover the three studios, collection categories, batch 
 | Français | [Guide](USER_GUIDE_FR.md) | [Manuel](USER_MANUAL_FR.md) | [Installation Windows](WINDOWS_USER_GUIDE_FR.md) | [Installation Linux](LINUX_USER_GUIDE_FR.md) |
 | Русский | [Руководство](USER_GUIDE_RU.md) | [Справочник](USER_MANUAL_RU.md) | [Установка Windows](WINDOWS_USER_GUIDE_RU.md) | [Установка Linux](LINUX_USER_GUIDE_RU.md) |
 | 繁體中文 | [指南](USER_GUIDE_ZH_TW.md) | [手冊](USER_MANUAL_ZH_TW.md) | [Windows 安裝](WINDOWS_USER_GUIDE_ZH_TW.md) | [Linux 安裝](LINUX_USER_GUIDE_ZH_TW.md) |
-

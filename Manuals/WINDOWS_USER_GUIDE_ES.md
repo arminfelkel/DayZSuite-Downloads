@@ -1,23 +1,24 @@
 # DayZ Suite — Instalación en Windows
 
-**1.0.0 RC4 · 28 de diciembre de 2026**
+**1.0.0 RC6 · 28 de diciembre de 2026**
 
-RC4 es la versión portátil x64 actual de Windows.
+RC6 es la versión portátil x64 actual de Windows.
 
-- [RC4 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc4)
-- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Windows-x64.zip)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Windows-x64.zip.sha256)
+- [RC6 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc6)
+- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Windows-x64.zip)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Windows-x64.zip.sha256)
 
-1. Descarga el ZIP completo y la suma de comprobación de la página de la versión. Compara SHA-256 en PowerShell con DayZSuite-1.0.0-rc4-Windows-x64.zip.sha256. Si no coincide, vuelve a descargarlo.
+1. Descarga el ZIP completo y la suma de comprobación de la página de la versión. Compara SHA-256 en PowerShell con DayZSuite-1.0.0-rc6-Windows-x64.zip.sha256. Si no coincide, vuelve a descargarlo.
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc4-Windows-x64.zip
+   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc6-Windows-x64.zip
    ```
 
-2. Extrae todos los archivos en una carpeta con permisos de escritura, p. ej. Documents\DayZSuite-RC4. Ejecuta allí Run-DayZSuite.cmd, no dentro del ZIP. Mantén juntos el EXE, DLL, complementos Qt, Python y herramientas auxiliares. Normalmente no requiere instalador ni privilegios de administrador. No sobrescribas proyectos existentes.
+2. Extrae todos los archivos en una carpeta con permisos de escritura, p. ej. Documents\DayZSuite-RC6. Ejecuta allí Run-DayZSuite.cmd, no dentro del ZIP. Mantén juntos el EXE, DLL, complementos Qt, Python y herramientas auxiliares. Normalmente no requiere instalador ni privilegios de administrador. No sobrescribas proyectos existentes.
 3. Si no arranca, comprueba extracción, espacio, cuarentena de seguridad y diagnóstico de inicio. No desactives las protecciones; confirma la fuente oficial. Escanea DayZ y Workshop locales. Haz copias, prueba el mod y conserva informes. Aún es necesaria la verificación en Windows físico (GUI/GPU) y DayZ.
 
 ![Home — DayZ Suite](screenshots/home-studios.jpg)
 
 [Guía](USER_GUIDE_ES.md) · [Manual](USER_MANUAL_ES.md)
 
+Los binarios comprobados incluyen manuales anteriores; consulta las guías RC6 en línea o descarga el ZIP de documentación actualizado por separado en la versión RC6.

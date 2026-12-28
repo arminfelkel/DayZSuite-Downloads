@@ -1,8 +1,8 @@
 # DayZ Suite — User manual
 
-**1.0.0 RC4 · 28 December 2026**
+**1.0.0 RC6 · 28 December 2026**
 
-RC4 is available for Windows and Linux. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
+RC6 is available for Windows and Linux. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
 
 ## 1. Install and open
 
@@ -82,6 +82,21 @@ Save every active edit and project. In **Review & export**, review warnings and 
 - **G3 combat pants:** reopen the exact male Altitude G3 variant, expand Model / texture slot and choose the CombatPants colour slot, not Belt. In Pattern / adjustments inspect Replacement strength and the mask. RC4 aligns the editor with the verified export source/UV alias and chooses the pants material first. If a previously saved slot shows 0%, set 100% if intended, save and press Done editing. Do not change the belt or discard masks. Reopen and inspect the report, ground/female/male and in-game results; existing explicit 0% overrides are not silently overwritten.
 - Improved multiselect feedback; RC3 decal orientation and the PAA/export engine are retained. Windows and Linux native suites passed 57/57 each. Physical GUI/GPU and DayZ validation remain required.
 
+### RC5 and RC6 — workflow improvements
+
+- **Appearance duplication:** in Collection Wizard → Collections, right-click a variant → Duplicate variant… (or use Duplicate selected set in Tools). Retexture, Zombies, Animals and Vehicles support pattern/base and named decal replacement. Choose multiple base images OR a batch for one decal layer, not both. Each selected artwork creates a separate variant. Existing decal size, rotation, UV position, flips, opacity and blend, masks, gameplay and verified linked configuration are retained. In Item configuration, use Duplicate inventory configuration… for a host; change artwork from its appearance collection instead.
+
+- **Asset preview:** pause over an asset in the Asset Library for about half a second. A supported model shows an independent neutral 3D shape (not the original colours); a supported image shows its original artwork. Unsupported, very large or unresolved assets may show metadata only. Settings → Asset hover previews → Off / Small / Medium / Large. The thumbnail never changes the editor selection, and previews are cached within the session.
+
+- **Organize folders:** in the Resource library, drag a folder onto another folder in the same category, or onto All folders to return it to the root. Nested folders and files move together, and favourite/recent paths follow. Name conflicts, drops into the folder itself or its descendants, and unsafe paths are rejected. Siblings remain alphabetically sorted. To relocate selected images across categories, use Move to category…; folder drag is not a cross-category operation.
+
+- **Docking:** in a floating Resource library choose View → Dock resource library. Alternatively use Menu → Workspace → Dock resource library, or Resource library height → Standard. Double-clicking its title bar also toggles docking where the window system supports it. Dialogs can be moved using title bars or workflow headers.
+
+- **Linux colour and fullscreen:** on Wayland, use Pick colour from workspace… inside the colour dialog to sample a visible application image or viewport, rather than relying on unrestricted desktop screen capture. Use the viewport fullscreen action and its restore control. Both were tested in the actual AppImage on X11 and Wayland. Windows portable validation and the Linux packaged tests passed: 58 native tests and 162 Python regression tests each. Physical GUI/GPU and in-game validation remain required.
+
+The tested binaries have earlier embedded manuals; consult the current RC6 online guides or download the separate updated documentation ZIP from the RC6 release.
+
+
 ## 10. Reference and troubleshooting
 
 ### Texture and material diagnosis
@@ -109,4 +124,3 @@ Review the generated collage and individual photos against the actual encoded ou
 ### Linux / Bazzite
 
 The native AppImage is the recommended Linux download. See [Linux installation](LINUX_USER_GUIDE.md) for desktop launch, checksum verification and troubleshooting. Building from source is not needed.
-

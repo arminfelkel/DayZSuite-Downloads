@@ -1,8 +1,8 @@
 # DayZ Suite — 使用者手冊
 
-**1.0.0 RC4 · 2026 年 12 月 28 日**
+**1.0.0 RC6 · 2026 年 12 月 28 日**
 
-RC4 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
+RC6 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
 
 ## 1. 安裝及啟動
 
@@ -82,6 +82,21 @@ Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行
 - **G3：** 開啟確切男性 Altitude G3 變體，Model / texture slot 選 CombatPants 色彩槽，非 Belt。檢查 Replacement strength 及遮罩。RC4 使編輯器與匯出的已驗證來源／UV 別名一致，優先選褲子。之前明確儲存 0% 且確實想替換時設為 100%，儲存並 Done editing。保留皮帶和遮罩。重開專案、檢查報告及男女／地面模型、遊戲效果；不會自動覆蓋明確的 0%。
 - 改善多選回饋，保留 RC3 貼花方向及 PAA／匯出核心。Windows 和 Linux 原生測試各 57/57 通過；仍需實機 GUI/GPU 與 DayZ 驗證。
 
+### RC5 與 RC6 — 工作流程改進
+
+- **複製外觀：** Collection Wizard → Collections，對變體按右鍵 → Duplicate variant…（或 Tools 中的 Duplicate selected set）。Retexture、Zombies、Animals 與 Vehicles 支援替換基底圖案及具名貼花。選擇多張基底圖，或對單一貼花圖層批次替換，不能同時使用。每張選取的圖片產生個別變體。保留貼花大小、旋轉、UV 位置、翻轉、不透明度與混合模式，以及遮罩、遊戲參數和已驗證的連結設定。在 Item configuration 使用 Duplicate inventory configuration… 複製主物件設定；外觀則從相應外觀集合修改。
+
+- **資產懸停預覽：** 在 Asset Library 將游標停在資產約半秒。支援的模型顯示中性 3D 形狀（不顯示原始色彩）；支援的圖片顯示原始圖像。過大、無法解析或不支援的資產可能僅顯示中繼資料。Settings → Asset hover previews → Off / Small / Medium / Large。預覽不會改變編輯器選擇，並在目前工作階段快取。
+
+- **整理資料夾：** 在 Resource library，將資料夾拖曳至同分類另一個資料夾，或拖至 All folders 移回根目錄。子資料夾和檔案一併移動，最愛與最近使用路徑隨之更新。名稱衝突、拖到自身或子資料夾及不安全路徑會遭拒絕。同層資料夾仍按字母排序。跨分類移動選取的圖片請使用 Move to category…。
+
+- **重新停駐：** 浮動的 Resource library 選擇 View → Dock resource library。也可選擇 Menu → Workspace → Dock resource library，或 Resource library height → Standard。視視窗系統而定，雙擊標題列亦可。對話框可拖曳標題列或工作流程標頭移動。
+
+- **Linux 取色與全螢幕：** Wayland 的色彩對話框可使用 Pick colour from workspace…，從應用程式內的圖片或 3D 視窗取色，無須擷取整個桌面。使用預覽區的全螢幕按鈕進入和返回。實際 AppImage 已在 X11 與 Wayland 通過測試。Windows 與 Linux 各通過 58 項原生及 162 項 Python 回歸測試，仍需實體硬體和 DayZ 遊戲驗證。
+
+已驗證的執行檔套件含較早版本的手冊；請參閱 RC6 線上指南或從 RC6 版本頁另外下載更新後的文件 ZIP。
+
+
 ## 10. 參考與疑難排解
 
 ### 貼圖與材質
@@ -109,4 +124,3 @@ Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行
 ### Linux / Bazzite
 
 建議使用原生 AppImage。參閱 [Linux 安裝](LINUX_USER_GUIDE_ZH_TW.md) 的桌面啟動、校驗及疑難排解。無需編譯。
-

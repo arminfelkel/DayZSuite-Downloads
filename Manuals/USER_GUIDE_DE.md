@@ -1,8 +1,8 @@
 # DayZ Suite — Kurzanleitung
 
-**1.0.0 RC4 · 28. Dezember 2026**
+**1.0.0 RC6 · 28. Dezember 2026**
 
-RC4 steht für Windows und Linux bereit. Englische Menübezeichnungen erleichtern die Orientierung. Echte Screenshots stammen teilweise aus früheren Builds mit weiterhin relevanten Elementen; neue Funktionen werden im Text erklärt.
+RC6 steht für Windows und Linux bereit. Englische Menübezeichnungen erleichtern die Orientierung. Echte Screenshots stammen teilweise aus früheren Builds mit weiterhin relevanten Elementen; neue Funktionen werden im Text erklärt.
 
 ## 1. Installation und Start
 
@@ -84,3 +84,16 @@ Alle Änderungen und Projekt speichern. **Review & export**: Warnungen und Abhä
 
 [Zum vollständigen Handbuch](USER_MANUAL_DE.md)
 
+### RC5 und RC6 – neue Arbeitsabläufe
+
+- **Erscheinungsvarianten duplizieren:** Collection Wizard → Collections, Rechtsklick auf die Variante → Duplicate variant… (oder Duplicate selected set unter Tools). Retexture, Zombies, Animals und Vehicles unterstützen den Austausch des Basismusters und benannter Decals. Mehrere Basisbilder ODER eine Decal-Ebene als Stapel wählen, nicht beides. Pro Bild entsteht eine Variante. Größe, Drehung, UV-Position, Spiegelung, Deckkraft und Mischmodus der Decals sowie Masken, Gameplay und geprüfte verknüpfte Konfiguration bleiben erhalten. In Item configuration den Host über Duplicate inventory configuration… duplizieren; das Aussehen in der jeweiligen Erscheinungssammlung ändern.
+
+- **Objektvorschau:** Maus etwa eine halbe Sekunde über einem Objekt der Asset Library halten. Unterstützte Modelle erscheinen als neutrale 3D-Form (ohne Originalfarben), Bilder als Originalgrafik. Bei großen, unbekannten oder nicht unterstützten Objekten werden ggf. nur Metadaten gezeigt. Settings → Asset hover previews → Off / Small / Medium / Large. Die Vorschau verändert die Editorauswahl nicht und wird sitzungsweise zwischengespeichert.
+
+- **Ordner organisieren:** In der Resource library einen Ordner auf einen anderen Ordner derselben Kategorie oder auf All folders ziehen, um ihn auf die oberste Ebene zu verschieben. Unterordner und Dateien werden mitverschoben; Favoriten und zuletzt verwendete Pfade folgen. Namenskonflikte, Verschieben in sich selbst oder eigene Unterordner sowie unsichere Pfade werden abgewiesen. Gleichrangige Ordner bleiben alphabetisch sortiert. Für ausgewählte Bilder in anderen Kategorien Move to category… verwenden.
+
+- **Andocken:** In der schwebenden Resource library View → Dock resource library wählen. Alternativ Menu → Workspace → Dock resource library oder Resource library height → Standard. Je nach Fenstersystem funktioniert auch ein Doppelklick auf die Titelleiste. Dialoge an Titelleiste oder Workflow-Kopf verschieben.
+
+- **Linux-Farbauswahl und Vollbild:** Unter Wayland mit Pick colour from workspace… im Farbdialog eine sichtbare App-Grafik oder 3D-Vorschau abtasten, statt den gesamten Desktop zu erfassen. Vollbild über die Viewport-Funktion ein- und ausschalten. Beide Abläufe wurden im tatsächlichen AppImage unter X11 und Wayland geprüft. Je 58 native und 162 Python-Regressionstests unter Windows und Linux bestanden; Prüfungen auf realer Hardware und in DayZ bleiben erforderlich.
+
+Die geprüften Binärpakete enthalten ältere Handbücher; die aktuellen RC6-Anleitungen online oder als separate Dokumentations-ZIP im RC6-Release nutzen.

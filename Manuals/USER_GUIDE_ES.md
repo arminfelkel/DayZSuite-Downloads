@@ -1,8 +1,8 @@
 # DayZ Suite — Guía rápida
 
-**1.0.0 RC4 · 28 de diciembre de 2026**
+**1.0.0 RC6 · 28 de diciembre de 2026**
 
-RC4 está disponible para Windows y Linux. Se conservan las etiquetas inglesas de los controles. Algunas capturas reales son de versiones anteriores con controles vigentes; las novedades se explican en texto.
+RC6 está disponible para Windows y Linux. Se conservan las etiquetas inglesas de los controles. Algunas capturas reales son de versiones anteriores con controles vigentes; las novedades se explican en texto.
 
 ## 1. Instalación e inicio
 
@@ -84,3 +84,16 @@ Guarde ediciones y proyecto. En **Review & export** revise avisos y dependencias
 
 [Lee el manual completo](USER_MANUAL_ES.md)
 
+### RC5 y RC6 — mejoras del flujo de trabajo
+
+- **Duplicar apariencias:** Collection Wizard → Collections, clic derecho en una variante → Duplicate variant… (o Duplicate selected set en Tools). Retexture, Zombies, Animals y Vehicles permiten reemplazar el patrón base y calcomanías con nombre. Elige varias imágenes base O un lote para una capa de calcomanía, no ambos. Cada imagen seleccionada crea una variante. Se conservan tamaño, rotación, posición UV, volteo, opacidad y mezcla de calcomanías, máscaras, jugabilidad y configuración vinculada verificada. En Item configuration usa Duplicate inventory configuration… para el objeto anfitrión; cambia la apariencia desde su colección de apariencia.
+
+- **Vista previa de recursos:** mantén el cursor sobre un recurso en Asset Library durante medio segundo. Los modelos compatibles muestran su forma 3D neutra, sin colores originales; las imágenes, su aspecto original. Los recursos grandes, no resueltos o no compatibles pueden mostrar solo metadatos. Settings → Asset hover previews → Off / Small / Medium / Large. La vista previa no cambia la selección del editor y se almacena en caché durante la sesión.
+
+- **Organizar carpetas:** arrastra una carpeta de Resource library a otra de la misma categoría o a All folders para moverla a la raíz. Se trasladan subcarpetas y archivos; se actualizan favoritos y recientes. Se rechazan conflictos de nombre, destinos dentro de la propia carpeta y rutas inseguras. Las carpetas del mismo nivel siguen en orden alfabético. Para imágenes en otras categorías usa Move to category… .
+
+- **Acoplar:** en la ventana flotante Resource library elige View → Dock resource library. Alternativamente Menu → Workspace → Dock resource library o Resource library height → Standard. También puedes hacer doble clic en la barra de título si el sistema de ventanas lo permite. Desplaza los diálogos mediante sus barras de título o encabezados.
+
+- **Color y pantalla completa en Linux:** con Wayland usa Pick colour from workspace… en el diálogo de color para muestrear una imagen o vista 3D visible de la aplicación sin capturar todo el escritorio. Utiliza el control de pantalla completa y el de restauración. Se comprobaron en la AppImage real con X11 y Wayland. Pasaron 58 pruebas nativas y 162 de regresión Python en cada plataforma; falta verificar equipos físicos y DayZ.
+
+Los binarios comprobados incluyen manuales anteriores; consulta las guías RC6 en línea o descarga el ZIP de documentación actualizado por separado en la versión RC6.

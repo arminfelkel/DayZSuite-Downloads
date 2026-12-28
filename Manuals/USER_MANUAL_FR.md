@@ -1,8 +1,8 @@
 # DayZ Suite — Manuel utilisateur
 
-**1.0.0 RC4 · 28 décembre 2026**
+**1.0.0 RC6 · 28 décembre 2026**
 
-RC4 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
+RC6 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
 
 ## 1. Installation et démarrage
 
@@ -82,6 +82,21 @@ Enregistrez les modifications et le projet. **Review & export** : vérifiez aler
 - **G3 :** ouvrez la variante masculine Altitude précise, Model / texture slot → CombatPants couleur, pas Belt. Inspectez masque et Replacement strength. RC4 aligne les alias UV/source vérifiés avec l'export et privilégie pantalon. Si 0 % enregistré et remplacement voulu, mettez 100 %, enregistrez, Done editing. Ne changez pas ceinture/masques. Rouvrez, vérifiez rapport et modèles homme/femme/sol en jeu. 0 % explicite non écrasé.
 - Sélection multiple améliorée ; orientation des décalcomanies RC3 et moteur PAA/export conservés. Tests natifs Windows et Linux : 57/57 chacun. Des tests physiques GUI/GPU et DayZ restent nécessaires.
 
+### RC5 et RC6 — améliorations du flux de travail
+
+- **Dupliquer les apparences :** Collection Wizard → Collections, clic droit sur une variante → Duplicate variant… (ou Duplicate selected set dans Tools). Retexture, Zombies, Animals et Vehicles permettent de remplacer le motif de base et les décalcomanies nommées. Choisissez plusieurs images de base OU un lot pour une seule couche de décalcomanie, pas les deux. Chaque image produit une variante. Taille, rotation, position UV, retournements, opacité, fusion, masques, gameplay et configuration liée vérifiée sont conservés. Dans Item configuration, utilisez Duplicate inventory configuration… pour l’objet hôte ; modifiez son apparence dans la collection d’apparence.
+
+- **Aperçu des assets :** survolez une ressource dans Asset Library pendant environ une demi-seconde. Un modèle compatible présente une forme 3D neutre (sans couleurs d’origine) ; une image compatible affiche son graphisme original. Les ressources volumineuses, introuvables ou incompatibles peuvent n’afficher que les métadonnées. Settings → Asset hover previews → Off / Small / Medium / Large. L’aperçu ne modifie pas la sélection de l’éditeur, et son cache est limité à la session.
+
+- **Organiser les dossiers :** dans Resource library, glissez un dossier sur un autre dossier de la même catégorie ou sur All folders pour le déplacer à la racine. Sous-dossiers et fichiers suivent, ainsi que favoris et chemins récents. Les collisions de noms, déplacements vers soi-même ou ses descendants et chemins non sûrs sont refusés. L’ordre alphabétique des dossiers frères reste inchangé. Pour déplacer des images entre catégories, utilisez Move to category… .
+
+- **Ancrage :** dans la Resource library flottante, choisissez View → Dock resource library, ou Menu → Workspace → Dock resource library, ou Resource library height → Standard. Un double-clic sur la barre de titre peut aussi fonctionner selon le système de fenêtres. Déplacez les dialogues par leur barre de titre ou en-tête.
+
+- **Couleur et plein écran Linux :** sous Wayland, utilisez Pick colour from workspace… dans le sélecteur de couleur pour prélever un pixel d’une image ou d’une vue 3D de l’application, sans capturer tout le bureau. Utilisez l’action plein écran de la vue et son retour. Ces parcours ont été vérifiés dans l’AppImage réelle sous X11 et Wayland. 58 tests natifs et 162 tests Python ont réussi sur chaque plateforme ; validation matérielle et en jeu encore nécessaire.
+
+Les binaires vérifiés incluent des manuels plus anciens ; consultez les guides RC6 en ligne ou téléchargez séparément le ZIP de documentation actualisé sur la page RC6.
+
+
 ## 10. Référence et dépannage
 
 ### Textures et matériaux
@@ -109,4 +124,3 @@ Comparez collage et photos à la sortie encodée. Vérifiez classes, dépendance
 ### Linux / Bazzite
 
 L’AppImage native est recommandée sous Linux. Voir [installation Linux](LINUX_USER_GUIDE_FR.md) pour le démarrage, le contrôle d’intégrité et le dépannage. Aucune compilation nécessaire.
-
