@@ -1,5 +1,13 @@
 # DayZ Suite — Changelog
 
+## 1.0.0 RC6 — Windows x64 and Linux x86_64
+
+- Delayed, session-cached asset hover thumbnails: neutral 3D shape or original image, with size/disable settings and metadata-only fallback.
+- Drag folders within each resource category; preserve nested files, favourites and recent paths. Reject collisions and unsafe moves. Direct Dock resource library action.
+- Includes RC5 updates: independent appearance duplication for Retexture, Zombies, Animals and Vehicles, preserving decal transforms and settings; item inventory duplication; native movable dialogs, application-only colour sampling and improved fullscreen transitions on Linux; Wayland-first launcher.
+- Verified optimized build pipeline: all 58 native and 162 Python tests on each platform, portable Windows runtime audit and real AppImage X11/Wayland UI smoke tests. Physical GPU and DayZ validation still required. The existing PAA/export and decal composition engines were retained.
+- [RC6 downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc6) · [Updated guides in six languages](Manuals/README.md).
+
 ## 1.0.0 RC4 — Windows x64 and Linux x86_64
 
 - Shared Done editing workflow in all three studios; validated active edits are committed and released before master export.
@@ -57,6 +65,3 @@
 - Existing equipment collections, masks and export engine remain unchanged by this update.
 
 The candidate was built and tested in CI, but physical Windows/GPU and in-game verification remain required. Public binary distribution is pending review of dependency licenses.
-
-
-

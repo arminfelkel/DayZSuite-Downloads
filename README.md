@@ -10,20 +10,20 @@
 - **Item Configuration Studio:** cargo dimensions, attachment slots and supported equipment settings.
 - **Vehicle Paint Studio:** vehicle bodies, parts, paint surfaces and custom liveries.
 - **Collection Wizard:** organized variants, batch texture and decal replacement, category-specific gameplay settings and linked inventory configurations.
-- **Resource library:** textures, patterns, masks, decals, materials and icons; search and organize local assets.
+- **Resource library:** textures, patterns, masks, decals, materials and icons; search, drag folders within categories, dock or float the library, and preview assets on hover.
 - **Mod export:** PAA textures, separate PBO modules, configuration, classnames, economy XML, reports and preview images. Select export layout and texture encoding to suit your project.
 - Six interface/documentation languages: English, Deutsch, Español, Français, Русский and 繁體中文.
 
-## Download DayZ Suite 1.0.0 RC4
+## Download DayZ Suite 1.0.0 RC6
 
 | Platform | Package | Checksum |
 |---|---|---|
-| Windows x64 | [Portable ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Windows-x64.zip) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Windows-x64.zip.sha256) |
-| Linux x86_64 | [AppImage](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage.sha256) |
+| Windows x64 | [Portable ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Windows-x64.zip) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Windows-x64.zip.sha256) |
+| Linux x86_64 | [AppImage](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Linux-x86_64.AppImage) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Linux-x86_64.AppImage.sha256) |
 
-[RC4 release notes and downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc4) · [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases)
+[RC6 release notes and downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc6) · [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases)
 
-RC4 is a **release candidate**, not a final stable release. Native tests passed 57/57 on Windows and Linux. Physical Windows and Linux GUI/GPU and in-game DayZ validation remain required. The Linux AppImage targets modern x86_64 desktop systems, including Bazzite and SteamOS desktop mode, using Ubuntu 24.04 as its build baseline; compatibility is not certified on all distributions.
+RC6 is a **release candidate**, not a final stable release. Both platforms passed all 58 native tests and 162 Python regression tests. The actual Linux AppImage passed X11 and Wayland UI smoke tests. Physical Windows and Linux GUI/GPU and in-game DayZ validation remain required. The Linux AppImage targets modern x86_64 desktop systems, including Bazzite and SteamOS desktop mode, using Ubuntu 24.04 as its build baseline; compatibility is not certified on all distributions.
 
 ### Windows
 
@@ -31,11 +31,11 @@ Extract the complete portable ZIP into a writable folder, then run `Run-DayZSuit
 
 ### Linux
 
-Download the AppImage. In your file manager, open **Properties → Permissions**, enable execution as a program and double-click the file in desktop mode. No separate installer, Wine or source compilation is needed. The launcher automatically selects XCB/XWayland when available, respecting a manually specified Qt platform. See the Linux installation guide for terminal diagnostics and a FUSE fallback.
+Download the AppImage. In your file manager, open **Properties → Permissions**, enable execution as a program and double-click the file in desktop mode. No separate installer, Wine or source compilation is needed. The launcher prefers an active Wayland compositor, uses XCB/XWayland as fallback when available and respects explicitly specified Qt platforms. See the Linux installation guide for terminal diagnostics and a FUSE fallback.
 
 ## Manuals and user guides
 
-Online documentation covers RC4, with screenshots from real builds, batch decal replacement, Fit decal, Done editing, collections, inventory, vehicle workflows and export validation. [Documentation index](Manuals/README.md) · [Screenshot notes](Manuals/screenshots/README.md).
+Online documentation covers RC6, with screenshots from real builds, batch decal replacement, Fit decal, Done editing, collections, inventory, vehicle workflows, asset hover thumbnails, folder drag-and-drop, docking and export validation. The binaries are identical to the tested packages and contain older embedded manuals; download the [updated RC6 manuals ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Manuals.zip) for offline use. [Documentation index](Manuals/README.md) · [Screenshot notes](Manuals/screenshots/README.md).
 
 | Language | Quick guide | User manual | Windows | Linux |
 |---|---|---|---|---|
@@ -49,5 +49,4 @@ Online documentation covers RC4, with screenshots from real builds, batch decal 
 
 ## Licensing and community
 
-DayZ Suite is independent, unofficial freeware. DayZ is a trademark of Bohemia Interactive a.s. Only use assets you have permission to modify and distribute. Third-party components retain their own licenses; the packages contain notices and build-package manifests. The application development repository remains private. [Earlier third-party source archives](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha) remain accessible; [RC4 third-party notices and source references](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/RC4-Third-Party-Notices.zip) provide current package manifests and links. Back up your projects and test exports in DayZ before publishing mods.
-
+DayZ Suite is independent, unofficial freeware. DayZ is a trademark of Bohemia Interactive a.s. Only use assets you have permission to modify and distribute. Third-party components retain their own licenses; the packages contain notices and build-package manifests. The application development repository remains private. [Earlier third-party source archives](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha) remain accessible; [RC6 third-party notices and source references](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/RC6-Third-Party-Notices.zip) provide current package manifests and links. Back up your projects and test exports in DayZ before publishing mods.
