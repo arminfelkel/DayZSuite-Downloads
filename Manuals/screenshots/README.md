@@ -19,4 +19,5 @@ Illustrations are real DayZ Suite captures, not simulated RC4 screens. Some were
 | texture-adjustments.jpg | Texture adjustments (earlier capture) |
 | texture-details.jpg | Texture detail and masking controls (earlier capture) |
 
-RC4-only features are described in text until the native release has been validated. Images illustrate the app's interface; game and Workshop content remains subject to its owners' permissions.
+RC4-specific controls not yet captured are described in text. The Linux installation guide uses the existing Home screenshot. Actual physical GPU and in-game validation are still required. Images illustrate the app's interface; game and Workshop content remains subject to its owners' permissions.
+
