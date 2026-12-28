@@ -1,5 +1,9 @@
 # Third-party runtime source information
 
+## 1.0.0 RC7 — Windows and Linux
+
+[RC7 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc7) · [RC7 third-party notices and exact build manifests](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/RC7-Third-Party-Notices.zip). Extracted directly from the tested RC7 packages. Consult their exact BUILD-PACKAGES.txt and licenses for version-specific source records. The MSYS2 and Ubuntu source repositories listed below remain relevant; use the matching version rather than assuming all RC4/RC6 dependencies are unchanged. Earlier corresponding-source archives remain available. The full corresponding-source audit for every dependency has not been independently verified. Contact the maintainer through Issues for matching source assistance; proprietary application code is not included.
+
 ## 1.0.0 RC6 — Windows and Linux
 
 [RC6 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc6) · [RC6 third-party notices and exact build manifests](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/RC6-Third-Party-Notices.zip). These were extracted from the original verified binary packages and include the runtime license files and exact package manifests. The Windows Qt Base 6.12.1-3, SVG and Image Formats 6.12.1-1, GLib 2.90.3-2 and GCC 16.2.0-9 match the RC4 versions listed below; Linux Qt Base, Qt Wayland, OpenCV and Python likewise use the versions listed below. Refer to the **RC6** manifest for all other versions and the relevant distribution source records. Earlier corresponding-source archives remain available. The full corresponding-source audit for all dependencies is not independently verified; contact the maintainer via Issues if any matching source cannot be obtained. The proprietary application source is not published.

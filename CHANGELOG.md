@@ -1,5 +1,14 @@
 # DayZ Suite — Changelog
 
+## 1.0.0 RC7 — Windows x64 and Linux x86_64
+
+- Enlarged asset hover thumbnails (160/256/320 px), fitted to visible geometry, with details on the right and bounded metadata.
+- Automatic hardware-aware resource profile, up to 16 preview workers and 2 GiB UI cache on capable systems; existing explicit selections retained.
+- Drag commands directly from the More tools menu to the toolbar, with automatic overflow and persistent order.
+- Preserve safe texture-encoding and resolution policies; apply the same cap to diagnostic PAA, and report actual packed PAA dimensions, format, storage and compressed mipmaps in Extras/Texture_Encoding_Report.txt.
+- Both platforms passed 59 native, 164 Python and 5 PBO-helper tests; Windows portable runtime audit and actual Linux X11/Wayland UI smoke tests also passed. Physical desktop/GPU and DayZ validation remain required.
+- [RC7 downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc7) · [Guides in six languages](Manuals/README.md).
+
 ## 1.0.0 RC6 — Windows x64 and Linux x86_64
 
 - Delayed, session-cached asset hover thumbnails: neutral 3D shape or original image, with size/disable settings and metadata-only fallback.

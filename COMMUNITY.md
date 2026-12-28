@@ -1,0 +1,17 @@
+# Community feedback
+
+Welcome to the DayZ Suite community. It is independent freeware for Windows and Linux.
+
+- **Questions and ideas:** [Discussions](https://github.com/arminfelkel/DayZSuite-Downloads/discussions).
+- **Reproducible bugs:** [Issues](https://github.com/arminfelkel/DayZSuite-Downloads/issues).
+- **Download and documentation:** [Releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases) · [Guides and manuals](Manuals/README.md).
+
+When reporting a problem, share only what helps reproduce it:
+
+1. DayZ Suite version (e.g. 1.0.0 RC7), operating system/distribution and, if relevant, GPU.
+2. Studio or menu, steps to reproduce, expected result and actual result.
+3. If helpful, a screenshot or relevant excerpt from the export report, with personal paths and private details removed.
+
+For Linux launch issues, mention Wayland or X11 and whether you launch by double-click or terminal. For export issues, mention the texture slot and settings, and include a relevant excerpt of Extras/Texture_Encoding_Report.txt. For decals, mention placement/rotation and in-game appearance.
+
+Please do not upload Steam credentials, private server details, signing keys, complete game files or unlicensed Workshop assets. Feedback is optional and public; no telemetry is required. Be respectful and use any of the six supported languages.
