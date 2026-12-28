@@ -1,10 +1,11 @@
 # DayZ Suite — Changelog
 
-## 1.0.0 RC4 — unreleased preview
+## 1.0.0 RC4 — Windows x64 and Linux x86_64
 
 - Shared Done editing workflow in all three studios; validated active edits are committed and released before master export.
 - Verified source-colour/UV selection parity for the G3 combat-pants slot; explicit saved overrides are retained.
-- Windows native tests: 57/57 passed; Linux build succeeded, 56/57 tests passed (compact button label outstanding). Physical GUI/GPU and DayZ testing remain required. No RC4 download yet.
+- Linux AppImage includes automatic XCB/XWayland or Wayland platform selection, uses host Fontconfig and preserves explicit platform overrides. Packaging-only correction; no changes to decal rendering or PAA/export.
+- Windows and Linux native tests: 57/57 each; packaged runtime checks and Linux GUI startup smoke tests passed. Physical GUI/GPU and DayZ testing remain required. [RC4 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc4).
 
 ## 1.0.0 RC3 — Windows x64 portable
 
@@ -56,5 +57,6 @@
 - Existing equipment collections, masks and export engine remain unchanged by this update.
 
 The candidate was built and tested in CI, but physical Windows/GPU and in-game verification remain required. Public binary distribution is pending review of dependency licenses.
+
 
 

@@ -1,32 +1,53 @@
-# DayZ Suite — Windows downloads
+# DayZ Suite — Windows & Linux
 
 ![DayZ Suite](dayz-suite.png)
 
-DayZ Suite is an independent community tool with Retexture Studio, Item Configuration Studio and Vehicle Paint Studio. Its application development repository remains private.
+**Freeware for the DayZ modding community.** DayZ Suite is an independent, unofficial desktop application for creating and organizing custom appearances, equipment configurations and vehicle liveries. It works with authorized, locally installed DayZ and Workshop assets, from design to mod packaging. No subscription is required.
 
-## Windows downloads
+## Features
 
-- [DayZ Suite 1.0.0 RC3 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc3)
-- [Download the portable Windows ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc3/DayZSuite-1.0.0-rc3-Windows-x64.zip)
-- [SHA-256 checksum](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc3/RC3-SHA256SUMS.txt)
-- [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases)
+- **Retexture Studio:** clothing, gear, weapons, animals and infected; patterns, colours, UV masks, independent decals and live 3D previews.
+- **Item Configuration Studio:** cargo dimensions, attachment slots and supported equipment settings.
+- **Vehicle Paint Studio:** vehicle bodies, parts, paint surfaces and custom liveries.
+- **Collection Wizard:** organized variants, batch texture and decal replacement, category-specific gameplay settings and linked inventory configurations.
+- **Resource library:** textures, patterns, masks, decals, materials and icons; search and organize local assets.
+- **Mod export:** PAA textures, separate PBO modules, configuration, classnames, economy XML, reports and preview images. Select export layout and texture encoding to suit your project.
+- Six interface/documentation languages: English, Deutsch, Español, Français, Русский and 繁體中文.
 
-The current Windows release candidate is **1.0.0 RC3**. All 56 native Windows tests and the portable runtime audit passed. Physical Windows GUI/GPU and DayZ testing remain required. Retired Windows application ZIPs are archived privately; [third-party source archives](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha) remain publicly accessible.
+## Download DayZ Suite 1.0.0 RC4
+
+| Platform | Package | Checksum |
+|---|---|---|
+| Windows x64 | [Portable ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Windows-x64.zip) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Windows-x64.zip.sha256) |
+| Linux x86_64 | [AppImage](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage.sha256) |
+
+[RC4 release notes and downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc4) · [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases)
+
+RC4 is a **release candidate**, not a final stable release. Native tests passed 57/57 on Windows and Linux. Physical Windows and Linux GUI/GPU and in-game DayZ validation remain required. The Linux AppImage targets modern x86_64 desktop systems, including Bazzite and SteamOS desktop mode, using Ubuntu 24.04 as its build baseline; compatibility is not certified on all distributions.
+
+### Windows
+
+Extract the complete portable ZIP into a writable folder, then run `Run-DayZSuite.cmd`. Keep the executable, DLLs, Qt plugins, Python runtime and helpers together. Do not launch from inside the ZIP.
+
+### Linux
+
+Download the AppImage. In your file manager, open **Properties → Permissions**, enable execution as a program and double-click the file in desktop mode. No separate installer, Wine or source compilation is needed. The launcher automatically selects XCB/XWayland when available, respecting a manually specified Qt platform. See the Linux installation guide for terminal diagnostics and a FUSE fallback.
 
 ## Manuals and user guides
 
-The online documentation is updated for **1.0.0 RC3**, including batch decal replacement, Fit decal, collections, inventory and vehicle workflows, texture storage and export checks. RC4-only improvements are marked as an unreleased preview. [Documentation index](Manuals/README.md) · [Screenshot notes](Manuals/screenshots/README.md).
+Online documentation covers RC4, with screenshots from real builds, batch decal replacement, Fit decal, Done editing, collections, inventory, vehicle workflows and export validation. [Documentation index](Manuals/README.md) · [Screenshot notes](Manuals/screenshots/README.md).
 
-| Language | Quick guide | User manual | Windows |
-|---|---|---|---|
-| English | [Guide](Manuals/USER_GUIDE.md) | [Manual](Manuals/USER_MANUAL.md) | [Windows installation](Manuals/WINDOWS_USER_GUIDE.md) |
-| Deutsch | [Anleitung](Manuals/USER_GUIDE_DE.md) | [Handbuch](Manuals/USER_MANUAL_DE.md) | [Windows-Installation](Manuals/WINDOWS_USER_GUIDE_DE.md) |
-| Español | [Guía](Manuals/USER_GUIDE_ES.md) | [Manual](Manuals/USER_MANUAL_ES.md) | [Instalación Windows](Manuals/WINDOWS_USER_GUIDE_ES.md) |
-| Français | [Guide](Manuals/USER_GUIDE_FR.md) | [Manuel](Manuals/USER_MANUAL_FR.md) | [Installation Windows](Manuals/WINDOWS_USER_GUIDE_FR.md) |
-| Русский | [Руководство](Manuals/USER_GUIDE_RU.md) | [Справочник](Manuals/USER_MANUAL_RU.md) | [Установка Windows](Manuals/WINDOWS_USER_GUIDE_RU.md) |
-| 繁體中文 | [指南](Manuals/USER_GUIDE_ZH_TW.md) | [手冊](Manuals/USER_MANUAL_ZH_TW.md) | [Windows 安裝](Manuals/WINDOWS_USER_GUIDE_ZH_TW.md) |
+| Language | Quick guide | User manual | Windows | Linux |
+|---|---|---|---|---|
+| English | [Guide](Manuals/USER_GUIDE.md) | [Manual](Manuals/USER_MANUAL.md) | [Windows installation](Manuals/WINDOWS_USER_GUIDE.md) | [Linux installation](Manuals/LINUX_USER_GUIDE.md) |
+| Deutsch | [Anleitung](Manuals/USER_GUIDE_DE.md) | [Handbuch](Manuals/USER_MANUAL_DE.md) | [Windows-Installation](Manuals/WINDOWS_USER_GUIDE_DE.md) | [Linux-Installation](Manuals/LINUX_USER_GUIDE_DE.md) |
+| Español | [Guía](Manuals/USER_GUIDE_ES.md) | [Manual](Manuals/USER_MANUAL_ES.md) | [Instalación Windows](Manuals/WINDOWS_USER_GUIDE_ES.md) | [Instalación en Linux](Manuals/LINUX_USER_GUIDE_ES.md) |
+| Français | [Guide](Manuals/USER_GUIDE_FR.md) | [Manuel](Manuals/USER_MANUAL_FR.md) | [Installation Windows](Manuals/WINDOWS_USER_GUIDE_FR.md) | [Installation Linux](Manuals/LINUX_USER_GUIDE_FR.md) |
+| Русский | [Руководство](Manuals/USER_GUIDE_RU.md) | [Справочник](Manuals/USER_MANUAL_RU.md) | [Установка Windows](Manuals/WINDOWS_USER_GUIDE_RU.md) | [Установка Linux](Manuals/LINUX_USER_GUIDE_RU.md) |
+| 繁體中文 | [指南](Manuals/USER_GUIDE_ZH_TW.md) | [手冊](Manuals/USER_MANUAL_ZH_TW.md) | [Windows 安裝](Manuals/WINDOWS_USER_GUIDE_ZH_TW.md) | [Linux 安裝](Manuals/LINUX_USER_GUIDE_ZH_TW.md) |
 
-Extract the complete portable ZIP and start `Run-DayZSuite.cmd`. Keep the executable, DLLs, Qt plugins, Python runtime and helpers together. Back up projects and test exports in DayZ.
 
-DayZ is a trademark of Bohemia Interactive a.s. DayZ Suite is independent, unofficial and freeware. Only use authorized assets. Third-party components retain their own licenses.
+## Licensing and community
+
+DayZ Suite is independent, unofficial freeware. DayZ is a trademark of Bohemia Interactive a.s. Only use assets you have permission to modify and distribute. Third-party components retain their own licenses; the packages contain notices and build-package manifests. The application development repository remains private. [Earlier third-party source archives](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha) remain accessible; [RC4 third-party notices and source references](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/RC4-Third-Party-Notices.zip) provide current package manifests and links. Back up your projects and test exports in DayZ before publishing mods.
 
