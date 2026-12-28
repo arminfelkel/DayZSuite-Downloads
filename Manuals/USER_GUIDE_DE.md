@@ -1,8 +1,8 @@
 # DayZ Suite — Kurzanleitung
 
-**1.0.0 RC6 · 28. Dezember 2026**
+**1.0.0 RC7 · 28. Dezember 2026**
 
-RC6 steht für Windows und Linux bereit. Englische Menübezeichnungen erleichtern die Orientierung. Echte Screenshots stammen teilweise aus früheren Builds mit weiterhin relevanten Elementen; neue Funktionen werden im Text erklärt.
+RC7 steht für Windows und Linux bereit. Englische Menübezeichnungen erleichtern die Orientierung. Echte Screenshots stammen teilweise aus früheren Builds mit weiterhin relevanten Elementen; neue Funktionen werden im Text erklärt.
 
 ## 1. Installation und Start
 
@@ -96,4 +96,18 @@ Alle Änderungen und Projekt speichern. **Review & export**: Warnungen und Abhä
 
 - **Linux-Farbauswahl und Vollbild:** Unter Wayland mit Pick colour from workspace… im Farbdialog eine sichtbare App-Grafik oder 3D-Vorschau abtasten, statt den gesamten Desktop zu erfassen. Vollbild über die Viewport-Funktion ein- und ausschalten. Beide Abläufe wurden im tatsächlichen AppImage unter X11 und Wayland geprüft. Je 58 native und 162 Python-Regressionstests unter Windows und Linux bestanden; Prüfungen auf realer Hardware und in DayZ bleiben erforderlich.
 
-Die geprüften Binärpakete enthalten ältere Handbücher; die aktuellen RC6-Anleitungen online oder als separate Dokumentations-ZIP im RC6-Release nutzen.
+
+
+### RC7 — schnellere Arbeitsfläche und überprüfbarer Export
+
+- **Vorschau beim Darüberfahren:** Settings → Asset hover previews → Small (160 px), Medium (256 px), Large (320 px) oder Off. Das Vorschaubild wird an die sichtbare Modellgeometrie angepasst; rechts stehen die Details. Die neutrale Modellvorschau zeigt keine Originalfarben. Bei nicht unterstützten Assets erscheinen möglicherweise nur Metadaten.
+
+- **Adaptive Ressourcen:** Settings → Performance profile → Automatic (hardware-aware). Neue Installationen verwenden Automatic; vorhandene explizite Profile bleiben erhalten. Leistungsfähige Rechner können bis zu 16 Vorschau-Threads und ein UI-Cache-Budget von 2 GiB nutzen. Der verfügbare Speicher wird außerhalb von Sammlungsaufgaben regelmäßig geprüft. Lightweight, Balanced und High quality bleiben auswählbar. Dies sind Obergrenzen, keine erzwungenen Speicherbelegungen; GPU-Limits sind separat. Gespeicherte Exporteinstellungen bleiben unverändert.
+
+- **Symbolleiste:** Befehle innerhalb der oberen Leiste oder aus … / More tools an die gewünschte Position ziehen. Auf More tools ablegen, um die Priorität zu senken. Nachfolgende Befehle wandern bei Platzmangel ins Menü; Export Mod bleibt angeheftet und die Reihenfolge gespeichert. Alternativ Customize toolbar… verwenden.
+
+- **Texturcodierung prüfen:** Collection Wizard → Mod setup → Texture encoding: Auto wählt DXT1 für vollständig deckende Texturen und DXT5 für Alpha, Compatibility verwendet DXT5. Optionales LZO komprimiert Mipmaps nur bei geringerer Größe verlustfrei. Texture resolution → 2048 begrenzt geeignete deckende Farbtexturen; Decals, Alpha und materialgebundene Fahrzeugatlanten bleiben geschützt. Original resolution verkleinert nicht. Vor Export speichern. Extras/Texture_Encoding_Report.txt zeigt Formate, Abmessungen, gespeicherte Größen und komprimierte Mipmaps der endgültigen PBO/PAA-Dateien. Die Schätzung im Assistenten ist kein garantierter Gesamtwert. Gründe für beibehaltene Auflösungen im Exportbericht prüfen; Decals erhalten und im Spiel testen.
+
+RC7 bestand je Plattform 59 native, 164 Python- und 5 PBO-Hilfstests; AppImage-UI-Tests unter X11/Wayland und die Windows-Laufzeitprüfung waren erfolgreich. Physische Desktop-/GPU- und DayZ-Tests bleiben erforderlich.
+
+Die geprüften Binärpakete enthalten ältere Handbücher; die aktuellen RC7-Anleitungen online oder als separate Dokumentations-ZIP im RC7-Release nutzen.

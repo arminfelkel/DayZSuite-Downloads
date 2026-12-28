@@ -1,8 +1,8 @@
 # DayZ Suite — Guide rapide
 
-**1.0.0 RC6 · 28 décembre 2026**
+**1.0.0 RC7 · 28 décembre 2026**
 
-RC6 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
+RC7 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
 
 ## 1. Installation et démarrage
 
@@ -96,4 +96,18 @@ Enregistrez les modifications et le projet. **Review & export** : vérifiez aler
 
 - **Couleur et plein écran Linux :** sous Wayland, utilisez Pick colour from workspace… dans le sélecteur de couleur pour prélever un pixel d’une image ou d’une vue 3D de l’application, sans capturer tout le bureau. Utilisez l’action plein écran de la vue et son retour. Ces parcours ont été vérifiés dans l’AppImage réelle sous X11 et Wayland. 58 tests natifs et 162 tests Python ont réussi sur chaque plateforme ; validation matérielle et en jeu encore nécessaire.
 
-Les binaires vérifiés incluent des manuels plus anciens ; consultez les guides RC6 en ligne ou téléchargez séparément le ZIP de documentation actualisé sur la page RC6.
+
+
+### RC7 — espace de travail plus rapide et exportations vérifiables
+
+- **Aperçu au survol :** Settings → Asset hover previews → Small (160 px), Medium (256 px), Large (320 px) ou Off. La miniature est ajustée à la géométrie visible et les détails apparaissent à droite. Le modèle neutre ne montre pas les couleurs d’origine ; les ressources non prises en charge peuvent n’afficher que les métadonnées.
+
+- **Ressources adaptatives :** Settings → Performance profile → Automatic (hardware-aware). Les nouvelles installations utilisent Automatic ; les profils explicites existants sont conservés. Sur les machines adaptées, jusqu’à 16 tâches d’aperçu et un budget de cache UI de 2 Gio sont disponibles. La mémoire disponible est vérifiée régulièrement hors des opérations de collection. Lightweight, Balanced et High quality restent disponibles. Ce sont des limites, pas des allocations imposées ; les limites GPU sont distinctes. Les réglages d’exportation enregistrés restent inchangés.
+
+- **Barre d’outils :** faites glisser une commande dans la rangée supérieure ou depuis … / More tools. Déposez-la sur More tools pour réduire sa priorité. Les commandes suivantes passent dans le menu si la place manque ; Export Mod reste fixe et l’ordre est mémorisé. Customize toolbar… est une autre méthode.
+
+- **Vérifier l’encodage :** Collection Wizard → Mod setup → Texture encoding : Auto utilise DXT1 pour les textures entièrement opaques et DXT5 pour l’alpha ; Compatibility utilise DXT5. LZO facultatif compresse les mipmaps sans perte uniquement si leur taille diminue. Texture resolution → 2048 limite les textures couleur opaques éligibles ; les atlas avec décalques, alpha ou matériaux de véhicules liés restent protégés. Original resolution ne réduit pas la taille. Enregistrez avant l’exportation. Extras/Texture_Encoding_Report.txt indique les formats, dimensions, tailles stockées et mipmaps compressés des PBO/PAA finaux. L’estimation ne garantit pas la taille totale. Consultez le rapport d’exportation pour les raisons de conservation de résolution et testez dans DayZ.
+
+RC7 a réussi 59 tests natifs, 164 Python et 5 de l’assistant PBO par plateforme, les tests d’interface AppImage sous X11/Wayland et l’audit de l’environnement Windows portable. Les essais sur bureau/GPU réel et dans DayZ restent nécessaires.
+
+Les binaires vérifiés incluent des manuels plus anciens ; consultez les guides RC7 en ligne ou téléchargez séparément le ZIP de documentation actualisé sur la page RC7.

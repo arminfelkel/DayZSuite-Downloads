@@ -1,8 +1,8 @@
 # DayZ Suite — User manual
 
-**1.0.0 RC6 · 28 December 2026**
+**1.0.0 RC7 · 28 December 2026**
 
-RC6 is available for Windows and Linux. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
+RC7 is available for Windows and Linux. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
 
 ## 1. Install and open
 
@@ -94,7 +94,21 @@ Save every active edit and project. In **Review & export**, review warnings and 
 
 - **Linux colour and fullscreen:** on Wayland, use Pick colour from workspace… inside the colour dialog to sample a visible application image or viewport, rather than relying on unrestricted desktop screen capture. Use the viewport fullscreen action and its restore control. Both were tested in the actual AppImage on X11 and Wayland. Windows portable validation and the Linux packaged tests passed: 58 native tests and 162 Python regression tests each. Physical GUI/GPU and in-game validation remain required.
 
-The tested binaries have earlier embedded manuals; consult the current RC6 online guides or download the separate updated documentation ZIP from the RC6 release.
+
+
+### RC7 — faster workspace and verifiable exports
+
+- **Hover preview:** Settings → Asset hover previews → Small (160 px), Medium (256 px), Large (320 px) or Off. The thumbnail is fitted to visible model geometry with details on the right. A neutral model preview is not a colour preview; unsupported assets may show metadata only.
+
+- **Adaptive resources:** Settings → Performance profile → Automatic (hardware-aware). New installations use Automatic; existing explicit profiles are preserved. On capable computers it can use up to 16 preview workers and a 2 GiB UI cache budget; available memory is checked periodically outside collection jobs. Lightweight, Balanced and High quality remain selectable. These limits are not forced allocations; GPU upload caps are separate. This does not change saved export settings.
+
+- **Toolbar:** drag a command within the top row or from the … / More tools popup to its preferred position. Drop it on More tools to lower its priority. Following commands move into overflow when space runs out; Export Mod stays pinned and the order persists. Customize toolbar… is an alternative.
+
+- **Verify texture encoding:** Collection Wizard → Mod setup → Texture encoding: Auto uses DXT1 for fully opaque output and DXT5 for alpha. Compatibility uses DXT5. Optional LZO only compresses mipmaps when smaller without changing decoded pixels. Texture resolution → 2048 limits eligible opaque colour textures; decal, alpha and material-linked vehicle atlases remain protected. The original resolution setting does not downsize. Save before exporting. Open Extras/Texture_Encoding_Report.txt to see actual final PBO and PAA header formats, dimensions, stored sizes and compressed mipmaps; the wizard estimate is not a guaranteed total. Check the export report for the reasons protected textures retain original size. Preserve decals and test representative items in DayZ.
+
+RC7 passed 59 native, 164 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
+
+The tested binaries have earlier embedded manuals; consult the current RC7 online guides or download the separate updated documentation ZIP from the RC7 release.
 
 
 ## 10. Reference and troubleshooting

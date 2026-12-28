@@ -1,8 +1,8 @@
 # DayZ Suite — 快速指南
 
-**1.0.0 RC6 · 2026 年 12 月 28 日**
+**1.0.0 RC7 · 2026 年 12 月 28 日**
 
-RC6 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
+RC7 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
 
 ## 1. 安裝及啟動
 
@@ -96,4 +96,18 @@ Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行
 
 - **Linux 取色與全螢幕：** Wayland 的色彩對話框可使用 Pick colour from workspace…，從應用程式內的圖片或 3D 視窗取色，無須擷取整個桌面。使用預覽區的全螢幕按鈕進入和返回。實際 AppImage 已在 X11 與 Wayland 通過測試。Windows 與 Linux 各通過 58 項原生及 162 項 Python 回歸測試，仍需實體硬體和 DayZ 遊戲驗證。
 
-已驗證的執行檔套件含較早版本的手冊；請參閱 RC6 線上指南或從 RC6 版本頁另外下載更新後的文件 ZIP。
+
+
+### RC7 — 更快速的工作區與可驗證的匯出
+
+- **滑鼠懸停預覽：** Settings → Asset hover previews → Small（160 px）、Medium（256 px）、Large（320 px）或 Off。縮圖依可見模型幾何調整大小，詳細資訊位於右側。中性模型預覽不顯示原始色彩；不支援的資產可能只顯示中繼資料。
+
+- **自適應資源：** Settings → Performance profile → Automatic (hardware-aware)。新安裝預設使用 Automatic；先前明確選擇的設定保留。效能足夠的電腦可使用最多 16 個預覽工作執行緒及 2 GiB 介面快取預算；在非集合工作期間定期檢查可用記憶體。仍可選 Lightweight、Balanced 或 High quality。這些是上限，不是強制配置；GPU 上傳限制另計。已儲存的匯出設定不會變更。
+
+- **工具列：** 將命令在頂部列內或從 … / More tools 選單拖到想要的位置。拖到 More tools 可降低優先順序。空間不足時，後續命令移至選單；Export Mod 固定顯示，順序會儲存。也可使用 Customize toolbar…。
+
+- **驗證材質編碼：** Collection Wizard → Mod setup → Texture encoding：Auto 對完全不透明材質使用 DXT1，對含 Alpha 材質使用 DXT5；Compatibility 使用 DXT5。選用的 LZO 僅在較小時無損壓縮 mipmap。Texture resolution → 2048 限制符合條件的不透明色彩材質；含貼花、Alpha 或車輛材質連結的圖集維持保護。Original resolution 不縮小。匯出前先儲存。Extras/Texture_Encoding_Report.txt 顯示最終 PBO/PAA 標頭格式、尺寸、儲存大小和壓縮 mipmap；精靈估算不保證總大小。查看匯出報告中保留解析度的原因，並在 DayZ 測試。
+
+RC7 每個平台通過 59 個原生測試、164 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。
+
+已驗證的執行檔套件含較早版本的手冊；請參閱 RC7 線上指南或從 RC7 版本頁另外下載更新後的文件 ZIP。

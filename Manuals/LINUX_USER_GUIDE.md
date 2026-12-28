@@ -1,22 +1,25 @@
 # DayZ Suite — Linux installation
 
-**1.0.0 RC6 · 28 December 2026**
+**1.0.0 RC7 · 28 December 2026**
 
-- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Linux-x86_64.AppImage)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc6/DayZSuite-1.0.0-rc6-Linux-x86_64.AppImage.sha256)
+- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/DayZSuite-1.0.0-rc7-Linux-x86_64.AppImage)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/DayZSuite-1.0.0-rc7-Linux-x86_64.AppImage.sha256)
 
 Download the AppImage to a writable folder. In your file manager, open Properties → Permissions and enable executing the file as a program, then double-click from desktop mode. No compilation or Wine is needed. The launcher prefers a live Wayland compositor, falls back to XCB/XWayland when DISPLAY is available and respects an explicit QT_QPA_PLATFORM setting. If startup fails, run from a terminal to capture diagnostics; you may try `QT_QPA_PLATFORM=xcb` or `QT_QPA_PLATFORM=wayland` explicitly. On systems without working FUSE, try the AppImage extraction fallback. The build uses Ubuntu 24.04 as a baseline; Bazzite, SteamOS and other distributions are targets, not certified platforms. Back up projects, scan only authorized local DayZ/Workshop assets, and test exports in DayZ.
 
 ```bash
-sha256sum -c DayZSuite-1.0.0-rc6-Linux-x86_64.AppImage.sha256
-chmod +x DayZSuite-1.0.0-rc6-Linux-x86_64.AppImage
-./DayZSuite-1.0.0-rc6-Linux-x86_64.AppImage
+sha256sum -c DayZSuite-1.0.0-rc7-Linux-x86_64.AppImage.sha256
+chmod +x DayZSuite-1.0.0-rc7-Linux-x86_64.AppImage
+./DayZSuite-1.0.0-rc7-Linux-x86_64.AppImage
 # FUSE fallback
-./DayZSuite-1.0.0-rc6-Linux-x86_64.AppImage --appimage-extract-and-run
+./DayZSuite-1.0.0-rc7-Linux-x86_64.AppImage --appimage-extract-and-run
 ```
 
 ![DayZ Suite](screenshots/home-studios.jpg)
 
 [Guide](USER_GUIDE.md) · [Manual](USER_MANUAL.md)
 
-The tested binaries have earlier embedded manuals; consult the current RC6 online guides or download the separate updated documentation ZIP from the RC6 release.
+The tested binaries have earlier embedded manuals; consult the current RC7 online guides or download the separate updated documentation ZIP from the RC7 release.
+
+
+RC7 passed 59 native, 164 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
