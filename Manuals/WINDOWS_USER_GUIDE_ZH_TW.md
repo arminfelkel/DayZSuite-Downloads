@@ -1,22 +1,23 @@
 # DayZ Suite — Windows 安裝
 
-**1.0.0 RC3 · RC4 preview · 27 December 2026**
+**1.0.0 RC4 · 2026 年 12 月 28 日**
 
-RC3 是目前可用的 Windows x64 可攜式版本。RC4 尚未發布；較舊 Alpha 版本不包含所有新功能。
+RC4 為目前的 Windows x64 可攜式版本。
 
-- [RC3 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc3)
-- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc3/DayZSuite-1.0.0-rc3-Windows-x64.zip)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc3/RC3-SHA256SUMS.txt)
+- [RC4 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc4)
+- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Windows-x64.zip)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Windows-x64.zip.sha256)
 
-1. 從版本頁下載完整 ZIP 與校驗碼。在 PowerShell 比較 SHA-256 與 RC3-SHA256SUMS.txt 內的值。不一致時重新下載。
+1. 從版本頁下載完整 ZIP 與校驗碼。在 PowerShell 比較 SHA-256 與 DayZSuite-1.0.0-rc4-Windows-x64.zip.sha256 內的值。不一致時重新下載。
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc3-Windows-x64.zip
+   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc4-Windows-x64.zip
    ```
 
-2. 將所有檔案解壓到可寫入的資料夾，例如 Documents\DayZSuite-RC3。在該資料夾啟動 Run-DayZSuite.cmd，不要在 ZIP 內直接執行。EXE、DLL、Qt 外掛、Python 及輔助工具必須放在一起。通常不需要安裝程式或系統管理員權限。勿覆蓋既有專案。
+2. 將所有檔案解壓到可寫入的資料夾，例如 Documents\DayZSuite-RC4。在該資料夾啟動 Run-DayZSuite.cmd，不要在 ZIP 內直接執行。EXE、DLL、Qt 外掛、Python 及輔助工具必須放在一起。通常不需要安裝程式或系統管理員權限。勿覆蓋既有專案。
 3. 若無法啟動，檢查解壓縮、空間、安全軟體隔離及啟動診斷。勿停用安全保護，並確認官方下載來源。掃描本機 DayZ 及 Workshop 內容。備份專案、測試模組並保留報告。仍需要實體 Windows GUI/GPU 與 DayZ 測試。
 
 ![Home — DayZ Suite](screenshots/home-studios.jpg)
 
 [指南](USER_GUIDE_ZH_TW.md) · [手冊](USER_MANUAL_ZH_TW.md)
+

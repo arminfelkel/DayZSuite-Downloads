@@ -1,12 +1,12 @@
 # DayZ Suite — Guía rápida
 
-**1.0.0 RC3 (disponible) · Avance de RC4 · 27 de diciembre de 2026**
+**1.0.0 RC4 · 28 de diciembre de 2026**
 
-RC3 es la descarga pública de Windows; RC4 aún está en validación. Se conservan las etiquetas inglesas de los controles para identificarlos en cualquier idioma. Las capturas son reales, algunas de versiones anteriores; las novedades exclusivas de RC4 se describen en texto.
+RC4 está disponible para Windows y Linux. Se conservan las etiquetas inglesas de los controles. Algunas capturas reales son de versiones anteriores con controles vigentes; las novedades se explican en texto.
 
 ## 1. Instalación e inicio
 
-En Windows, extraiga el ZIP portátil x64 completo en una carpeta con permiso de escritura y ejecute `Run-DayZSuite.cmd`. Mantenga juntos EXE, DLL, complementos Qt, Python y herramientas auxiliares. No ejecute desde dentro del ZIP. Consulte [instalación de Windows](WINDOWS_USER_GUIDE_ES.md). En Linux/Bazzite compile las fuentes correspondientes en su distrobox `dayz-dev`; el ZIP de Windows no es una compilación Linux. Use solo recursos autorizados.
+En Windows, extraiga el ZIP portátil x64 completo en una carpeta con permiso de escritura y ejecute `Run-DayZSuite.cmd`. Mantenga juntos EXE, DLL, complementos Qt, Python y herramientas auxiliares. No ejecute desde dentro del ZIP. Consulte [instalación de Windows](WINDOWS_USER_GUIDE_ES.md). En Linux, descarga la AppImage nativa x86_64, permite su ejecución en las propiedades y haz doble clic en el modo escritorio. Consulta [instalación en Linux](LINUX_USER_GUIDE_ES.md).
 
 **Home** presenta tres estudios con biblioteca de activos a la izquierda, espacio central, propiedades a la derecha y biblioteca de recursos abajo. En Settings cambie idioma y tema; arrastre comandos o use `…` → Customize toolbar. Export Mod permanece accesible. Abra y guarde proyectos desde la barra.
 
@@ -76,10 +76,11 @@ Guarde ediciones y proyecto. En **Review & export** revise avisos y dependencias
 
 ![Opciones de exportación, captura anterior](screenshots/collection-export-991.jpg)
 
-## 9. Avance RC4 — no incluido en RC3
+## 9. Novedades de RC4
 
 - Save project guarda cambios válidos y mantiene el editor. **Done editing**, barra o menú principal de los tres estudios, guarda/libera el objeto y abre el asistente. Cambiar estudio, abrir asistente o exportar confirma ediciones válidas antes de liberar. Formularios incompletos, decals sin ubicación, fuentes ambiguas y fallos de escritura bloquean; use Apply/Done o Back, finalice/cancele colocación, resuelva fuente. Añada diseño de vehículo independiente a colección o guárdelo aparte.
 - **G3:** abra variante masculina Altitude, Model / texture slot → color CombatPants, no Belt. Compruebe máscara y Replacement strength. RC4 iguala alias UV/fuente verificados con exportación y prioriza pantalón. Si 0 % estaba guardado y desea reemplazo, ajuste 100 %, guarde, Done editing. No cambie cinturón ni máscaras. Reabra; verifique informe, modelos hombre/mujer/suelo y juego. No se sobrescribe un 0 % explícito.
-- Retroalimentación de multiselección mejorada; orientación de RC3 y motor PAA/exportación sin cambios. Windows 57/57 pruebas nativas; Linux compilado, 56/57, queda una prueba de botón compacto. Faltan pruebas físicas GUI/GPU y DayZ. RC4 no publicado.
+- Mejor selección múltiple. Se mantienen la orientación de calcomanías de RC3 y el motor PAA/exportación. Pruebas nativas: 57/57 tanto Windows como Linux. Faltan pruebas físicas GUI/GPU y DayZ.
 
 [Lee el manual completo](USER_MANUAL_ES.md)
+

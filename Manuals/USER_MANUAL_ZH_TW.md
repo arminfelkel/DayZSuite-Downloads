@@ -1,12 +1,12 @@
 # DayZ Suite — 使用者手冊
 
-**1.0.0 RC3（已提供）· RC4 預覽 · 2026 年 12 月 27 日**
+**1.0.0 RC4 · 2026 年 12 月 28 日**
 
-RC3 為目前公開的 Windows 下載版本；RC4 仍在驗證，尚未發佈。保留英文介面名稱以便在不同語言中找到功能。以下皆為真實截圖，部分來自較早的版本；僅 RC4 提供的功能以文字說明。
+RC4 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
 
 ## 1. 安裝及啟動
 
-Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行 `Run-DayZSuite.cmd`。EXE、DLL、Qt 外掛、Python 執行環境與輔助程式須放在一起。勿直接從 ZIP 執行。參閱 [Windows 安裝](WINDOWS_USER_GUIDE_ZH_TW.md)。Linux/Bazzite：在已設定的 `dayz-dev` distrobox 編譯對應原始碼，Windows ZIP 並非 Linux 版本。僅使用有權修改的遊戲及模組資產。
+Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行 `Run-DayZSuite.cmd`。EXE、DLL、Qt 外掛、Python 執行環境與輔助程式須放在一起。勿直接從 ZIP 執行。參閱 [Windows 安裝](WINDOWS_USER_GUIDE_ZH_TW.md). Linux：下載原生 x86_64 AppImage，在檔案屬性允許執行，並在桌面模式雙擊。參閱 [Linux 安裝](LINUX_USER_GUIDE_ZH_TW.md)。
 
 **Home** 提供三個工作室：左側資產庫、中央工作區、右側屬性／工具、下方資源庫。Settings 設定語言和主題；拖曳工具或用 `…` → Customize toolbar 自訂工具列。Export Mod 保持容易操作。由工具列開啟及儲存專案。
 
@@ -76,11 +76,11 @@ Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行
 
 ![匯出選項（較早截圖）](screenshots/collection-export-991.jpg)
 
-## 9. RC4 預覽 — 尚未包含在 RC3 下載
+## 9. RC4 改善項目
 
 - Save project 儲存已驗證修改並保持編輯器。三個工作室的工具列或主選單 **Done editing** 儲存及釋放物品編輯，返回集合精靈。切換工作室、開啟精靈或匯出會先完成有效修改。未完成的物品欄表單、未定位貼花、未驗證來源、寫入失敗仍會阻止操作；使用 Apply/Done 或 Back、完成／取消定位、解決來源。獨立車輛草稿先加入集合或另存。
 - **G3：** 開啟確切男性 Altitude G3 變體，Model / texture slot 選 CombatPants 色彩槽，非 Belt。檢查 Replacement strength 及遮罩。RC4 使編輯器與匯出的已驗證來源／UV 別名一致，優先選褲子。之前明確儲存 0% 且確實想替換時設為 100%，儲存並 Done editing。保留皮帶和遮罩。重開專案、檢查報告及男女／地面模型、遊戲效果；不會自動覆蓋明確的 0%。
-- 多選回饋改善；RC3 貼花方向、PAA 與匯出核心保留。Windows 原生測試 57/57；Linux 編譯成功、56/57，一項緊湊按鈕測試未通過。仍需實機 GUI/GPU 與 DayZ 驗證；RC4 尚未發佈。
+- 改善多選回饋，保留 RC3 貼花方向及 PAA／匯出核心。Windows 和 Linux 原生測試各 57/57 通過；仍需實機 GUI/GPU 與 DayZ 驗證。
 
 ## 10. 參考與疑難排解
 
@@ -108,13 +108,5 @@ Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行
 
 ### Linux / Bazzite
 
-若持有對應且獲授權的原始碼套件，請設定 C++20、CMake、Ninja、Qt 6（Widgets、OpenGL、SVG、SQL、Concurrent）、OpenCV 及 Python 3。在解壓後的目錄執行：
+建議使用原生 AppImage。參閱 [Linux 安裝](LINUX_USER_GUIDE_ZH_TW.md) 的桌面啟動、校驗及疑難排解。無需編譯。
 
-```bash
-distrobox enter dayz-dev
-cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
-cmake --build build --target DayZRetextureStudio --parallel 4
-./build/DayZRetextureStudio
-```
-
-低規格電腦可降低平行編譯數量。Windows 下載儲存庫未提供 Linux 執行檔。DayZ Suite 為獨立社群工具，非 Bohemia Interactive 官方產品。

@@ -1,0 +1,21 @@
+# DayZ Suite — Linux installation
+
+**1.0.0 RC4 · 28 December 2026**
+
+- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage.sha256)
+
+Download the AppImage to a writable folder. In your file manager, open Properties → Permissions and enable executing the file as a program, then double-click from desktop mode. No compilation or Wine is needed. The launcher chooses XCB/XWayland when DISPLAY is available and Wayland otherwise. If startup fails, run from a terminal to capture diagnostics; you may try `QT_QPA_PLATFORM=xcb` or `QT_QPA_PLATFORM=wayland` explicitly. On systems without working FUSE, try the AppImage extraction fallback. The build uses Ubuntu 24.04 as a baseline; Bazzite, SteamOS and other distributions are targets, not certified platforms. Back up projects, scan only authorized local DayZ/Workshop assets, and test exports in DayZ.
+
+```bash
+sha256sum -c DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage.sha256
+chmod +x DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage
+./DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage
+# FUSE fallback
+./DayZSuite-1.0.0-rc4-Linux-x86_64.AppImage --appimage-extract-and-run
+```
+
+![DayZ Suite](screenshots/home-studios.jpg)
+
+[Guide](USER_GUIDE.md) · [Manual](USER_MANUAL.md)
+

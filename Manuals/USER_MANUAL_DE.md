@@ -1,12 +1,12 @@
 # DayZ Suite — Benutzerhandbuch
 
-**1.0.0 RC3 (verfügbar) · RC4-Vorschau · 27. Dezember 2026**
+**1.0.0 RC4 · 28. Dezember 2026**
 
-RC3 ist der aktuelle öffentliche Windows-Download. RC4 wird noch geprüft und ist nicht veröffentlicht. Englische Menübezeichnungen erleichtern die Orientierung in jeder Sprache. Die echten Screenshots stammen zum Teil aus früheren Builds mit weiterhin relevanten Bedienelementen; neue RC4-Funktionen werden im Text erläutert.
+RC4 steht für Windows und Linux bereit. Englische Menübezeichnungen erleichtern die Orientierung. Echte Screenshots stammen teilweise aus früheren Builds mit weiterhin relevanten Elementen; neue Funktionen werden im Text erklärt.
 
 ## 1. Installation und Start
 
-Unter Windows das vollständige portable x64-Archiv in einen beschreibbaren Ordner entpacken und `Run-DayZSuite.cmd` starten. EXE, DLLs, Qt-Plug-ins, Python-Laufzeit und Hilfsprogramme zusammenlassen. Nicht direkt aus dem ZIP starten. Siehe [Windows-Installation](WINDOWS_USER_GUIDE_DE.md). Unter Linux/Bazzite die passende Quellversion in der eingerichteten `dayz-dev`-Distrobox kompilieren; das Windows-ZIP ist kein Linux-Build. Nur zur Bearbeitung freigegebene Spiel- und Mod-Ressourcen verwenden.
+Unter Windows das vollständige portable x64-Archiv in einen beschreibbaren Ordner entpacken und `Run-DayZSuite.cmd` starten. EXE, DLLs, Qt-Plug-ins, Python-Laufzeit und Hilfsprogramme zusammenlassen. Nicht direkt aus dem ZIP starten. Siehe [Windows-Installation](WINDOWS_USER_GUIDE_DE.md). Unter Linux das native x86_64-AppImage herunterladen, in den Dateieigenschaften die Ausführung erlauben und im Desktopmodus doppelklicken. Siehe [Linux-Installation](LINUX_USER_GUIDE_DE.md).
 
 **Home** bietet drei Studios mit gemeinsamer Asset Library links, Arbeitsbereich in der Mitte, Eigenschaften rechts und Resource Library unten. Sprache und Design unter Settings ändern. Befehle ziehen oder über `…` → Customize toolbar anordnen. Export Mod bleibt gut erreichbar. Projekte über die Werkzeugleiste öffnen und speichern.
 
@@ -76,11 +76,11 @@ Alle Änderungen und Projekt speichern. **Review & export**: Warnungen und Abhä
 
 ![Exportoptionen (ältere Aufnahme)](screenshots/collection-export-991.jpg)
 
-## 9. RC4-Vorschau — noch nicht im RC3-Download
+## 9. Neuerungen in RC4
 
 - Save project speichert geprüfte Änderungen bei offenem Editor. **Done editing** (Werkzeugleiste/Hauptmenü aller drei Studios) speichert gültige Änderungen, gibt das Objekt frei und öffnet den Wizard. Studiowechsel, Wizard und Export übernehmen gültige Sammlungsänderungen zuvor automatisch. Unfertige Inventarformulare, unplatzierte Decals, ungelöste Quellen und Schreibfehler blockieren weiterhin. Apply/Done oder Back nutzen, Platzierung abschließen/abbrechen, Quelle prüfen. Eigenständige Fahrzeugentwürfe hinzufügen oder separat speichern.
 - **G3 CombatPants:** die genaue männliche Altitude-G3-Variante öffnen, Model / texture slot → CombatPants-Farbslot statt Belt wählen. Replacement strength und Maske prüfen. RC4 gleicht verifizierte Quell-/UV-Aliasse zwischen Editor und Export ab und priorisiert CombatPants. Falls zuvor explizit 0 % gespeichert: bei gewünschtem Ersatz auf 100 % setzen, speichern, Done editing. Gürtel und Masken nicht verändern. Erneut öffnen, Report sowie Boden-/Frauen-/Männermodelle und Spiel prüfen. Gespeicherte 0 % werden nicht automatisch überschrieben.
-- Verbesserte Mehrfachauswahl-Rückmeldung. RC3-Decal-Orientierung und PAA-/Exportkern bleiben erhalten. RC4: Windows 57/57 native Tests, Linux Build und 56/57 Tests; ein Kompaktbutton-Test offen. Physische GUI/GPU- und DayZ-Prüfung ausstehend; RC4 nicht veröffentlicht.
+- Verbesserte Mehrfachauswahl; Decal-Orientierung und PAA-/Exportkern aus RC3 bleiben erhalten. Native Tests: Windows und Linux jeweils 57/57. Physische GUI/GPU- und DayZ-Prüfung ausstehend.
 
 ## 10. Referenz und Fehlerbehebung
 
@@ -108,13 +108,5 @@ Collage und Einzelfotos mit dem kodierten Ergebnis vergleichen. Klassennamen, Ab
 
 ### Linux / Bazzite
 
-Mit dem passenden autorisierten Quellpaket in einer Umgebung mit C++20, CMake, Ninja, Qt 6 (Widgets, OpenGL, SVG, SQL, Concurrent), OpenCV und Python 3 aus dem entpackten Verzeichnis starten:
+Das native AppImage ist der empfohlene Linux-Download. Siehe [Linux-Installation](LINUX_USER_GUIDE_DE.md) für Desktopstart, Prüfsumme und Fehlerdiagnose. Eine Kompilierung ist nicht erforderlich.
 
-```bash
-distrobox enter dayz-dev
-cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
-cmake --build build --target DayZRetextureStudio --parallel 4
-./build/DayZRetextureStudio
-```
-
-Auf kleinen Systemen Parallelität reduzieren. Das Windows-Download-Repository enthält keine Linux-Anwendung. DayZ Suite ist ein unabhängiges Community-Werkzeug, kein offizielles Produkt von Bohemia Interactive.

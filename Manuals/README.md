@@ -1,14 +1,15 @@
 # DayZ Suite — Documentation
 
-**1.0.0 RC3 (available) · RC4 preview · 27 December 2026**
+**1.0.0 RC4 · Windows & Linux · 28 December 2026**
 
-All six language editions cover the three studios, collection categories, batch decal replacement, export settings and validation. RC4-only controls are explicitly marked as preview. See the [screenshot notes](screenshots/README.md).
+All six language editions cover the three studios, collection categories, batch decal replacement, export settings and validation. The RC4 editing-session and G3 improvements are included. See the [screenshot notes](screenshots/README.md).
 
-| Language | Quick guide | User manual | Windows |
-|---|---|---|---|
-| English | [Guide](USER_GUIDE.md) | [Manual](USER_MANUAL.md) | [Windows installation](WINDOWS_USER_GUIDE.md) |
-| Deutsch | [Anleitung](USER_GUIDE_DE.md) | [Handbuch](USER_MANUAL_DE.md) | [Windows-Installation](WINDOWS_USER_GUIDE_DE.md) |
-| Español | [Guía](USER_GUIDE_ES.md) | [Manual](USER_MANUAL_ES.md) | [Instalación Windows](WINDOWS_USER_GUIDE_ES.md) |
-| Français | [Guide](USER_GUIDE_FR.md) | [Manuel](USER_MANUAL_FR.md) | [Installation Windows](WINDOWS_USER_GUIDE_FR.md) |
-| Русский | [Руководство](USER_GUIDE_RU.md) | [Справочник](USER_MANUAL_RU.md) | [Установка Windows](WINDOWS_USER_GUIDE_RU.md) |
-| 繁體中文 | [指南](USER_GUIDE_ZH_TW.md) | [手冊](USER_MANUAL_ZH_TW.md) | [Windows 安裝](WINDOWS_USER_GUIDE_ZH_TW.md) |
+| Language | Quick guide | User manual | Windows | Linux |
+|---|---|---|---|---|
+| English | [Guide](USER_GUIDE.md) | [Manual](USER_MANUAL.md) | [Windows installation](WINDOWS_USER_GUIDE.md) | [Linux installation](LINUX_USER_GUIDE.md) |
+| Deutsch | [Anleitung](USER_GUIDE_DE.md) | [Handbuch](USER_MANUAL_DE.md) | [Windows-Installation](WINDOWS_USER_GUIDE_DE.md) | [Linux-Installation](LINUX_USER_GUIDE_DE.md) |
+| Español | [Guía](USER_GUIDE_ES.md) | [Manual](USER_MANUAL_ES.md) | [Instalación Windows](WINDOWS_USER_GUIDE_ES.md) | [Instalación en Linux](LINUX_USER_GUIDE_ES.md) |
+| Français | [Guide](USER_GUIDE_FR.md) | [Manuel](USER_MANUAL_FR.md) | [Installation Windows](WINDOWS_USER_GUIDE_FR.md) | [Installation Linux](LINUX_USER_GUIDE_FR.md) |
+| Русский | [Руководство](USER_GUIDE_RU.md) | [Справочник](USER_MANUAL_RU.md) | [Установка Windows](WINDOWS_USER_GUIDE_RU.md) | [Установка Linux](LINUX_USER_GUIDE_RU.md) |
+| 繁體中文 | [指南](USER_GUIDE_ZH_TW.md) | [手冊](USER_MANUAL_ZH_TW.md) | [Windows 安裝](WINDOWS_USER_GUIDE_ZH_TW.md) | [Linux 安裝](LINUX_USER_GUIDE_ZH_TW.md) |
+

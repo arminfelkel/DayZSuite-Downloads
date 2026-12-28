@@ -1,12 +1,12 @@
 # DayZ Suite — User manual
 
-**1.0.0 RC3 (available) · RC4 preview · 27 December 2026**
+**1.0.0 RC4 · 28 December 2026**
 
-RC3 is the current public Windows release. RC4 is under validation, not a download yet. English UI labels are shown so the steps also work with translated interfaces. Real screenshots below include earlier builds where the illustrated controls are still relevant; RC4-only controls are described in text, not simulated.
+RC4 is available for Windows and Linux. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
 
 ## 1. Install and open
 
-On Windows, extract the complete x64 portable archive into a writable folder and run `Run-DayZSuite.cmd`. Keep the EXE, DLLs, Qt plugins, Python runtime and helpers together. Do not run inside the ZIP. See [Windows installation](WINDOWS_USER_GUIDE.md). On Linux/Bazzite, build the matching source release in your configured `dayz-dev` distrobox; the Windows ZIP is not a Linux build. Use only game and mod assets you are authorized to edit.
+On Windows, extract the complete x64 portable archive into a writable folder and run `Run-DayZSuite.cmd`. Keep the EXE, DLLs, Qt plugins, Python runtime and helpers together. Do not run inside the ZIP. See [Windows installation](WINDOWS_USER_GUIDE.md). On Linux, download the native x86_64 AppImage, allow execution in file properties, and double-click from desktop mode. See [Linux installation](LINUX_USER_GUIDE.md).
 
 Start at **Home**. Three studios share the left Asset Library, central workspace, right properties/tools and lower Resource Library. Use Settings for language/theme; use `…` → Customize toolbar or drag commands to reorganize the adaptive toolbar. Export Mod stays prominent. Open or save your project using the toolbar.
 
@@ -76,11 +76,11 @@ Save every active edit and project. In **Review & export**, review warnings and 
 
 ![Collection export controls — earlier capture](screenshots/collection-export-991.jpg)
 
-## 9. RC4 preview — not in the RC3 download
+## 9. RC4 improvements
 
 - **Save project** persists validated edits while leaving the editor open. **Done editing** (toolbar or main menu of all three studios) saves/stages validated edits, releases the item and returns to Collection Wizard. Switching studios, opening the wizard or exporting commits valid collection edits before release. Unfinished inventory forms, unplaced decals, unresolved sources or failed writes remain blocked. Use the form's Apply/Done or Back, complete/cancel placement, or resolve the source. Add standalone vehicle drafts to the collection before master export, or save them separately.
 - **G3 combat pants:** reopen the exact male Altitude G3 variant, expand Model / texture slot and choose the CombatPants colour slot, not Belt. In Pattern / adjustments inspect Replacement strength and the mask. RC4 aligns the editor with the verified export source/UV alias and chooses the pants material first. If a previously saved slot shows 0%, set 100% if intended, save and press Done editing. Do not change the belt or discard masks. Reopen and inspect the report, ground/female/male and in-game results; existing explicit 0% overrides are not silently overwritten.
-- Batch gallery selection feedback is improved. The RC3 decal orientation and PAA/export engine are retained. RC4 Windows native tests passed (57/57); Linux built and passed 56/57, with a compact-button test outstanding. Physical GUI/GPU and DayZ validation remain required. No RC4 release asset has been published.
+- Improved multiselect feedback; RC3 decal orientation and the PAA/export engine are retained. Windows and Linux native suites passed 57/57 each. Physical GUI/GPU and DayZ validation remain required.
 
 ## 10. Reference and troubleshooting
 
@@ -106,15 +106,7 @@ Review the generated collage and individual photos against the actual encoded ou
 
 ![Collection review — earlier capture](screenshots/collection-preview-993.jpg)
 
-### Linux / Bazzite source build
+### Linux / Bazzite
 
-If you have the matching authorized source package, use a configured environment with C++20, CMake, Ninja, Qt 6 (Widgets, OpenGL, SVG, SQL, Concurrent), OpenCV and Python 3. From its extracted directory:
+The native AppImage is the recommended Linux download. See [Linux installation](LINUX_USER_GUIDE.md) for desktop launch, checksum verification and troubleshooting. Building from source is not needed.
 
-```bash
-distrobox enter dayz-dev
-cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
-cmake --build build --target DayZRetextureStudio --parallel 4
-./build/DayZRetextureStudio
-```
-
-Reduce parallelism on small systems. The Windows download repo does not supply a Linux executable. DayZ Suite is an independent community application, not an official Bohemia Interactive product.
