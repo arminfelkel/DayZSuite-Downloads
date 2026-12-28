@@ -1,4 +1,16 @@
-# Third-party runtime source information — 0.9.9.9.40 Windows Alpha
+# Third-party runtime source information
+
+## 1.0.0 RC4 — Windows and Linux
+
+[RC4 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc4) · [RC4 third-party notices and exact build manifests](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc4/RC4-Third-Party-Notices.zip).
+
+Windows uses MSYS2 UCRT64 packages; package versions and source recipes are listed in the [MSYS2 package records](https://packages.msys2.org/) and [source directory](https://repo.msys2.org/mingw/sources/). The older exact-version Qt source archives below remain relevant to unchanged Qt packages (Qt Base 6.12.1-3, SVG and Image Formats 6.12.1-1). RC4 has newer GLib 2.90.3-2 and GCC 16.2.0-9, so do not substitute the .37 versions for these. Source recipes: [GLib](https://mirror.msys2.org/mingw/sources/mingw-w64-glib2-2.90.3-2.src.tar.zst) and [GCC](https://mirror.msys2.org/mingw/sources/mingw-w64-gcc-16.2.0-9.src.tar.zst). These links identify recipes, not separately verified complete allsource archives.
+
+Linux uses Ubuntu 24.04 packages. Exact versions are recorded in the notices archive; upstream distribution source records include [Qt Base](https://launchpad.net/ubuntu/+source/qt6-base/6.4.2+dfsg-21.1build5), [Qt SVG](https://launchpad.net/ubuntu/+source/qt6-svg/6.4.2-4ubuntu3), [Qt Wayland](https://launchpad.net/ubuntu/+source/qt6-wayland/6.4.2-5build3), [OpenCV](https://launchpad.net/ubuntu/+source/opencv/4.6.0+dfsg-13.1ubuntu1), [Python](https://launchpad.net/ubuntu/+source/python3.12/3.12.3-1ubuntu0.19), and the [Ubuntu source archive](https://archive.ubuntu.com/ubuntu/pool/). The [AppImage runtime](https://github.com/AppImage/type2-runtime) and parser helper have separate licenses. LZOkay uses the same upstream reference below. The AppImage can be extracted with `--appimage-extract` and ABI-compatible dynamic libraries replaced in its extracted directory before running AppRun. Use the matching licenses and build sources. The proprietary application source is not distributed.
+
+If a current exact source is unavailable at the referenced upstream distribution, contact the maintainer through the Issues page. The full corresponding-source audit for every RC4 dependency is not yet independently verified.
+
+## Historical 0.9.9.9.40 Windows Alpha
 
 The corresponding third-party library sources for these exact runtime versions are available as separate assets on the .37 release. They are intentionally reused rather than duplicated for .40. The normal portable ZIP contains the runtime, launcher, manuals, and license notices; no source download is needed to run the Studio. It does not contain DayZ Retexture Studio's proprietary C++ sources. The Windows binary uses dynamically linked Qt and other runtime libraries. The separate ODOL helper contains source and notices already included in the app bundle.
 
@@ -23,10 +35,11 @@ The relevant runtime DLLs and Qt plugins are ordinary replaceable files next to 
 
 ## Downloads
 
-See the [corresponding source release assets](https://github.com/arminfelkel/DayZRetextureStudio-Downloads/releases/tag/v0.9.9.9.37-alpha):
+See the [corresponding source release assets](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha):
 
 - `ThirdParty-QtBase-6.12.1-3-Source.zip`
 - `ThirdParty-GCC-16.2.0-7-Source.zip`
 - `ThirdParty-OtherRuntimeSources-0.9.9.9.37.zip`
 
 SHA256 hashes are provided with the release.
+
