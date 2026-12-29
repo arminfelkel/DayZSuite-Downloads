@@ -1,5 +1,14 @@
 # DayZ Suite — Changelog
 
+## 1.0.0 RC8 — Windows x64 and Linux x86_64
+
+- Foldable read-only Collection Wizard Preview across all five categories; saved appearance, front default, back/side/perspective, orbit/zoom and enlarged viewing. Missing or ambiguous local sources are reported; vehicle previews are drafts.
+- Front-facing asset hover thumbnails, independent of the editor and export cameras.
+- Local diagnostics: session logs, previous session status, system information, adjustable logging levels, user-reviewed troubleshooting ZIP and issue reporting. No telemetry or automatic upload.
+- Existing decal transforms, masks, PAA encoding and export pipeline remain unchanged; regression tests cover these paths.
+- Both platforms passed 61 native, 164 Python and 5 helper tests. Extracted Windows diagnostics and actual AppImage X11/Wayland UI and diagnostics checks passed. Physical GPU and DayZ verification remain required.
+- All 24 manuals/guides in six languages shipped within both packages and available separately. [RC8 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc8) · [Manuals](Manuals/README.md).
+
 ## 1.0.0 RC7 — Windows x64 and Linux x86_64
 
 - Enlarged asset hover thumbnails (160/256/320 px), fitted to visible geometry, with details on the right and bounded metadata.

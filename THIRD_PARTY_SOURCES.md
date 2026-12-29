@@ -1,5 +1,9 @@
 # Third-party runtime source information
 
+## 1.0.0 RC8 — Windows and Linux
+
+[RC8 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc8) · [RC8 third-party notices and exact build manifests](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc8/RC8-Third-Party-Notices.zip). Use the exact package versions and licenses contained in the tested packages and the MSYS2/Ubuntu source repositories below. Earlier corresponding-source archives remain available. The full corresponding-source audit for every dependency has not been independently verified. Contact the maintainer through Issues for matching source assistance.
+
 ## 1.0.0 RC7 — Windows and Linux
 
 [RC7 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc7) · [RC7 third-party notices and exact build manifests](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/RC7-Third-Party-Notices.zip). Extracted directly from the tested RC7 packages. Consult their exact BUILD-PACKAGES.txt and licenses for version-specific source records. The MSYS2 and Ubuntu source repositories listed below remain relevant; use the matching version rather than assuming all RC4/RC6 dependencies are unchanged. Earlier corresponding-source archives remain available. The full corresponding-source audit for every dependency has not been independently verified. Contact the maintainer through Issues for matching source assistance; proprietary application code is not included.

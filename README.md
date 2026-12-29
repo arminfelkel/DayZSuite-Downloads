@@ -12,19 +12,21 @@
 - **Collection Wizard:** organized variants, batch texture and decal replacement, category-specific gameplay settings and linked inventory configurations.
 - **Resource library:** textures, patterns, masks, decals, materials and icons; search, drag folders within categories, dock or float the library, and preview assets on hover with larger fitted thumbnails and details on the right.
 - **Mod export:** PAA textures, separate PBO modules, configuration, classnames, economy XML, reports and preview images. Select export layout, encoding and resolution; verify final packed texture sizes and formats in Extras/Texture_Encoding_Report.txt.
+- **Collection previews:** expandable, read-only saved-item preview with front/back/side views, zoom and an enlarged view across all five categories.
+- **Troubleshooting:** local session logs, system information and an optional redacted troubleshooting ZIP; no automatic upload or telemetry.
 - **Adaptive workspace:** hardware-aware preview workers and cache, draggable toolbar commands and automatic overflow.
 - Six interface/documentation languages: English, Deutsch, Español, Français, Русский and 繁體中文.
 
-## Download DayZ Suite 1.0.0 RC7
+## Download DayZ Suite 1.0.0 RC8
 
 | Platform | Package | Checksum |
 |---|---|---|
-| Windows x64 | [Portable ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/DayZSuite-1.0.0-rc7-Windows-x64.zip) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/DayZSuite-1.0.0-rc7-Windows-x64.zip.sha256) |
-| Linux x86_64 | [AppImage](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/DayZSuite-1.0.0-rc7-Linux-x86_64.AppImage) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/DayZSuite-1.0.0-rc7-Linux-x86_64.AppImage.sha256) |
+| Windows x64 | [Portable ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc8/DayZSuite-1.0.0-rc8-Windows-x64.zip) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc8/DayZSuite-1.0.0-rc8-Windows-x64.zip.sha256) |
+| Linux x86_64 | [AppImage](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc8/DayZSuite-1.0.0-rc8-Linux-x86_64.AppImage) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc8/DayZSuite-1.0.0-rc8-Linux-x86_64.AppImage.sha256) |
 
-[RC7 release notes and downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc7) · [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases) · [Verified release manifest](RELEASE_MANIFEST_1.0.0-rc7.md)
+[RC8 release notes and downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc8) · [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases) · [Verified release manifest](RELEASE_MANIFEST_1.0.0-rc8.md)
 
-RC7 is a **release candidate**, not a final stable release. Both platforms passed all 59 native tests, 164 Python regression tests and 5 embedded PBO-helper tests per platform. The actual Linux AppImage passed X11 and Wayland UI smoke tests. Physical Windows and Linux GUI/GPU and in-game DayZ validation remain required. The Linux AppImage targets modern x86_64 desktop systems, including Bazzite and SteamOS desktop mode, using Ubuntu 24.04 as its build baseline; compatibility is not certified on all distributions.
+RC8 is a **release candidate**, not a final stable release. Both platforms passed all 61 native tests, 164 Python regression tests and 5 embedded PBO-helper tests per platform. The actual Linux AppImage passed X11 and Wayland UI smoke tests. Physical Windows and Linux GUI/GPU and in-game DayZ validation remain required. The Linux AppImage targets modern x86_64 desktop systems, including Bazzite and SteamOS desktop mode, using Ubuntu 24.04 as its build baseline; compatibility is not certified on all distributions.
 
 ### Windows
 
@@ -36,7 +38,7 @@ Download the AppImage. In your file manager, open **Properties → Permissions**
 
 ## Manuals and user guides
 
-Online documentation covers RC7, with screenshots from real builds, batch decal replacement, Fit decal, Done editing, collections, inventory, vehicle workflows, asset hover thumbnails, folder drag-and-drop, docking, adaptive resources, draggable overflow commands, and final PBO/PAA encoding and resolution verification. The binaries are identical to the tested packages and contain earlier full manuals plus RC7 notes; download the [updated RC7 manuals ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/DayZSuite-1.0.0-rc7-Manuals.zip) for offline use. [Documentation index](Manuals/README.md) · [Screenshot notes](Manuals/screenshots/README.md).
+Online documentation covers RC8, with screenshots from real builds, batch decal replacement, Fit decal, Done editing, collections, inventory, vehicle workflows, asset hover thumbnails, folder drag-and-drop, docking, adaptive resources, draggable overflow commands, final PBO/PAA encoding and resolution verification, the foldable saved-item preview in all five categories, and local diagnostics. Both packages include the full RC8 manuals; download the separate [updated RC8 manuals ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc8/DayZSuite-1.0.0-rc8-Manuals.zip) for offline use. [Documentation index](Manuals/README.md) · [Screenshot notes](Manuals/screenshots/README.md).
 
 | Language | Quick guide | User manual | Windows | Linux |
 |---|---|---|---|---|
@@ -50,8 +52,8 @@ Online documentation covers RC7, with screenshots from real builds, batch decal 
 
 ## Community feedback
 
-[Community feedback guide](COMMUNITY.md) · Use [GitHub Discussions](https://github.com/arminfelkel/DayZSuite-Downloads/discussions) for questions, suggestions and RC7 testing experiences. For reproducible defects, use [Issues](https://github.com/arminfelkel/DayZSuite-Downloads/issues). Include your DayZ Suite version, Windows/Linux distribution, steps, expected and actual behavior, and optional screenshots or relevant export report excerpts. Do not include credentials, private server data, signing keys or full game/mod assets.
+[Community feedback guide](COMMUNITY.md) · Use [GitHub Discussions](https://github.com/arminfelkel/DayZSuite-Downloads/discussions) for questions, suggestions and RC8 testing experiences. For reproducible defects, use [Issues](https://github.com/arminfelkel/DayZSuite-Downloads/issues). Include your DayZ Suite version, Windows/Linux distribution, steps, expected and actual behavior, and optional screenshots or relevant export report excerpts. Do not include credentials, private server data, signing keys or full game/mod assets.
 
 ## Licensing and community
 
-DayZ Suite is independent, unofficial freeware. DayZ is a trademark of Bohemia Interactive a.s. Only use assets you have permission to modify and distribute. Third-party components retain their own licenses; the packages contain notices and build-package manifests. The application development repository remains private. [Earlier third-party source archives](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha) remain accessible; [RC7 third-party notices and source references](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/RC7-Third-Party-Notices.zip) provide current package manifests and links. Back up your projects and test exports in DayZ before publishing mods.
+DayZ Suite is independent, unofficial freeware. DayZ is a trademark of Bohemia Interactive a.s. Only use assets you have permission to modify and distribute. Third-party components retain their own licenses; the packages contain notices and build-package manifests. The application development repository remains private. [Earlier third-party source archives](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha) remain accessible; [RC8 third-party notices and source references](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc8/RC8-Third-Party-Notices.zip) provide current package manifests and links. Back up your projects and test exports in DayZ before publishing mods.
