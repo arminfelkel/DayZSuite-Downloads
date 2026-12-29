@@ -1,8 +1,8 @@
 # DayZ Suite — 快速指南
 
-**1.0.0 RC7 · 2026 年 12 月 28 日**
+**1.0.0 RC8 · 2026 年 12 月 29 日**
 
-RC7 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
+RC8 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
 
 ## 1. 安裝及啟動
 
@@ -108,6 +108,13 @@ Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行
 
 - **驗證材質編碼：** Collection Wizard → Mod setup → Texture encoding：Auto 對完全不透明材質使用 DXT1，對含 Alpha 材質使用 DXT5；Compatibility 使用 DXT5。選用的 LZO 僅在較小時無損壓縮 mipmap。Texture resolution → 2048 限制符合條件的不透明色彩材質；含貼花、Alpha 或車輛材質連結的圖集維持保護。Original resolution 不縮小。匯出前先儲存。Extras/Texture_Encoding_Report.txt 顯示最終 PBO/PAA 標頭格式、尺寸、儲存大小和壓縮 mipmap；精靈估算不保證總大小。查看匯出報告中保留解析度的原因，並在 DayZ 測試。
 
-RC7 每個平台通過 59 個原生測試、164 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。
+RC8 每個平台通過 61 個原生測試、164 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。
 
-已驗證的執行檔套件含較早版本的手冊；請參閱 RC7 線上指南或從 RC7 版本頁另外下載更新後的文件 ZIP。
+兩種套件均在 Manuals 資料夾內附完整 RC8 更新手冊；版本頁另提供獨立手冊 ZIP。
+
+
+## RC8 — 收藏預覽與疑難排解
+
+在 Collection Wizard → Collections 的右側 Collection Wizard Tools 展開 **Preview**，選取一個已儲存的物件。支援 Retexture、Zombies、Animals、Item configuration、Vehicles。選擇 Front（預設）、Back、Left、Right 或 Perspective；拖曳旋轉、滾輪縮放，或按 Enlarge… 放大。若本機來源已驗證，可顯示已儲存的材質、遮罩與貼花。Item configuration 顯示連結的外觀或原始物件，而非附件欄位配置。車輛為草稿預覽；匯出時請驗證來源與共用 UV。來源缺失或不明確時會顯示提示。預覽唯讀，不會改變編輯器或匯出結果，收合時不繪製。資產懸停縮圖現在預設從正面顯示中性模型形狀，而非原始顏色。
+
+開啟 **Menu → Help → Diagnostics & Troubleshooting**。View application log、Open log folder、System information、Previous session information 可協助診斷啟動、專案、掃描及匯出問題。Logging level 有 Normal、Verbose、Warnings and errors；重現問題時使用 Verbose，之後回到 Normal。記錄存於本機應用程式資料的 Diagnostics 資料夾（最多十個近期已關閉工作階段，每個 2 MiB；執行中的階段保留）。中斷不一定等於當機。Export troubleshooting ZIP 建立本機封存，含記錄、系統資訊及選取的文字／JSON 報告（選用）。儲存或分享前請先檢查遮蔽後的預覽，遮蔽不保證完整。Report an issue on GitHub 開啟問題頁，不自動上傳。不收集遊戲資產、專案檔、記憶體傾印或遙測資料。匯出問題另請查看原有匯出報告與 Texture_Encoding_Report.txt。

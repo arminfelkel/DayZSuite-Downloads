@@ -1,8 +1,8 @@
 # DayZ Suite — Documentation
 
-**1.0.0 RC7 · Windows & Linux · 28 December 2026**
+**1.0.0 RC8 · Windows & Linux · 29 December 2026**
 
-All six language editions cover the three studios, collection categories, batch decal replacement, export settings and validation. RC4 editing-session and G3 improvements, RC5 appearance duplication and Linux workspace controls, RC6 hover previews, folder drag-and-drop and docking, and RC7 adaptive resources, enlarged previews, draggable overflow commands and verified final texture storage reports are included. The tested packages retain earlier full embedded manuals plus RC7 notes; [download the separate updated RC7 documentation ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc7/DayZSuite-1.0.0-rc7-Manuals.zip) or use these online guides. See the [screenshot notes](screenshots/README.md).
+All six language editions cover the three studios, collection categories, batch decal replacement, export settings and validation. RC4 editing-session and G3 improvements, RC5 appearance duplication and Linux workspace controls, RC6 hover previews, folder drag-and-drop and docking, and RC7 adaptive resources, enlarged previews, draggable overflow commands and verified final texture storage reports are included. RC8 adds a foldable saved-item preview in all five collection categories, front-facing hover thumbnails and local troubleshooting logs. Both packages include these complete updated manuals; [download the separate updated RC8 documentation ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc8/DayZSuite-1.0.0-rc8-Manuals.zip) or use these online guides. See the [screenshot notes](screenshots/README.md).
 
 | Language | Quick guide | User manual | Windows | Linux |
 |---|---|---|---|---|

@@ -1,8 +1,8 @@
 # DayZ Suite — Manuel utilisateur
 
-**1.0.0 RC7 · 28 décembre 2026**
+**1.0.0 RC8 · 29 décembre 2026**
 
-RC7 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
+RC8 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
 
 ## 1. Installation et démarrage
 
@@ -106,9 +106,9 @@ Enregistrez les modifications et le projet. **Review & export** : vérifiez aler
 
 - **Vérifier l’encodage :** Collection Wizard → Mod setup → Texture encoding : Auto utilise DXT1 pour les textures entièrement opaques et DXT5 pour l’alpha ; Compatibility utilise DXT5. LZO facultatif compresse les mipmaps sans perte uniquement si leur taille diminue. Texture resolution → 2048 limite les textures couleur opaques éligibles ; les atlas avec décalques, alpha ou matériaux de véhicules liés restent protégés. Original resolution ne réduit pas la taille. Enregistrez avant l’exportation. Extras/Texture_Encoding_Report.txt indique les formats, dimensions, tailles stockées et mipmaps compressés des PBO/PAA finaux. L’estimation ne garantit pas la taille totale. Consultez le rapport d’exportation pour les raisons de conservation de résolution et testez dans DayZ.
 
-RC7 a réussi 59 tests natifs, 164 Python et 5 de l’assistant PBO par plateforme, les tests d’interface AppImage sous X11/Wayland et l’audit de l’environnement Windows portable. Les essais sur bureau/GPU réel et dans DayZ restent nécessaires.
+RC8 a réussi 61 tests natifs, 164 Python et 5 de l’assistant PBO par plateforme, les tests d’interface AppImage sous X11/Wayland et l’audit de l’environnement Windows portable. Les essais sur bureau/GPU réel et dans DayZ restent nécessaires.
 
-Les binaires vérifiés incluent des manuels plus anciens ; consultez les guides RC7 en ligne ou téléchargez séparément le ZIP de documentation actualisé sur la page RC7.
+Les deux paquets incluent les manuels RC8 complets dans Manuals ; un ZIP séparé est aussi disponible sur la page de version.
 
 
 ## 10. Référence et dépannage
@@ -138,3 +138,10 @@ Comparez collage et photos à la sortie encodée. Vérifiez classes, dépendance
 ### Linux / Bazzite
 
 L’AppImage native est recommandée sous Linux. Voir [installation Linux](LINUX_USER_GUIDE_FR.md) pour le démarrage, le contrôle d’intégrité et le dépannage. Aucune compilation nécessaire.
+
+
+## RC8 — Aperçu de collection et diagnostic
+
+Dans Collection Wizard → Collections, dépliez **Preview** dans Collection Wizard Tools à droite et sélectionnez un objet enregistré. Disponible dans Retexture, Zombies, Animals, Item configuration et Vehicles. Choisissez Front (par défaut), Back, Left, Right ou Perspective ; faites glisser pour tourner, utilisez la molette pour zoomer ou Enlarge… pour agrandir. Les textures, masques et décalcomanies enregistrés s’affichent si les sources locales sont vérifiées. Item configuration montre l’apparence liée ou l’objet d’origine, pas les emplacements. Les véhicules affichent un brouillon : vérifiez les sources et UV partagées à l’export. Une source manquante ou ambiguë produit un message. L’aperçu est en lecture seule, ne modifie ni éditeur ni export et ne réalise aucun rendu lorsqu’il est replié. Les miniatures au survol montrent désormais la géométrie neutre de face, sans couleurs d’origine.
+
+Ouvrez **Menu → Help → Diagnostics & Troubleshooting**. View application log, Open log folder, System information et Previous session information facilitent le diagnostic du démarrage, des projets, de l’indexation et de l’export. Logging level propose Normal, Verbose et Warnings and errors ; utilisez Verbose pour reproduire le problème, puis revenez à Normal. Les journaux sont locaux, dans Diagnostics (jusqu’à dix sessions fermées récentes, 2 Mio chacune ; les sessions actives sont conservées). Une session interrompue n’est pas forcément un plantage. Export troubleshooting ZIP crée une archive locale des journaux, du système et éventuellement des rapports texte/JSON choisis. Vérifiez l’aperçu expurgé avant d’enregistrer ou partager : le masquage n’est pas infaillible. Report an issue on GitHub ouvre la page des incidents sans téléversement automatique. Aucun fichier du jeu ou projet, vidage mémoire ni télémétrie. Pour l’export, consultez aussi le rapport existant et Texture_Encoding_Report.txt.

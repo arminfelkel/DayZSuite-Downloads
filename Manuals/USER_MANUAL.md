@@ -1,8 +1,8 @@
 # DayZ Suite — User manual
 
-**1.0.0 RC7 · 28 December 2026**
+**1.0.0 RC8 · 29 December 2026**
 
-RC7 is available for Windows and Linux. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
+RC8 is available for Windows and Linux. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
 
 ## 1. Install and open
 
@@ -106,9 +106,9 @@ Save every active edit and project. In **Review & export**, review warnings and 
 
 - **Verify texture encoding:** Collection Wizard → Mod setup → Texture encoding: Auto uses DXT1 for fully opaque output and DXT5 for alpha. Compatibility uses DXT5. Optional LZO only compresses mipmaps when smaller without changing decoded pixels. Texture resolution → 2048 limits eligible opaque colour textures; decal, alpha and material-linked vehicle atlases remain protected. The original resolution setting does not downsize. Save before exporting. Open Extras/Texture_Encoding_Report.txt to see actual final PBO and PAA header formats, dimensions, stored sizes and compressed mipmaps; the wizard estimate is not a guaranteed total. Check the export report for the reasons protected textures retain original size. Preserve decals and test representative items in DayZ.
 
-RC7 passed 59 native, 164 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
+RC8 passed 61 native, 164 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
 
-The tested binaries have earlier embedded manuals; consult the current RC7 online guides or download the separate updated documentation ZIP from the RC7 release.
+Both packages include the full updated RC8 manuals in the Manuals folder; a separate manuals ZIP is also available from the release.
 
 
 ## 10. Reference and troubleshooting
@@ -138,3 +138,10 @@ Review the generated collage and individual photos against the actual encoded ou
 ### Linux / Bazzite
 
 The native AppImage is the recommended Linux download. See [Linux installation](LINUX_USER_GUIDE.md) for desktop launch, checksum verification and troubleshooting. Building from source is not needed.
+
+
+## RC8 — Collection Wizard preview and troubleshooting
+
+In Collection Wizard → Collections, expand the **Preview** section in Collection Wizard Tools (right side) and select one saved item. It works in Retexture, Zombies, Animals, Item configuration and Vehicles. Choose Front (default), Back, Left, Right or Perspective; drag to orbit, scroll to zoom or use Enlarge… for a larger view. Saved appearances include verified textures, masks and decals when the required local source assets are available. Item configuration shows the saved linked appearance or original host, not its attachment layout. Vehicles show a draft paint preview; verify source selection and shared UVs during export. Missing or ambiguous sources produce a message instead of a guessed appearance. The preview is read-only, does not change the editor or exported textures, and does no rendering when collapsed. Hover thumbnails now default to the front view, still showing neutral model geometry rather than original colours.
+
+Open **Menu → Help → Diagnostics & Troubleshooting**. View application log, Open log folder, System information and Previous session information help diagnose startup, project, scan and export issues. Logging level offers Normal, Verbose and Warnings and errors; use Verbose for reproduction, then return to Normal. Logs are stored locally in the app data Diagnostics folder (up to ten recent closed sessions, 2 MiB each; running sessions are retained). An interrupted session is not necessarily a crash. Export troubleshooting ZIP creates a local archive of logs and system information, with optional selected text/JSON reports. Review the redacted preview before saving or sharing; redaction is best effort. Report an issue on GitHub opens the issue page, but nothing is automatically uploaded. No game assets, project files, memory dumps or telemetry are collected. For export failures also inspect the existing export report and Texture_Encoding_Report.txt.
