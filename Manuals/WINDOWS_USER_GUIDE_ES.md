@@ -1,30 +1,30 @@
 # DayZ Suite — Instalación en Windows
 
-**1.0.0 RC9 · 29 de diciembre de 2026**
+**1.0.0 RC11 · 29 de diciembre de 2026**
 
-RC9 es la versión portátil x64 actual de Windows.
+RC11 es la versión portátil x64 actual de Windows.
 
-- [RC9 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc9)
-- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc9/DayZSuite-1.0.0-rc9-Windows-x64.zip)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc9/DayZSuite-1.0.0-rc9-Windows-x64.zip.sha256)
+- [RC11 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc11)
+- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Windows-x64.zip)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Windows-x64.zip.sha256)
 
-1. Descarga el ZIP completo y la suma de comprobación de la página de la versión. Compara SHA-256 en PowerShell con DayZSuite-1.0.0-rc9-Windows-x64.zip.sha256. Si no coincide, vuelve a descargarlo.
+1. Descarga el ZIP completo y la suma de comprobación de la página de la versión. Compara SHA-256 en PowerShell con DayZSuite-1.0.0-rc11-Windows-x64.zip.sha256. Si no coincide, vuelve a descargarlo.
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc9-Windows-x64.zip
+   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc11-Windows-x64.zip
    ```
 
-2. Extrae todos los archivos en una carpeta con permisos de escritura, p. ej. Documents\DayZSuite-RC9. Ejecuta allí Run-DayZSuite.cmd, no dentro del ZIP. Mantén juntos el EXE, DLL, complementos Qt, Python y herramientas auxiliares. Normalmente no requiere instalador ni privilegios de administrador. No sobrescribas proyectos existentes.
+2. Extrae todos los archivos en una carpeta con permisos de escritura, p. ej. Documents\DayZSuite-RC11. Ejecuta allí Run-DayZSuite.cmd, no dentro del ZIP. Mantén juntos el EXE, DLL, complementos Qt, Python y herramientas auxiliares. Normalmente no requiere instalador ni privilegios de administrador. No sobrescribas proyectos existentes.
 3. Si no arranca, comprueba extracción, espacio, cuarentena de seguridad y diagnóstico de inicio. No desactives las protecciones; confirma la fuente oficial. Escanea DayZ y Workshop locales. Haz copias, prueba el mod y conserva informes. Aún es necesaria la verificación en Windows físico (GUI/GPU) y DayZ.
 
 ![Home — DayZ Suite](screenshots/home-studios.jpg)
 
 [Guía](USER_GUIDE_ES.md) · [Manual](USER_MANUAL_ES.md)
 
-Ambos paquetes incluyen los manuales RC9 completos en la carpeta Manuals; también hay un ZIP de manuales separado en la página de la versión.
+Ambos paquetes incluyen los manuales RC11 completos en la carpeta Manuals; también hay un ZIP de manuales separado en la página de la versión.
 
 
-RC9 superó 62 pruebas nativas, 164 de Python y 5 del auxiliar PBO por plataforma, además de las pruebas de interfaz del AppImage en X11/Wayland y la auditoría del entorno portátil Windows. Se requieren pruebas con escritorio/GPU reales y en DayZ.
+RC11 superó 64 pruebas nativas, 173 de Python y 5 del auxiliar PBO por plataforma, además de las pruebas de interfaz del AppImage en X11/Wayland y la auditoría del entorno portátil Windows. Se requieren pruebas con escritorio/GPU reales y en DayZ.
 
 
 Si la aplicación inicia, abre Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP. Revisa la vista local censurada antes de compartirla. Si no inicia, conserva el error de terminal/lanzador y el registro anterior disponible; los fallos muy tempranos pueden no registrarse.
@@ -38,4 +38,12 @@ Si la aplicación inicia, abre Menu → Help → Diagnostics & Troubleshooting �
 - **Workspace → Remember current workspace layout** recuerda la disposición; los cuadros frecuentes recuerdan tamaño y posición. **Menu → Keyboard shortcuts…** muestra los atajos.
 - **Settings → Resource usage…** informa de CPU lógicas, RAM disponible y caché. **Clear temporary preview caches** borra solo datos temporales de vista previa/análisis, no proyectos ni exportaciones.
 - El resumen de exportación muestra el número real de PBO y su tamaño total en MiB. La composición de calcomanías y exportación no cambian.
+
+## RC10–RC11 — Inventario, selector de color y almacenamiento
+
+- **Enlaces de inventario:** La exportación maestra corrige un nombre de clase vinculado obsoleto solo si coincide con una única apariencia empaquetada por colección, variante, origen instalado, clase base y familia de modelos. Las coincidencias ausentes o ambiguas bloquean la exportación. Los ajustes familiares se aplican a nuevas apariencias verificadas.
+- **Orden de ranuras:** En Item Studio, elige **Proposed inventory** y arrastra una ranura sobre otra, o usa **Move slot up / Move slot down**. El diseñador de ranuras también permite moverlas. El inventario original es de solo lectura. Guarda el proyecto; usa **Apply all inventory settings to family** para variantes vinculadas. Se conservan las ranuras, compatibilidad, iconos y dimensiones. El orden se escribe en la configuración exportada; comprueba su visualización en DayZ en un servidor de pruebas.
+- **Selector de color:** Elige **3D preview** si está disponible, o **Workspace / Current dialog**. Usa la rueda o +/− para ampliar hasta el 1600 %, arrastra con el botón derecho o central para desplazar, **Fit preview** para restablecer, y haz clic para muestrear el píxel renderizado original. La muestra y el valor HEX siguen al cursor. Esc cancela. No se modifican los píxeles de la textura.
+- **Almacenamiento:** En Collection Wizard → Mod setup, pulsa **Optimize texture storage (protect decals)** para seleccionar Auto DXT1/DXT5, LZO sin pérdida, máximo 2048 para texturas de color opacas aptas y compartir texturas idénticas byte a byte. No cambia automáticamente los proyectos existentes. Los decals visibles, alfa y atlas de vehículo vinculados a materiales conservan su resolución; la caché solo reduce el tiempo de exportación. Dividir PBO cambia la estructura, no la compresión. Guarda y exporta a otra carpeta. El tamaño ilustrativo no predice el PBO final. **Extras/Texture_Encoding_Report.txt** muestra los ajustes, formatos, dimensiones, mipmaps comprimidos y bytes reales. Compara dos exportaciones del mismo proyecto.
+- Haz una copia de seguridad antes de actualizar. Las versiones antiguas quizá no reconozcan el nuevo orden. Se conservan la composición de decals, orientación, máscaras y protecciones de codificación.
 

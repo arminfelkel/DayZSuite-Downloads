@@ -1,8 +1,8 @@
 # DayZ Suite — 快速指南
 
-**1.0.0 RC9 · 2026 年 12 月 29 日**
+**1.0.0 RC11 · 2026 年 12 月 29 日**
 
-RC9 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
+RC11 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
 
 ## 1. 安裝及啟動
 
@@ -94,7 +94,7 @@ Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行
 
 - **重新停駐：** 浮動的 Resource library 選擇 View → Dock resource library。也可選擇 Menu → Workspace → Dock resource library，或 Resource library height → Standard。視視窗系統而定，雙擊標題列亦可。對話框可拖曳標題列或工作流程標頭移動。
 
-- **Linux 取色與全螢幕：** Wayland 的色彩對話框可使用 Pick colour from workspace…，從應用程式內的圖片或 3D 視窗取色，無須擷取整個桌面。使用預覽區的全螢幕按鈕進入和返回。實際 AppImage 已在 X11 與 Wayland 通過測試。Windows 與 Linux 各通過 58 項原生及 162 項 Python 回歸測試，仍需實體硬體和 DayZ 遊戲驗證。
+- **Linux 取色與全螢幕：** Wayland 的色彩對話框可使用 Pick colour from workspace…，從應用程式內的圖片或 3D 視窗取色，無須擷取整個桌面。使用預覽區的全螢幕按鈕進入和返回。實際 AppImage 已在 X11 與 Wayland 通過測試。Windows 與 Linux 各通過 64 項原生及 173 項 Python 回歸測試（RC11），仍需實體硬體和 DayZ 遊戲驗證。
 
 
 
@@ -108,9 +108,9 @@ Windows：將完整 x64 可攜式 ZIP 解壓縮到可寫入的資料夾，執行
 
 - **驗證材質編碼：** Collection Wizard → Mod setup → Texture encoding：Auto 對完全不透明材質使用 DXT1，對含 Alpha 材質使用 DXT5；Compatibility 使用 DXT5。選用的 LZO 僅在較小時無損壓縮 mipmap。Texture resolution → 2048 限制符合條件的不透明色彩材質；含貼花、Alpha 或車輛材質連結的圖集維持保護。Original resolution 不縮小。匯出前先儲存。Extras/Texture_Encoding_Report.txt 顯示最終 PBO/PAA 標頭格式、尺寸、儲存大小和壓縮 mipmap；精靈估算不保證總大小。查看匯出報告中保留解析度的原因，並在 DayZ 測試。
 
-RC9 每個平台通過 62 個原生測試、164 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。
+RC11 每個平台通過 64 個原生測試、173 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。
 
-兩種套件均在 Manuals 資料夾內附完整 RC9 更新手冊；版本頁另提供獨立手冊 ZIP。
+兩種套件均在 Manuals 資料夾內附完整 RC11 更新手冊；版本頁另提供獨立手冊 ZIP。
 
 
 ## RC8 — 收藏預覽與疑難排解
@@ -128,4 +128,12 @@ RC9 每個平台通過 62 個原生測試、164 個 Python 測試及 5 個 PBO �
 - **Workspace → Remember current workspace layout** 記住工作區配置；常用對話框記住大小及位置。**Menu → Keyboard shortcuts…** 顯示快速鍵。
 - **Settings → Resource usage…** 顯示邏輯 CPU、可用記憶體及快取使用量。**Clear temporary preview caches** 僅清除暫存預覽/分析資料，不影響專案或匯出。
 - 匯出摘要顯示實際 PBO 數量及總 MiB。貼花合成與匯出引擎保持不變。
+
+## RC10–RC11 — 物品欄、精準取色與儲存空間
+
+- **物品欄連結：** 主專案匯出僅在已封裝外觀與儲存的集合、變體、安裝來源、基礎類別和模型系列唯一相符時，修復過時的連結類別名稱。缺少或有歧義的連結會阻止匯出。系列設定也會套用至未來已驗證的外觀。
+- **插槽排序：** 在 Item Studio 選擇 **Proposed inventory**，將插槽拖曳至另一個插槽，或選取並使用 **Move slot up / Move slot down**。Slot Designer 也可移動。原始物品欄為唯讀。儲存專案，並可透過 **Apply all inventory settings to family** 套用至連結變體。插槽、相容物品、圖示及尺寸均保留。匯出的設定檔會記錄順序；請在 DayZ 測試伺服器確認顯示方式。
+- **取色工具：** 若可用，選擇 **3D preview**，或 **Workspace / Current dialog**。滾輪或 +/− 可放大至 1600%，按住滑鼠右鍵或中鍵拖曳平移，**Fit preview** 重設。點擊以取得原始繪製像素，色樣與 HEX 色碼會隨游標更新。Esc 取消。不會修改材質像素。
+- **儲存空間：** 在 Collection Wizard → Mod setup 按 **Optimize texture storage (protect decals)**，選擇 Auto DXT1/DXT5、無失真 LZO、符合條件的不透明色彩材質最高 2048，以及共享位元組完全相同的材質。既有專案不會自動變更。可見貼花、Alpha 及連結材質的車輛圖集會保留原解析度；快取只加快匯出。PBO 分割改變結構而非壓縮。儲存並匯出到新資料夾。示例大小並非最終 PBO 大小預測；**Extras/Texture_Encoding_Report.txt** 提供設定、實際 PAA 格式、尺寸、壓縮 mipmap 及位元組數。請比較同一儲存專案的原始及最佳化匯出。
+- 更新前備份專案。舊版可能無法識別新插槽排序。貼花合成、方向、遮罩及編碼保護維持不變。
 
