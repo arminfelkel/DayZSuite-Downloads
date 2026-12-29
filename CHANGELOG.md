@@ -1,5 +1,20 @@
 # DayZ Suite — Changelog
 
+## 1.0.0 RC11 — Windows x64 and Linux x86_64
+
+- Viewport-first zoomable colour picker (up to 1600%), panning and exact rendered pixel sampling, including on Wayland.
+- Persist proposed attachment slot order with drag-and-drop and up/down controls; apply to families and export order without changing slot identities, compatibility, icons or cargo.
+- Explicit Optimize texture storage (protect decals) preset, lossless LZO, safe 2048 cap and byte-identical texture sharing; no silent changes to existing project settings.
+- RC10 verified linked inventory classname repair and family-scope inheritance; ambiguous or missing matches still block export.
+- Decal composition, orientation, UV masks and export safeguards retained. 64 native, 173 Python and 5 PBO-helper tests per platform; see the [release manifest](RELEASE_MANIFEST_1.0.0-rc11.md) for packaged verification and outstanding physical/in-game tests.
+- All 24 guides and manuals plus index updated in six languages. [RC11 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc11).
+
+## 1.0.0 RC9 — Windows x64 and Linux x86_64
+
+- Fixed saved-appearance preview worker in both packaged runtimes; loading, retry and remembered preview size.
+- Committed project recovery copies, revision-checked undo/redo, favourites, recently used assets, remembered window layout and resource diagnostics.
+- Actual PBO size shown in export summary; existing decaling and export safeguards retained. [RC9 release notes](RELEASE_NOTES_1.0.0-rc9.md).
+
 ## 1.0.0 RC8 — Windows x64 and Linux x86_64
 
 - Foldable read-only Collection Wizard Preview across all five categories; saved appearance, front default, back/side/perspective, orbit/zoom and enlarged viewing. Missing or ambiguous local sources are reported; vehicle previews are drafts.
