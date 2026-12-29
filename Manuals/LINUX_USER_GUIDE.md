@@ -1,28 +1,28 @@
 # DayZ Suite — Linux installation
 
-**1.0.0 RC9 · 29 December 2026**
+**1.0.0 RC11 · 29 December 2026**
 
-- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc9/DayZSuite-1.0.0-rc9-Linux-x86_64.AppImage)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc9/DayZSuite-1.0.0-rc9-Linux-x86_64.AppImage.sha256)
+- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage.sha256)
 
 Download the AppImage to a writable folder. In your file manager, open Properties → Permissions and enable executing the file as a program, then double-click from desktop mode. No compilation or Wine is needed. The launcher prefers a live Wayland compositor, falls back to XCB/XWayland when DISPLAY is available and respects an explicit QT_QPA_PLATFORM setting. If startup fails, run from a terminal to capture diagnostics; you may try `QT_QPA_PLATFORM=xcb` or `QT_QPA_PLATFORM=wayland` explicitly. On systems without working FUSE, try the AppImage extraction fallback. The build uses Ubuntu 24.04 as a baseline; Bazzite, SteamOS and other distributions are targets, not certified platforms. Back up projects, scan only authorized local DayZ/Workshop assets, and test exports in DayZ.
 
 ```bash
-sha256sum -c DayZSuite-1.0.0-rc9-Linux-x86_64.AppImage.sha256
-chmod +x DayZSuite-1.0.0-rc9-Linux-x86_64.AppImage
-./DayZSuite-1.0.0-rc9-Linux-x86_64.AppImage
+sha256sum -c DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage.sha256
+chmod +x DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage
+./DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage
 # FUSE fallback
-./DayZSuite-1.0.0-rc9-Linux-x86_64.AppImage --appimage-extract-and-run
+./DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage --appimage-extract-and-run
 ```
 
 ![DayZ Suite](screenshots/home-studios.jpg)
 
 [Guide](USER_GUIDE.md) · [Manual](USER_MANUAL.md)
 
-Both packages include the full updated RC9 manuals in the Manuals folder; a separate manuals ZIP is also available from the release.
+Both packages include the full updated RC11 manuals in the Manuals folder; a separate manuals ZIP is also available from the release.
 
 
-RC9 passed 62 native, 164 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
+RC11 passed 64 native, 173 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
 
 
 If the application opens, use Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP. Review the local redacted preview before sharing. If it cannot start, keep the terminal/launcher error and any available previous-session log; very early startup failures may not be captured.
@@ -36,4 +36,12 @@ If the application opens, use Menu → Help → Diagnostics & Troubleshooting �
 - **Workspace → Remember current workspace layout** remembers the normal workspace. Common artwork and preview dialogs remember their size and position. **Menu → Keyboard shortcuts…** shows available shortcuts.
 - **Settings → Resource usage…** shows logical CPUs, available RAM, the resource budget and retained preview-cache usage. **Clear temporary preview caches** clears temporary images/analysis, not projects or export files.
 - The export summary shows the actual number and total MiB of PBOs. Decal composition and export engines are unchanged.
+
+## RC10–RC11 — Inventory, precision colour picking and storage
+
+- **Inventory links:** Master export repairs an outdated linked classname only when exactly one packed appearance matches the saved collection, variant, installed source, base class and model family. Missing or ambiguous matches block export. Family settings also apply to future verified generated appearances.
+- **Slot order:** In Item Studio, select **Proposed inventory**, then drag a slot onto another slot to move it to that index, or select it and use **Move slot up / Move slot down**. The Slot Designer also has move controls. Original inventory is read-only. Save the project; use **Apply all inventory settings to family** for linked variants. Slots, their compatible items, icons and dimensions are retained. The resulting attachment order is written into the exported configuration; confirm how DayZ displays it on a test server.
+- **Colour picker:** In the workspace picker, choose **3D preview** when available, or **Workspace / Current dialog**. Scroll or use +/− to zoom up to 1600%, right/middle-drag to pan, **Fit preview** to reset, and click to sample the original rendered pixel. The swatch and HEX value update under the cursor. Esc cancels. The picker does not change texture pixels.
+- **Storage:** In Collection Wizard → Mod setup, click **Optimize texture storage (protect decals)** to select Auto DXT1/DXT5, optional lossless LZO, max 2048 for eligible opaque colour textures and byte-identical sharing. It does not force a profile on existing projects. Visible decals, alpha and material-linked vehicle atlases keep original resolution; cache reuse only speeds subsequent exports. Split PBOs changes layout, not compression. Save and export to a fresh folder. The illustrative size is not a final PBO estimate: multiple texture slots and original 4096 textures can be larger. Read **Extras/Texture_Encoding_Report.txt** for the requested settings, actual PAA formats, dimensions, compressed mipmaps and bytes. Compare original and optimized exports of the same saved project.
+- Back up projects before upgrading. Old builds may not understand a saved slot-order preference. Existing decal composition, orientation, masks and texture encoding safeguards are unchanged.
 

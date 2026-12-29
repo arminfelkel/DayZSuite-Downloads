@@ -1,30 +1,30 @@
 # DayZ Suite — Windows 安裝
 
-**1.0.0 RC9 · 2026 年 12 月 29 日**
+**1.0.0 RC11 · 2026 年 12 月 29 日**
 
-RC9 為目前的 Windows x64 可攜式版本。
+RC11 為目前的 Windows x64 可攜式版本。
 
-- [RC9 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc9)
-- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc9/DayZSuite-1.0.0-rc9-Windows-x64.zip)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc9/DayZSuite-1.0.0-rc9-Windows-x64.zip.sha256)
+- [RC11 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc11)
+- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Windows-x64.zip)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Windows-x64.zip.sha256)
 
-1. 從版本頁下載完整 ZIP 與校驗碼。在 PowerShell 比較 SHA-256 與 DayZSuite-1.0.0-rc9-Windows-x64.zip.sha256 內的值。不一致時重新下載。
+1. 從版本頁下載完整 ZIP 與校驗碼。在 PowerShell 比較 SHA-256 與 DayZSuite-1.0.0-rc11-Windows-x64.zip.sha256 內的值。不一致時重新下載。
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc9-Windows-x64.zip
+   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc11-Windows-x64.zip
    ```
 
-2. 將所有檔案解壓到可寫入的資料夾，例如 Documents\DayZSuite-RC9。在該資料夾啟動 Run-DayZSuite.cmd，不要在 ZIP 內直接執行。EXE、DLL、Qt 外掛、Python 及輔助工具必須放在一起。通常不需要安裝程式或系統管理員權限。勿覆蓋既有專案。
+2. 將所有檔案解壓到可寫入的資料夾，例如 Documents\DayZSuite-RC11。在該資料夾啟動 Run-DayZSuite.cmd，不要在 ZIP 內直接執行。EXE、DLL、Qt 外掛、Python 及輔助工具必須放在一起。通常不需要安裝程式或系統管理員權限。勿覆蓋既有專案。
 3. 若無法啟動，檢查解壓縮、空間、安全軟體隔離及啟動診斷。勿停用安全保護，並確認官方下載來源。掃描本機 DayZ 及 Workshop 內容。備份專案、測試模組並保留報告。仍需要實體 Windows GUI/GPU 與 DayZ 測試。
 
 ![Home — DayZ Suite](screenshots/home-studios.jpg)
 
 [指南](USER_GUIDE_ZH_TW.md) · [手冊](USER_MANUAL_ZH_TW.md)
 
-兩種套件均在 Manuals 資料夾內附完整 RC9 更新手冊；版本頁另提供獨立手冊 ZIP。
+兩種套件均在 Manuals 資料夾內附完整 RC11 更新手冊；版本頁另提供獨立手冊 ZIP。
 
 
-RC9 每個平台通過 62 個原生測試、164 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。
+RC11 每個平台通過 64 個原生測試、173 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。
 
 
 若應用程式可啟動，使用 Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP。分享前檢查本機遮蔽預覽。若無法啟動，保存終端機／啟動器錯誤及可用的前次工作階段記錄；極早期的啟動錯誤可能無法記錄。
@@ -38,4 +38,12 @@ RC9 每個平台通過 62 個原生測試、164 個 Python 測試及 5 個 PBO �
 - **Workspace → Remember current workspace layout** 記住工作區配置；常用對話框記住大小及位置。**Menu → Keyboard shortcuts…** 顯示快速鍵。
 - **Settings → Resource usage…** 顯示邏輯 CPU、可用記憶體及快取使用量。**Clear temporary preview caches** 僅清除暫存預覽/分析資料，不影響專案或匯出。
 - 匯出摘要顯示實際 PBO 數量及總 MiB。貼花合成與匯出引擎保持不變。
+
+## RC10–RC11 — 物品欄、精準取色與儲存空間
+
+- **物品欄連結：** 主專案匯出僅在已封裝外觀與儲存的集合、變體、安裝來源、基礎類別和模型系列唯一相符時，修復過時的連結類別名稱。缺少或有歧義的連結會阻止匯出。系列設定也會套用至未來已驗證的外觀。
+- **插槽排序：** 在 Item Studio 選擇 **Proposed inventory**，將插槽拖曳至另一個插槽，或選取並使用 **Move slot up / Move slot down**。Slot Designer 也可移動。原始物品欄為唯讀。儲存專案，並可透過 **Apply all inventory settings to family** 套用至連結變體。插槽、相容物品、圖示及尺寸均保留。匯出的設定檔會記錄順序；請在 DayZ 測試伺服器確認顯示方式。
+- **取色工具：** 若可用，選擇 **3D preview**，或 **Workspace / Current dialog**。滾輪或 +/− 可放大至 1600%，按住滑鼠右鍵或中鍵拖曳平移，**Fit preview** 重設。點擊以取得原始繪製像素，色樣與 HEX 色碼會隨游標更新。Esc 取消。不會修改材質像素。
+- **儲存空間：** 在 Collection Wizard → Mod setup 按 **Optimize texture storage (protect decals)**，選擇 Auto DXT1/DXT5、無失真 LZO、符合條件的不透明色彩材質最高 2048，以及共享位元組完全相同的材質。既有專案不會自動變更。可見貼花、Alpha 及連結材質的車輛圖集會保留原解析度；快取只加快匯出。PBO 分割改變結構而非壓縮。儲存並匯出到新資料夾。示例大小並非最終 PBO 大小預測；**Extras/Texture_Encoding_Report.txt** 提供設定、實際 PAA 格式、尺寸、壓縮 mipmap 及位元組數。請比較同一儲存專案的原始及最佳化匯出。
+- 更新前備份專案。舊版可能無法識別新插槽排序。貼花合成、方向、遮罩及編碼保護維持不變。
 

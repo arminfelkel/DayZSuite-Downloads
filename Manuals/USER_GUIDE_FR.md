@@ -1,8 +1,8 @@
 # DayZ Suite — Guide rapide
 
-**1.0.0 RC9 · 29 décembre 2026**
+**1.0.0 RC11 · 29 décembre 2026**
 
-RC9 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
+RC11 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
 
 ## 1. Installation et démarrage
 
@@ -94,7 +94,7 @@ Enregistrez les modifications et le projet. **Review & export** : vérifiez aler
 
 - **Ancrage :** dans la Resource library flottante, choisissez View → Dock resource library, ou Menu → Workspace → Dock resource library, ou Resource library height → Standard. Un double-clic sur la barre de titre peut aussi fonctionner selon le système de fenêtres. Déplacez les dialogues par leur barre de titre ou en-tête.
 
-- **Couleur et plein écran Linux :** sous Wayland, utilisez Pick colour from workspace… dans le sélecteur de couleur pour prélever un pixel d’une image ou d’une vue 3D de l’application, sans capturer tout le bureau. Utilisez l’action plein écran de la vue et son retour. Ces parcours ont été vérifiés dans l’AppImage réelle sous X11 et Wayland. 58 tests natifs et 162 tests Python ont réussi sur chaque plateforme ; validation matérielle et en jeu encore nécessaire.
+- **Couleur et plein écran Linux :** sous Wayland, utilisez Pick colour from workspace… dans le sélecteur de couleur pour prélever un pixel d’une image ou d’une vue 3D de l’application, sans capturer tout le bureau. Utilisez l’action plein écran de la vue et son retour. Ces parcours ont été vérifiés dans l’AppImage réelle sous X11 et Wayland. 64 tests natifs et 173 tests Python (RC11) ont réussi sur chaque plateforme ; validation matérielle et en jeu encore nécessaire.
 
 
 
@@ -108,9 +108,9 @@ Enregistrez les modifications et le projet. **Review & export** : vérifiez aler
 
 - **Vérifier l’encodage :** Collection Wizard → Mod setup → Texture encoding : Auto utilise DXT1 pour les textures entièrement opaques et DXT5 pour l’alpha ; Compatibility utilise DXT5. LZO facultatif compresse les mipmaps sans perte uniquement si leur taille diminue. Texture resolution → 2048 limite les textures couleur opaques éligibles ; les atlas avec décalques, alpha ou matériaux de véhicules liés restent protégés. Original resolution ne réduit pas la taille. Enregistrez avant l’exportation. Extras/Texture_Encoding_Report.txt indique les formats, dimensions, tailles stockées et mipmaps compressés des PBO/PAA finaux. L’estimation ne garantit pas la taille totale. Consultez le rapport d’exportation pour les raisons de conservation de résolution et testez dans DayZ.
 
-RC9 a réussi 62 tests natifs, 164 Python et 5 de l’assistant PBO par plateforme, les tests d’interface AppImage sous X11/Wayland et l’audit de l’environnement Windows portable. Les essais sur bureau/GPU réel et dans DayZ restent nécessaires.
+RC11 a réussi 64 tests natifs, 173 Python et 5 de l’assistant PBO par plateforme, les tests d’interface AppImage sous X11/Wayland et l’audit de l’environnement Windows portable. Les essais sur bureau/GPU réel et dans DayZ restent nécessaires.
 
-Les deux paquets incluent les manuels RC9 complets dans Manuals ; un ZIP séparé est aussi disponible sur la page de version.
+Les deux paquets incluent les manuels RC11 complets dans Manuals ; un ZIP séparé est aussi disponible sur la page de version.
 
 
 ## RC8 — Aperçu de collection et diagnostic
@@ -128,4 +128,12 @@ Ouvrez **Menu → Help → Diagnostics & Troubleshooting**. View application log
 - **Workspace → Remember current workspace layout** mémorise la disposition. Les dialogues courants mémorisent taille et position. **Menu → Keyboard shortcuts…** affiche les raccourcis.
 - **Settings → Resource usage…** affiche CPU logiques, RAM disponible et utilisation du cache. **Clear temporary preview caches** efface uniquement les données temporaires d’aperçu/analyse, pas les projets ni exports.
 - Le résumé d’export affiche le nombre réel de PBO et leur taille totale en Mio. Les moteurs de décalcomanie et d’export restent inchangés.
+
+## RC10–RC11 — Inventaire, sélection de couleur et stockage
+
+- **Liens d’inventaire :** L’export principal répare un nom de classe lié obsolète uniquement si une apparence empaquetée unique correspond à la collection, variante, source installée, classe de base et famille de modèles. Les correspondances absentes ou ambiguës bloquent l’export. Les réglages de famille s’appliquent aux futures apparences vérifiées.
+- **Ordre des emplacements :** Dans Item Studio, choisir **Proposed inventory**, puis glisser un emplacement sur un autre ou utiliser **Move slot up / Move slot down**. Le Slot Designer permet également de les déplacer. L’inventaire original est en lecture seule. Enregistrer le projet ; utiliser **Apply all inventory settings to family** pour les variantes liées. Emplacements, compatibilité, icônes et dimensions restent intacts. L’ordre est écrit dans la configuration exportée ; vérifier l’affichage dans DayZ sur un serveur de test.
+- **Sélecteur de couleur :** Choisir **3D preview** si disponible, ou **Workspace / Current dialog**. Molette ou +/− pour zoomer jusqu’à 1600 %, glisser avec le bouton droit ou central pour déplacer, **Fit preview** pour réinitialiser. Cliquer pour échantillonner le pixel rendu d’origine. Le nuancier et le code HEX suivent le curseur. Échap annule. Les pixels de texture ne sont pas modifiés.
+- **Stockage :** Dans Collection Wizard → Mod setup, choisir **Optimize texture storage (protect decals)** pour Auto DXT1/DXT5, LZO sans perte, limite 2048 pour les textures couleur opaques éligibles et partage des textures identiques octet par octet. Aucun changement automatique des projets existants. Les decals visibles, alpha et atlas de véhicules liés aux matériaux gardent leur résolution ; le cache accélère seulement l’export. La division des PBO change la structure, pas la compression. Enregistrer et exporter vers un nouveau dossier. La taille indicative ne prédit pas le PBO final. **Extras/Texture_Encoding_Report.txt** indique réglages, formats, dimensions, mipmaps compressés et octets réels. Comparer deux exports du même projet.
+- Sauvegarder avant mise à jour. Les anciennes versions peuvent ne pas reconnaître le nouvel ordre. Composition des decals, orientation, masques et protections d’encodage restent inchangés.
 
