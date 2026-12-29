@@ -1,8 +1,8 @@
 # DayZ Suite — Benutzerhandbuch
 
-**1.0.0 RC8 · 29. Dezember 2026**
+**1.0.0 RC9 · 29. Dezember 2026**
 
-RC8 steht für Windows und Linux bereit. Englische Menübezeichnungen erleichtern die Orientierung. Echte Screenshots stammen teilweise aus früheren Builds mit weiterhin relevanten Elementen; neue Funktionen werden im Text erklärt.
+RC9 steht für Windows und Linux bereit. Englische Menübezeichnungen erleichtern die Orientierung. Echte Screenshots stammen teilweise aus früheren Builds mit weiterhin relevanten Elementen; neue Funktionen werden im Text erklärt.
 
 ## 1. Installation und Start
 
@@ -106,9 +106,9 @@ Alle Änderungen und Projekt speichern. **Review & export**: Warnungen und Abhä
 
 - **Texturcodierung prüfen:** Collection Wizard → Mod setup → Texture encoding: Auto wählt DXT1 für vollständig deckende Texturen und DXT5 für Alpha, Compatibility verwendet DXT5. Optionales LZO komprimiert Mipmaps nur bei geringerer Größe verlustfrei. Texture resolution → 2048 begrenzt geeignete deckende Farbtexturen; Decals, Alpha und materialgebundene Fahrzeugatlanten bleiben geschützt. Original resolution verkleinert nicht. Vor Export speichern. Extras/Texture_Encoding_Report.txt zeigt Formate, Abmessungen, gespeicherte Größen und komprimierte Mipmaps der endgültigen PBO/PAA-Dateien. Die Schätzung im Assistenten ist kein garantierter Gesamtwert. Gründe für beibehaltene Auflösungen im Exportbericht prüfen; Decals erhalten und im Spiel testen.
 
-RC8 bestand je Plattform 61 native, 164 Python- und 5 PBO-Hilfstests; AppImage-UI-Tests unter X11/Wayland und die Windows-Laufzeitprüfung waren erfolgreich. Physische Desktop-/GPU- und DayZ-Tests bleiben erforderlich.
+RC9 bestand je Plattform 62 native, 164 Python- und 5 PBO-Hilfstests; AppImage-UI-Tests unter X11/Wayland und die Windows-Laufzeitprüfung waren erfolgreich. Physische Desktop-/GPU- und DayZ-Tests bleiben erforderlich.
 
-Beide Pakete enthalten die vollständigen aktualisierten RC8-Handbücher im Ordner Manuals; ein separates Handbuch-ZIP ist ebenfalls auf der Release-Seite verfügbar.
+Beide Pakete enthalten die vollständigen aktualisierten RC9-Handbücher im Ordner Manuals; ein separates Handbuch-ZIP ist ebenfalls auf der Release-Seite verfügbar.
 
 
 ## 10. Referenz und Fehlerbehebung
@@ -145,3 +145,14 @@ Das native AppImage ist der empfohlene Linux-Download. Siehe [Linux-Installation
 Im Collection Wizard → Collections rechts unter Collection Wizard Tools **Preview** aufklappen und ein gespeichertes Objekt wählen. Dies funktioniert in Retexture, Zombies, Animals, Item configuration und Vehicles. Front (Standard), Back, Left, Right oder Perspective wählen; mit der Maus drehen, per Rad zoomen oder Enlarge… öffnen. Gespeicherte Texturen, Masken und Decals werden bei eindeutig verfügbaren lokalen Quelldaten angezeigt. Item configuration zeigt die verknüpfte Gestaltung oder das Originalobjekt, nicht die Steckplatz-Anordnung. Fahrzeuge zeigen eine Entwurfsvorschau; Quellauswahl und gemeinsame UVs beim Export prüfen. Bei fehlenden oder mehrdeutigen Quelldaten erscheint ein Hinweis. Die Vorschau ist schreibgeschützt, ändert weder Editor noch Export und rendert nicht im eingeklappten Zustand. Hover-Miniaturen zeigen die neutrale Modellform nun frontal, nicht in Originalfarben.
 
 **Menu → Help → Diagnostics & Troubleshooting** öffnen. View application log, Open log folder, System information und Previous session information helfen bei Start-, Projekt-, Scan- und Exportproblemen. Unter Logging level stehen Normal, Verbose und Warnings and errors bereit; zur Reproduktion Verbose wählen, danach Normal. Die Protokolle liegen lokal im App-Datenordner Diagnostics (bis zu zehn abgeschlossene Sitzungen, je 2 MiB; laufende Sitzungen bleiben erhalten). Eine unterbrochene Sitzung ist nicht zwingend ein Absturz. Export troubleshooting ZIP erstellt lokal ein Archiv mit Protokollen, Systeminformationen und optional ausgewählten Text-/JSON-Berichten. Die bereinigte Vorschau vor Speichern oder Teilen prüfen; die Bereinigung ist nicht garantiert vollständig. Report an issue on GitHub öffnet die Fehlerseite, lädt nichts automatisch hoch. Keine Spiel- oder Projektdateien, Speicherabbilder oder Telemetrie. Bei Exportfehlern zusätzlich den vorhandenen Exportbericht und Texture_Encoding_Report.txt prüfen.
+
+## RC9 — Vorschau, Wiederherstellung und Arbeitsbereich
+
+- In **Collection Wizard → Collections → Collection tools → Preview** ein gespeichertes Objekt auswählen. **Retry** wiederholt fehlgeschlagene Vorschauen. Größe und Blickwinkel werden gespeichert; beim Einklappen oder Wechsel werden unnötige Prozesse beendet. Das Linux AppImage enthält nun die Offscreen-Laufzeit.
+- **Menu → Recover autosaved project…** öffnet eine separate lokale Wiederherstellungskopie. Etwa alle 90 Sekunden werden geeignete gespeicherte Modulstände und bestätigte Wizard-Metadaten gesichert. Originaldateien bleiben unverändert; ungespeicherte Studio-Entwürfe werden nicht automatisch übernommen. Danach **Save As** verwenden. Automatische Sicherung ist in Settings umschaltbar.
+- Im Sammlungsbaum **Undo collection change** / **Redo collection change** per Rechtsklick (Strg+Z, systemübliches Wiederholen). Geänderte oder fehlende Snapshots verhindern unsichere Wiederherstellung.
+- In der Asset Library **All assets**, **Favourites** oder **Recently used** wählen; Stern oder Kontextmenü verwalten Favoriten und kopieren den Asset-Namen.
+- **Workspace → Remember current workspace layout** speichert das normale Layout. Häufige Dialoge merken sich Größe und Position. **Menu → Keyboard shortcuts…** zeigt Tastenkürzel.
+- **Settings → Resource usage…** zeigt logische CPUs, verfügbaren RAM und Cache-Budget/-Nutzung. **Clear temporary preview caches** löscht nur temporäre Vorschau-/Analysedaten, keine Projekte oder Exporte.
+- Die Exportübersicht zeigt die tatsächliche PBO-Anzahl und Gesamtgröße in MiB. Decal- und Export-Engines bleiben unverändert.
+
