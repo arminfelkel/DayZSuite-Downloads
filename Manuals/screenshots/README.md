@@ -1,6 +1,6 @@
 # Screenshot notes
 
-Illustrations are real DayZ Suite captures, not simulated RC12 screens. Some were captured before RC3 and show the corresponding controls rather than the exact current labels. The guides indicate earlier captures where relevant. The batch-decal selection screenshot shows the tested multi-selection workflow. New images are cropped to emphasize controls and omit local paths. The original five previously published images remain available.
+Illustrations are real DayZ Suite captures, not simulated RC13 screens. Some were captured before RC3 and show the corresponding controls rather than the exact current labels. The guides indicate earlier captures where relevant. The batch-decal selection screenshot shows the tested multi-selection workflow. New images are cropped to emphasize controls and omit local paths. The original five previously published images remain available.
 
 | Screenshot | Subject |
 |---|---|
@@ -22,3 +22,5 @@ Illustrations are real DayZ Suite captures, not simulated RC12 screens. Some wer
 RC4–RC11-specific controls not yet captured are described in text. The Linux installation guide uses the existing Home screenshot. Actual physical GPU and in-game validation are still required. Images illustrate the app's interface; game and Workshop content remains subject to its owners' permissions.
 
 RC11 controls are described in the text; older screenshots remain clearly identified.
+ 
+RC13 is an export-path hotfix and does not introduce new controls; earlier authentic screenshots remain applicable.
