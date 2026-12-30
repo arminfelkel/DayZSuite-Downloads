@@ -22,18 +22,26 @@
 
 - **RC12 addon identities:** collection-derived PBO filenames, explicit overrides and unique internal addon identities per master project and module; public classnames and linked inventory settings are preserved.
 
-## Download DayZ Suite 1.0.0 RC12
+- **RC13 runtime appearance hotfix:** restores native texture/material paths in final PBOs, including shared and split textures, without changing encoded pixels or public classnames.
+
+## Release status and downloads
+
+**RC13 — latest validated test candidate (not yet public).** Both Windows and Linux packages have passed automated validation. In an actual customer export, all 73 generated texture references resolved to their packed PAA files, with all texture payloads unchanged. The in-game visual test is still outstanding. [RC13 repair notes](RELEASE_NOTES_1.0.0-rc13.md) · [RC13 validation manifest](RELEASE_MANIFEST_1.0.0-rc13.md).
+
+**RC12 — last public release. Known issue:** an internal addon-identity rewrite may produce missing textures/decals in newly exported mods. Preserve projects and wait for RC13 to re-export affected mods. Do not recreate designs or overwrite working deployed exports.
+
+### Public RC12 downloads
 
 | Platform | Package | Checksum |
 |---|---|---|
 | Windows x64 | [Portable ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip.sha256) |
 | Linux x86_64 | [AppImage](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage) | [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage.sha256) |
 
-[RC12 release notes and downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12) · [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases) · [Verified release manifest](RELEASE_MANIFEST_1.0.0-rc12.md)
+[RC12 release notes and downloads](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12) · [All releases](https://github.com/arminfelkel/DayZSuite-Downloads/releases) · [RC12 release manifest](RELEASE_MANIFEST_1.0.0-rc12.md)
 
-RC12 is a **release candidate**, not a final stable release. Both platforms passed all 64 native tests, 178 Python regression tests and 5 embedded PBO-helper tests per platform. The actual Linux AppImage passed X11 and Wayland UI smoke tests, and the exact extracted Windows and Linux runtime passed the saved-appearance preview fixture with asymmetric decal orientation. Physical Windows and Linux GUI/GPU and in-game DayZ validation remain required. The Linux AppImage targets modern x86_64 desktop systems, including Bazzite and SteamOS desktop mode, using Ubuntu 24.04 as its build baseline; compatibility is not certified on all distributions.
+The privately built RC13 is a **release candidate**, not a final stable release. Both platforms passed all 64 native tests, 179 Python regression tests and 5 embedded PBO-helper tests per platform. The actual Linux AppImage passed X11 and Wayland UI smoke tests, and the exact extracted Windows and Linux runtime passed the saved-appearance preview fixture with asymmetric decal orientation. Physical Windows and Linux GUI/GPU and in-game DayZ validation remain required. The Linux AppImage targets modern x86_64 desktop systems, including Bazzite and SteamOS desktop mode, using Ubuntu 24.04 as its build baseline; compatibility is not certified on all distributions.
 
-**Updating existing exports:** Back up and reopen the old master project in RC12, save, then re-export to a clean folder. Sign the new PBOs as required and replace all obsolete PBOs on the server and client. Keep the master mod identifier stable; update external addons that explicitly depend on previous internal addon identities. Merely renaming an exported PBO does not repair an internal identity collision.
+**Updating existing exports:** Once RC13 is available to you, back up and reopen the old master project in RC13, save, then re-export to a clean folder. Sign the new PBOs as required and replace all obsolete PBOs on the server and client. Keep the master mod identifier stable; update external addons that explicitly depend on previous internal addon identities. Merely renaming an exported PBO does not repair an internal identity collision or missing runtime texture paths. RC12 exports that appear grey must be regenerated with RC13; no reapplication of saved textures or decals is necessary.
 
 ### Windows
 
@@ -45,7 +53,7 @@ Download the AppImage. In your file manager, open **Properties → Permissions**
 
 ## Manuals and user guides
 
-Online documentation covers RC12, with screenshots from real builds, batch decal replacement, Fit decal, Done editing, collections, inventory, vehicle workflows, asset hover thumbnails, folder drag-and-drop, docking, adaptive resources, draggable overflow commands, final PBO/PAA encoding and resolution verification, the foldable saved-item preview in all five categories, local diagnostics, recovery snapshots, undo/redo, favourites and the improved RC9 preview, RC10 inventory link repair, RC11 precise colour picker, attachment-slot ordering and texture storage optimization, and RC12 collection-derived PBO filenames and unique internal addon identities. Both packages include the RC12 guides and manuals; download the separate [updated RC12 manuals ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Manuals.zip) for offline use. [Documentation index](Manuals/README.md) · [Screenshot notes](Manuals/screenshots/README.md).
+Online documentation covers RC13, with screenshots from real builds, batch decal replacement, Fit decal, Done editing, collections, inventory, vehicle workflows, asset hover thumbnails, folder drag-and-drop, docking, adaptive resources, draggable overflow commands, final PBO/PAA encoding and resolution verification, the foldable saved-item preview in all five categories, local diagnostics, recovery snapshots, undo/redo, favourites and the improved RC9 preview, RC10 inventory link repair, RC11 precise colour picker, attachment-slot ordering and texture storage optimization, and RC12 collection-derived PBO filenames and unique internal addon identities, plus RC13 runtime texture-path repair. Private RC13 test packages include repair guidance. Public RC12 packages contain older documentation; download the historical [RC12 manuals ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Manuals.zip) for offline use. [Documentation index](Manuals/README.md) · [Screenshot notes](Manuals/screenshots/README.md).
 
 | Language | Quick guide | User manual | Windows | Linux |
 |---|---|---|---|---|
@@ -59,10 +67,10 @@ Online documentation covers RC12, with screenshots from real builds, batch decal
 
 ## Community feedback
 
-[Community feedback guide](COMMUNITY.md) · Use [GitHub Discussions](https://github.com/arminfelkel/DayZSuite-Downloads/discussions) for questions, suggestions and RC12 testing experiences. For reproducible defects, use [Issues](https://github.com/arminfelkel/DayZSuite-Downloads/issues). Include your DayZ Suite version, Windows/Linux distribution, steps, expected and actual behavior, and optional screenshots or relevant export report excerpts. Do not include credentials, private server data, signing keys or full game/mod assets.
+[Community feedback guide](COMMUNITY.md) · Use [GitHub Discussions](https://github.com/arminfelkel/DayZSuite-Downloads/discussions) for questions, suggestions and version-specific testing experiences. For reproducible defects, use [Issues](https://github.com/arminfelkel/DayZSuite-Downloads/issues). Include your DayZ Suite version, Windows/Linux distribution, steps, expected and actual behavior, and optional screenshots or relevant export report excerpts. Do not include credentials, private server data, signing keys or full game/mod assets.
 
 ## Licensing and community
 
-DayZ Suite is independent, unofficial freeware. DayZ is a trademark of Bohemia Interactive a.s. Only use assets you have permission to modify and distribute. Third-party components retain their own licenses; the packages contain notices and build-package manifests. The application development repository remains private. [Earlier third-party source archives](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha) remain accessible; [RC12 third-party notices and source references](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/RC12-Third-Party-Notices.zip) provide current package manifests and links. Back up your projects and test exports in DayZ before publishing mods.
+DayZ Suite is independent, unofficial freeware. DayZ is a trademark of Bohemia Interactive a.s. Only use assets you have permission to modify and distribute. Third-party components retain their own licenses; the packages contain notices and build-package manifests. The application development repository remains private. [Earlier third-party source archives](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v0.9.9.9.37-alpha) remain accessible; [RC12 third-party notices and source references](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/RC12-Third-Party-Notices.zip) provide the public package manifests and links. Back up your projects and test exports in DayZ before publishing mods.
 
 
