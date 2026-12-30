@@ -1,8 +1,8 @@
 # DayZ Suite — Quick guide
 
-**1.0.0 RC12 · 29 December 2026**
+**1.0.0 RC13 · 30 December 2026**
 
-RC11 is available for Windows and Linux. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
+RC13 is the latest privately validated candidate for Windows and Linux, pending an in-game visual check and public release. RC12 remains the last public package, but affected master exports may have missing textures. Keep existing projects; use RC13 to re-export affected mods when available. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
 
 ## 1. Install and open
 
@@ -140,3 +140,7 @@ Open **Menu → Help → Diagnostics & Troubleshooting**. View application log, 
 ## RC12 — Automatic PBO filenames and unique addon identities
 
 Retexture, Zombies and Animals: the collection name now determines the default exported PBO filename (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). Export settings → Collection names and PBO filenames: Rename PBO overrides the default; Reset filename restores it. Inventory and vehicle defaults remain inventory.pbo and vehicle.pbo. Master export now assigns a unique internal addon identity based on the master mod identifier and the original module identifier. Public classnames, slot IDs and texture bytes remain unchanged; linked inventory dependencies and generated resource paths are updated. Reopen the old project, save, export to a clean folder, sign the new PBOs and replace obsolete PBOs on server and client. Keep the master identifier stable; external addons that explicitly depend on an old internal addon name must be updated.
+
+## RC13 — Fix missing colours and decals after export
+
+RC13 restores native texture/material path separators in final master PBOs, including shared and split textures. The saved designs, classnames, internal addon identities and decal placement remain unchanged. Back up your project, open and save it, export into an empty folder, sign the new PBOs if required, and replace all previous mod files on server and client. Spawn a fresh item and check worn, inventory and in-world appearance. If textures are still missing, provide the final PBO and client RPT log.

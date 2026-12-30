@@ -1,8 +1,8 @@
 # DayZ Suite — Windows-Installation
 
-**1.0.0 RC12 · 29. Dezember 2026**
+**1.0.0 RC13 · 30. Dezember 2026**
 
-RC12 ist die aktuelle portable Windows-x64-Version.
+RC13 ist der neueste privat validierte Kandidat für Windows und Linux. Die visuelle Prüfung im Spiel und die öffentliche Freigabe stehen noch aus. RC12 ist das letzte öffentlich verfügbare Paket; bei betroffenen Master-Exporten können Texturen fehlen. Bestehende Projekte behalten und betroffene Mods mit RC13 erneut exportieren, sobald es verfügbar ist.
 
 - [RC12 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12)
 - [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip)
@@ -14,17 +14,17 @@ RC12 ist die aktuelle portable Windows-x64-Version.
    Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc12-Windows-x64.zip
    ```
 
-2. Alle Dateien in einen beschreibbaren Ordner entpacken, z. B. Documents\DayZSuite-RC12. Dort Run-DayZSuite.cmd starten, nicht im ZIP. EXE, DLLs, Qt-Plugins, Python und Hilfsprogramme zusammenlassen. Normalerweise sind weder Installer noch Administratorrechte nötig. Bestehende Projekte nicht überschreiben.
+2. Alle Dateien in einen beschreibbaren Ordner entpacken, z. B. Documents\DayZSuite-RC13. Dort Run-DayZSuite.cmd starten, nicht im ZIP. EXE, DLLs, Qt-Plugins, Python und Hilfsprogramme zusammenlassen. Normalerweise sind weder Installer noch Administratorrechte nötig. Bestehende Projekte nicht überschreiben.
 3. Bei Startproblemen Entpacken, Speicherplatz, Quarantäne der Sicherheitssoftware und Startdiagnose prüfen. Schutzfunktionen nicht deaktivieren; offizielle Downloadquelle kontrollieren. Installierte DayZ- und Workshop-Inhalte scannen. Projekte sichern, Mod testen und Berichte aufbewahren. Physische Windows-GUI-/GPU- und DayZ-Tests bleiben erforderlich.
 
 ![Home — DayZ Suite](screenshots/home-studios.jpg)
 
 [Anleitung](USER_GUIDE_DE.md) · [Handbuch](USER_MANUAL_DE.md)
 
-Beide Pakete enthalten die vollständigen aktualisierten RC12-Handbücher im Ordner Manuals; ein separates Handbuch-ZIP ist ebenfalls auf der Release-Seite verfügbar.
+Die privaten RC13-Testpakete enthalten Reparaturhinweise. Die öffentlichen RC12-Pakete samt Handbuch-ZIP bleiben historisch; die Online-Anleitungen beschreiben RC13. Bis zur Veröffentlichung von RC13 verwenden Downloadlinks und Beispielbefehle öffentliche RC12-Dateinamen. Für den privaten RC13-Test die tatsächlichen Dateinamen verwenden.
 
 
-RC12 bestand je Plattform 64 native, 178 Python- und 5 PBO-Hilfstests; AppImage-UI-Tests unter X11/Wayland und die Windows-Laufzeitprüfung waren erfolgreich. Physische Desktop-/GPU- und DayZ-Tests bleiben erforderlich.
+RC13 bestand je Plattform 64 native, 179 Python- und 5 PBO-Hilfstests; AppImage-UI-Tests unter X11/Wayland und die Windows-Laufzeitprüfung waren erfolgreich. Physische Desktop-/GPU- und DayZ-Tests bleiben erforderlich.
 
 
 Wenn die Anwendung startet: Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP. Bereinigte lokale Vorschau vor dem Teilen prüfen. Andernfalls Terminal-/Startfehler und vorhandene Sitzungsprotokolle sichern; sehr frühe Startfehler werden möglicherweise nicht erfasst.
@@ -50,3 +50,7 @@ Wenn die Anwendung startet: Menu → Help → Diagnostics & Troubleshooting → 
 ## RC12 — Automatische PBO-Dateinamen
 
 Retexture, Zombies und Animals: Der Sammlungsname bestimmt den PBO-Dateinamen (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). Unter Export settings kann Rename PBO den Namen überschreiben; Reset filename stellt die Automatik wieder her. inventory.pbo und vehicle.pbo bleiben Standard. Der Master-Export vergibt eindeutige interne Addon-Identitäten anhand der Master- und Modul-ID. Öffentliche Klassennamen, Slot-IDs und Texturbytes bleiben erhalten; interne Abhängigkeiten und Ressourcenpfade werden angepasst. Altes Projekt öffnen, speichern, in einen neuen Ordner exportieren, neue PBOs signieren und alte PBOs auf Server und Client ersetzen. Master-ID beibehalten; externe Abhängigkeiten auf alte Addon-Namen aktualisieren.
+
+## RC13 — Fehlende Farben und Decals nach dem Export
+
+RC13 korrigiert die nativen Textur- und Materialpfade in den finalen Master-PBOs, auch bei gemeinsam genutzten und aufgeteilten Texturen. Gespeicherte Designs, Klassennamen, interne Addon-IDs und Decal-Positionen bleiben erhalten. Projekt sichern, öffnen, speichern und in einen leeren Ordner exportieren. Neue PBOs bei Bedarf signieren und alle alten Mod-Dateien auf Server und Client ersetzen. Neu gespawnte Gegenstände im Inventar, getragen und in der Spielwelt prüfen. Bei fehlenden Texturen die finale PBO und das Client-RPT bereitstellen.

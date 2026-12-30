@@ -1,8 +1,8 @@
 # DayZ Suite — Manuel utilisateur
 
-**1.0.0 RC12 · 29 décembre 2026**
+**1.0.0 RC13 · 30 décembre 2026**
 
-RC11 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
+RC13 est la dernière version candidate validée en privé pour Windows et Linux ; la vérification visuelle en jeu et la publication restent en attente. RC12 est le dernier paquet public, mais certaines exportations principales peuvent présenter des textures manquantes. Conservez vos projets et réexportez les mods concernés avec RC13 dès sa disponibilité. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
 
 ## 1. Installation et démarrage
 
@@ -167,3 +167,7 @@ Ouvrez **Menu → Help → Diagnostics & Troubleshooting**. View application log
 ## RC12 — Noms PBO automatiques
 
 Retexture, Zombies et Animals : le nom de la collection détermine le fichier PBO (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). Dans Export settings, Rename PBO permet de le remplacer et Reset filename rétablit le nom automatique. Les valeurs par défaut inventory.pbo et vehicle.pbo restent inchangées. L’export principal attribue des identifiants internes uniques selon les identifiants du mod et du module. Les classes publiques, identifiants de slots et octets des textures sont conservés ; les dépendances et chemins internes sont adaptés. Ouvrez et enregistrez le projet, exportez dans un nouveau dossier, signez les PBO et remplacez les anciens sur serveur et client. Conservez l’identifiant principal et actualisez les dépendances externes anciennes.
+
+## RC13 — Couleurs et décalcomanies absentes après export
+
+RC13 rétablit les séparateurs de chemins natifs des textures et matériaux dans les PBO finaux, y compris les textures partagées ou réparties. Les créations enregistrées, classes, identifiants internes et positions des décalcomanies restent inchangés. Sauvegardez, ouvrez et enregistrez le projet, exportez vers un dossier vide, signez les PBO si nécessaire et remplacez les anciens fichiers côté serveur et client. Faites apparaître un nouvel objet et vérifiez son aspect dans l'inventaire, porté et dans le monde. Si des textures manquent, fournissez le PBO final et le RPT du client.

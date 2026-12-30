@@ -1,8 +1,8 @@
 # DayZ Suite — Instalación en Windows
 
-**1.0.0 RC12 · 29 de diciembre de 2026**
+**1.0.0 RC13 · 30 de diciembre de 2026**
 
-RC12 es la versión portátil x64 actual de Windows.
+RC13 es la versión candidata más reciente validada en privado para Windows y Linux; está pendiente la comprobación visual en el juego y la publicación. RC12 sigue siendo el último paquete público, pero las exportaciones principales afectadas pueden mostrar texturas ausentes. Conserve los proyectos y vuelva a exportar los mods afectados con RC13 cuando esté disponible.
 
 - [RC12 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12)
 - [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip)
@@ -14,17 +14,17 @@ RC12 es la versión portátil x64 actual de Windows.
    Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc12-Windows-x64.zip
    ```
 
-2. Extrae todos los archivos en una carpeta con permisos de escritura, p. ej. Documents\DayZSuite-RC12. Ejecuta allí Run-DayZSuite.cmd, no dentro del ZIP. Mantén juntos el EXE, DLL, complementos Qt, Python y herramientas auxiliares. Normalmente no requiere instalador ni privilegios de administrador. No sobrescribas proyectos existentes.
+2. Extrae todos los archivos en una carpeta con permisos de escritura, p. ej. Documents\DayZSuite-RC13. Ejecuta allí Run-DayZSuite.cmd, no dentro del ZIP. Mantén juntos el EXE, DLL, complementos Qt, Python y herramientas auxiliares. Normalmente no requiere instalador ni privilegios de administrador. No sobrescribas proyectos existentes.
 3. Si no arranca, comprueba extracción, espacio, cuarentena de seguridad y diagnóstico de inicio. No desactives las protecciones; confirma la fuente oficial. Escanea DayZ y Workshop locales. Haz copias, prueba el mod y conserva informes. Aún es necesaria la verificación en Windows físico (GUI/GPU) y DayZ.
 
 ![Home — DayZ Suite](screenshots/home-studios.jpg)
 
 [Guía](USER_GUIDE_ES.md) · [Manual](USER_MANUAL_ES.md)
 
-Ambos paquetes incluyen los manuales RC12 completos en la carpeta Manuals; también hay un ZIP de manuales separado en la página de la versión.
+Los paquetes privados de prueba de RC13 incluyen las instrucciones de reparación. Los paquetes públicos de RC12 y su ZIP de manuales son históricos; las guías en línea describen RC13. Hasta la publicación de RC13, los enlaces y comandos de ejemplo utilizan los nombres públicos de RC12. Para probar RC13 en privado, utilice sus nombres reales.
 
 
-RC12 superó 64 pruebas nativas, 178 de Python y 5 del auxiliar PBO por plataforma, además de las pruebas de interfaz del AppImage en X11/Wayland y la auditoría del entorno portátil Windows. Se requieren pruebas con escritorio/GPU reales y en DayZ.
+RC13 superó 64 pruebas nativas, 179 de Python y 5 del auxiliar PBO por plataforma, además de las pruebas de interfaz del AppImage en X11/Wayland y la auditoría del entorno portátil Windows. Se requieren pruebas con escritorio/GPU reales y en DayZ.
 
 
 Si la aplicación inicia, abre Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP. Revisa la vista local censurada antes de compartirla. Si no inicia, conserva el error de terminal/lanzador y el registro anterior disponible; los fallos muy tempranos pueden no registrarse.
@@ -50,3 +50,7 @@ Si la aplicación inicia, abre Menu → Help → Diagnostics & Troubleshooting �
 ## RC12 — Nombres PBO automáticos
 
 Retexture, Zombies y Animals: el nombre de la colección determina el archivo PBO (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). En Export settings, Rename PBO permite sustituirlo y Reset filename restablece el nombre automático. Los valores predeterminados inventory.pbo y vehicle.pbo se mantienen. La exportación principal genera identidades internas únicas según los identificadores del mod y módulo. Conserva las clases públicas, los slots y los bytes de las texturas; actualiza dependencias y rutas internas. Abra y guarde el proyecto, exporte a una carpeta nueva, firme los PBO y reemplace los antiguos en servidor y cliente. Mantenga el identificador principal y actualice las dependencias externas antiguas.
+
+## RC13 — Colores y calcomanías ausentes después de exportar
+
+RC13 restaura los separadores de ruta nativos de texturas y materiales en los PBO finales, incluso con texturas compartidas o divididas. Los diseños guardados, clases, identificadores internos y posiciones de calcomanías no cambian. Haga una copia de seguridad, abra y guarde el proyecto, exporte a una carpeta vacía, firme los PBO si es necesario y sustituya todos los archivos antiguos en el servidor y cliente. Genere un objeto nuevo y compruebe su apariencia en inventario, equipado y en el mundo. Si faltan texturas, facilite el PBO final y el RPT del cliente.

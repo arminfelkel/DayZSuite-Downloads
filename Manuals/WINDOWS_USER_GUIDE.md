@@ -1,8 +1,8 @@
 # DayZ Suite — Windows installation
 
-**1.0.0 RC12 · 29 December 2026**
+**1.0.0 RC13 · 30 December 2026**
 
-RC12 is the current portable Windows x64 release.
+RC13 is the latest privately validated candidate for Windows and Linux, pending an in-game visual check and public release. RC12 remains the last public package, but affected master exports may have missing textures. Keep existing projects; use RC13 to re-export affected mods when available.
 
 - [RC12 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12)
 - [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip)
@@ -14,17 +14,17 @@ RC12 is the current portable Windows x64 release.
    Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc12-Windows-x64.zip
    ```
 
-2. Extract all files to a writable folder, e.g. Documents\DayZSuite-RC12. Start Run-DayZSuite.cmd in that folder, not inside the ZIP. Keep the executable, DLLs, Qt plugins, Python and helpers together. No installer or administrator account is normally needed. Do not overwrite your existing projects.
+2. Extract all files to a writable folder, e.g. Documents\DayZSuite-RC13. Start Run-DayZSuite.cmd in that folder, not inside the ZIP. Keep the executable, DLLs, Qt plugins, Python and helpers together. No installer or administrator account is normally needed. Do not overwrite your existing projects.
 3. If it does not start, check extraction, free space, security software quarantine and the launch diagnostics. Do not disable security protections; confirm the file is from the official download repository. Scan the locally installed DayZ and Workshop content. Back up projects, test your mod and keep the reports. Physical Windows GUI/GPU and DayZ validation remain required.
 
 ![Home — DayZ Suite](screenshots/home-studios.jpg)
 
 [Guide](USER_GUIDE.md) · [Manual](USER_MANUAL.md)
 
-Both packages include the full updated RC12 manuals in the Manuals folder; a separate manuals ZIP is also available from the release.
+The private RC13 test packages include repair guidance. The public RC12 packages and their offline manuals ZIP remain historical; the current online guides below describe RC13. Download links and example commands use RC12 public filenames until RC13 is published. For private RC13 testing use its actual filenames.
 
 
-RC12 passed 64 native, 178 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
+RC13 passed 64 native, 179 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
 
 
 If the application opens, use Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP. Review the local redacted preview before sharing. If it cannot start, keep the terminal/launcher error and any available previous-session log; very early startup failures may not be captured.
@@ -50,3 +50,7 @@ If the application opens, use Menu → Help → Diagnostics & Troubleshooting �
 ## RC12 — Automatic PBO filenames and unique addon identities
 
 Retexture, Zombies and Animals: the collection name now determines the default exported PBO filename (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). Export settings → Collection names and PBO filenames: Rename PBO overrides the default; Reset filename restores it. Inventory and vehicle defaults remain inventory.pbo and vehicle.pbo. Master export now assigns a unique internal addon identity based on the master mod identifier and the original module identifier. Public classnames, slot IDs and texture bytes remain unchanged; linked inventory dependencies and generated resource paths are updated. Reopen the old project, save, export to a clean folder, sign the new PBOs and replace obsolete PBOs on server and client. Keep the master identifier stable; external addons that explicitly depend on an old internal addon name must be updated.
+
+## RC13 — Fix missing colours and decals after export
+
+RC13 restores native texture/material path separators in final master PBOs, including shared and split textures. The saved designs, classnames, internal addon identities and decal placement remain unchanged. Back up your project, open and save it, export into an empty folder, sign the new PBOs if required, and replace all previous mod files on server and client. Spawn a fresh item and check worn, inventory and in-world appearance. If textures are still missing, provide the final PBO and client RPT log.

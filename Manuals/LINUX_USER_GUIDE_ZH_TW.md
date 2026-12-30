@@ -1,6 +1,8 @@
 # DayZ Suite — Linux 安裝
 
-**1.0.0 RC12 · 2026 年 12 月 29 日**
+**1.0.0 RC13 · 2026 年 12 月 30 日**
+
+RC13 是 Windows 與 Linux 最新的私人驗證候選版本，尚待遊戲內外觀確認及公開發布。RC12 仍是最新公開套件，但受影響的主專案匯出可能遺失貼圖。請保留既有專案，待 RC13 可用時重新匯出受影響的模組。
 
 - [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage)
 - [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage.sha256)
@@ -19,10 +21,10 @@ chmod +x DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage
 
 [Guide](USER_GUIDE_ZH_TW.md) · [Manual](USER_MANUAL_ZH_TW.md)
 
-兩種套件均在 Manuals 資料夾內附完整 RC12 更新手冊；版本頁另提供獨立手冊 ZIP。
+RC13 私人測試套件包含修復指引。公開的 RC12 套件與手冊 ZIP 為歷史版本；線上指南描述 RC13。在 RC13 公開前，下載連結與範例指令使用 RC12 公開檔名。測試私人 RC13 時請使用其實際檔名。
 
 
-RC12 每個平台通過 64 個原生測試、178 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。
+RC13 每個平台通過 64 個原生測試、179 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。
 
 
 若應用程式可啟動，使用 Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP。分享前檢查本機遮蔽預覽。若無法啟動，保存終端機／啟動器錯誤及可用的前次工作階段記錄；極早期的啟動錯誤可能無法記錄。
@@ -48,3 +50,7 @@ RC12 每個平台通過 64 個原生測試、178 個 Python 測試及 5 個 PBO 
 ## RC12 — 自動 PBO 檔名
 
 Retexture、Zombies 和 Animals：集合名稱決定預設 PBO 檔名（RC_SpecialItems_Gear → rc_specialitems_gear.pbo）。在 Export settings 中，Rename PBO 可覆寫檔名，Reset filename 可恢復自動命名。inventory.pbo 和 vehicle.pbo 的預設名稱保持不變。主專案匯出會根據模組與主模組識別名稱產生唯一的內部 addon 識別名稱。公開類別、插槽 ID 與材質位元組保持不變；內部依賴及資源路徑會更新。重新開啟並儲存舊專案，匯出至新資料夾，簽署新 PBO，並在伺服器與用戶端取代舊檔案。保持主模組識別名稱不變，並更新引用舊 addon 名稱的外部依賴。
+
+## RC13 — 修正匯出後顏色與貼花消失
+
+RC13 恢復最終 PBO 中材質與貼圖的原生路徑分隔符號，包括共用與分割的貼圖。已儲存的設計、類別名稱、內部 addon 識別名稱及貼花位置皆保持不變。先備份專案，再開啟及儲存，匯出至空白資料夾，必要時簽署新 PBO，並在伺服器與用戶端完整取代舊檔案。生成新物品，確認背包欄位、穿戴與遊戲世界中的外觀。若仍缺少貼圖，請提供最終 PBO 與用戶端 RPT 日誌。

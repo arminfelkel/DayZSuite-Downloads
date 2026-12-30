@@ -1,6 +1,8 @@
 # DayZ Suite — Installation Linux
 
-**1.0.0 RC12 · 29 décembre 2026**
+**1.0.0 RC13 · 30 décembre 2026**
+
+RC13 est la dernière version candidate validée en privé pour Windows et Linux ; la vérification visuelle en jeu et la publication restent en attente. RC12 est le dernier paquet public, mais certaines exportations principales peuvent présenter des textures manquantes. Conservez vos projets et réexportez les mods concernés avec RC13 dès sa disponibilité.
 
 - [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage)
 - [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage.sha256)
@@ -19,10 +21,10 @@ chmod +x DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage
 
 [Guide](USER_GUIDE_FR.md) · [Manual](USER_MANUAL_FR.md)
 
-Les deux paquets incluent les manuels RC12 complets dans Manuals ; un ZIP séparé est aussi disponible sur la page de version.
+Les paquets privés de test RC13 incluent les consignes de réparation. Les paquets publics RC12 et leur ZIP de manuels restent historiques ; les guides en ligne décrivent RC13. Jusqu’à sa publication, les liens et commandes utilisent les noms publics de RC12. Pour tester RC13 en privé, utilisez ses noms de fichiers réels.
 
 
-RC12 a réussi 64 tests natifs, 178 Python et 5 de l’assistant PBO par plateforme, les tests d’interface AppImage sous X11/Wayland et l’audit de l’environnement Windows portable. Les essais sur bureau/GPU réel et dans DayZ restent nécessaires.
+RC13 a réussi 64 tests natifs, 179 Python et 5 de l’assistant PBO par plateforme, les tests d’interface AppImage sous X11/Wayland et l’audit de l’environnement Windows portable. Les essais sur bureau/GPU réel et dans DayZ restent nécessaires.
 
 
 Si l’application démarre, utilisez Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP. Vérifiez l’aperçu local expurgé avant partage. Sinon, conservez l’erreur du terminal/lanceur et le journal précédent disponible ; les échecs très précoces peuvent ne pas être enregistrés.
@@ -48,3 +50,7 @@ Si l’application démarre, utilisez Menu → Help → Diagnostics & Troublesho
 ## RC12 — Noms PBO automatiques
 
 Retexture, Zombies et Animals : le nom de la collection détermine le fichier PBO (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). Dans Export settings, Rename PBO permet de le remplacer et Reset filename rétablit le nom automatique. Les valeurs par défaut inventory.pbo et vehicle.pbo restent inchangées. L’export principal attribue des identifiants internes uniques selon les identifiants du mod et du module. Les classes publiques, identifiants de slots et octets des textures sont conservés ; les dépendances et chemins internes sont adaptés. Ouvrez et enregistrez le projet, exportez dans un nouveau dossier, signez les PBO et remplacez les anciens sur serveur et client. Conservez l’identifiant principal et actualisez les dépendances externes anciennes.
+
+## RC13 — Couleurs et décalcomanies absentes après export
+
+RC13 rétablit les séparateurs de chemins natifs des textures et matériaux dans les PBO finaux, y compris les textures partagées ou réparties. Les créations enregistrées, classes, identifiants internes et positions des décalcomanies restent inchangés. Sauvegardez, ouvrez et enregistrez le projet, exportez vers un dossier vide, signez les PBO si nécessaire et remplacez les anciens fichiers côté serveur et client. Faites apparaître un nouvel objet et vérifiez son aspect dans l'inventaire, porté et dans le monde. Si des textures manquent, fournissez le PBO final et le RPT du client.

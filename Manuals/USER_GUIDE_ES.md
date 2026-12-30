@@ -1,8 +1,8 @@
 # DayZ Suite — Guía rápida
 
-**1.0.0 RC12 · 29 de diciembre de 2026**
+**1.0.0 RC13 · 30 de diciembre de 2026**
 
-RC11 está disponible para Windows y Linux. Se conservan las etiquetas inglesas de los controles. Algunas capturas reales son de versiones anteriores con controles vigentes; las novedades se explican en texto.
+RC13 es la versión candidata más reciente validada en privado para Windows y Linux; está pendiente la comprobación visual en el juego y la publicación. RC12 sigue siendo el último paquete público, pero las exportaciones principales afectadas pueden mostrar texturas ausentes. Conserve los proyectos y vuelva a exportar los mods afectados con RC13 cuando esté disponible. Se conservan las etiquetas inglesas de los controles. Algunas capturas reales son de versiones anteriores con controles vigentes; las novedades se explican en texto.
 
 ## 1. Instalación e inicio
 
@@ -140,3 +140,7 @@ Abre **Menu → Help → Diagnostics & Troubleshooting**. View application log, 
 ## RC12 — Nombres PBO automáticos
 
 Retexture, Zombies y Animals: el nombre de la colección determina el archivo PBO (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). En Export settings, Rename PBO permite sustituirlo y Reset filename restablece el nombre automático. Los valores predeterminados inventory.pbo y vehicle.pbo se mantienen. La exportación principal genera identidades internas únicas según los identificadores del mod y módulo. Conserva las clases públicas, los slots y los bytes de las texturas; actualiza dependencias y rutas internas. Abra y guarde el proyecto, exporte a una carpeta nueva, firme los PBO y reemplace los antiguos en servidor y cliente. Mantenga el identificador principal y actualice las dependencias externas antiguas.
+
+## RC13 — Colores y calcomanías ausentes después de exportar
+
+RC13 restaura los separadores de ruta nativos de texturas y materiales en los PBO finales, incluso con texturas compartidas o divididas. Los diseños guardados, clases, identificadores internos y posiciones de calcomanías no cambian. Haga una copia de seguridad, abra y guarde el proyecto, exporte a una carpeta vacía, firme los PBO si es necesario y sustituya todos los archivos antiguos en el servidor y cliente. Genere un objeto nuevo y compruebe su apariencia en inventario, equipado y en el mundo. Si faltan texturas, facilite el PBO final y el RPT del cliente.
