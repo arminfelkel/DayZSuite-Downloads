@@ -1,6 +1,6 @@
 # Screenshot notes
 
-Illustrations are real DayZ Suite captures, not simulated RC11 screens. Some were captured before RC3 and show the corresponding controls rather than the exact current labels. The guides indicate earlier captures where relevant. The batch-decal selection screenshot shows the tested multi-selection workflow. New images are cropped to emphasize controls and omit local paths. The original five previously published images remain available.
+Illustrations are real DayZ Suite captures, not simulated RC12 screens. Some were captured before RC3 and show the corresponding controls rather than the exact current labels. The guides indicate earlier captures where relevant. The batch-decal selection screenshot shows the tested multi-selection workflow. New images are cropped to emphasize controls and omit local paths. The original five previously published images remain available.
 
 | Screenshot | Subject |
 |---|---|
