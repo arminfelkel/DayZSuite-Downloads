@@ -1,28 +1,28 @@
 # DayZ Suite — Установка Linux
 
-**1.0.0 RC11 · 29 декабря 2026 г.**
+**1.0.0 RC12 · 29 декабря 2026 г.**
 
-- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage.sha256)
+- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage.sha256)
 
 Загрузите AppImage в папку с правом записи. В файловом менеджере откройте свойства → разрешения, разрешите запуск как программы и дважды щёлкните файл в режиме рабочего стола. Компиляция и Wine не нужны. Программа запуска предпочитает действующий композитор Wayland, использует XCB/XWayland при наличии DISPLAY как запасной вариант и учитывает явный QT_QPA_PLATFORM. При сбое запустите из терминала для диагностики; можно явно задать `QT_QPA_PLATFORM=xcb` или `QT_QPA_PLATFORM=wayland`. При проблемах с FUSE используйте извлечение AppImage. База — Ubuntu 24.04; Bazzite, SteamOS и другие дистрибутивы — целевые, но не сертифицированные платформы. Создавайте резервные копии, сканируйте только разрешённые локальные ресурсы DayZ/Workshop, проверяйте экспорт в игре.
 
 ```bash
-sha256sum -c DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage.sha256
-chmod +x DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage
-./DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage
+sha256sum -c DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage.sha256
+chmod +x DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage
+./DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage
 # FUSE fallback
-./DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage --appimage-extract-and-run
+./DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage --appimage-extract-and-run
 ```
 
 ![DayZ Suite](screenshots/home-studios.jpg)
 
 [Guide](USER_GUIDE_RU.md) · [Manual](USER_MANUAL_RU.md)
 
-Оба пакета содержат полные обновлённые руководства RC11 в папке Manuals; отдельный ZIP также доступен на странице релиза.
+Оба пакета содержат полные обновлённые руководства RC12 в папке Manuals; отдельный ZIP также доступен на странице релиза.
 
 
-RC11 прошёл 64 нативных, 173 Python-теста и 5 тестов PBO-помощника на каждой платформе; тесты AppImage под X11/Wayland и аудит переносимой среды Windows пройдены. Необходима проверка на реальном GPU/рабочем столе и в DayZ.
+RC12 прошёл 64 нативных, 178 Python-теста и 5 тестов PBO-помощника на каждой платформе; тесты AppImage под X11/Wayland и аудит переносимой среды Windows пройдены. Необходима проверка на реальном GPU/рабочем столе и в DayZ.
 
 
 Если приложение запускается, откройте Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP. Проверьте локальный очищенный предпросмотр перед отправкой. Иначе сохраните ошибку терминала/лаунчера и доступный предыдущий журнал; самые ранние ошибки могут не попасть в журнал.
@@ -45,3 +45,6 @@ RC11 прошёл 64 нативных, 173 Python-теста и 5 тестов P
 - **Размер экспорта:** В Collection Wizard → Mod setup нажмите **Optimize texture storage (protect decals)**: Auto DXT1/DXT5, LZO без потерь, максимум 2048 для подходящих непрозрачных цветовых текстур, совместное использование побайтно идентичных текстур. Настройки существующих проектов автоматически не меняются. Видимые декали, альфа-канал и связанные с материалами атласы транспорта сохраняют разрешение; кэш только ускоряет экспорт. Разделение PBO меняет структуру, а не сжатие. Сохраните и экспортируйте в новую папку. Примерный размер не прогнозирует итоговый PBO. **Extras/Texture_Encoding_Report.txt** содержит настройки, реальные форматы, размеры, сжатые mip-уровни и байты. Сравните два экспорта одного проекта.
 - Сделайте резервную копию перед обновлением. Старые версии могут не понимать новый порядок слотов. Композиция декалей, ориентация, маски и защитные правила кодирования не изменены.
 
+## RC12 — Автоматические имена PBO
+
+Retexture, Zombies и Animals: имя коллекции определяет имя PBO (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). В Export settings команда Rename PBO переопределяет имя, а Reset filename восстанавливает автоматическое имя. inventory.pbo и vehicle.pbo остаются стандартными. При мастер-экспорте внутренние идентификаторы аддонов уникальны для пары модуль/мод. Публичные классы, слоты и байты текстур сохраняются; внутренние зависимости и пути обновляются. Откройте и сохраните проект, экспортируйте в новую папку, подпишите PBO и замените старые файлы на сервере и клиенте. Сохраните ID основного мода и обновите внешние зависимости от старых имён.

@@ -1,6 +1,6 @@
 # DayZ Suite — Guía rápida
 
-**1.0.0 RC11 · 29 de diciembre de 2026**
+**1.0.0 RC12 · 29 de diciembre de 2026**
 
 RC11 está disponible para Windows y Linux. Se conservan las etiquetas inglesas de los controles. Algunas capturas reales son de versiones anteriores con controles vigentes; las novedades se explican en texto.
 
@@ -137,3 +137,6 @@ Abre **Menu → Help → Diagnostics & Troubleshooting**. View application log, 
 - **Almacenamiento:** En Collection Wizard → Mod setup, pulsa **Optimize texture storage (protect decals)** para seleccionar Auto DXT1/DXT5, LZO sin pérdida, máximo 2048 para texturas de color opacas aptas y compartir texturas idénticas byte a byte. No cambia automáticamente los proyectos existentes. Los decals visibles, alfa y atlas de vehículo vinculados a materiales conservan su resolución; la caché solo reduce el tiempo de exportación. Dividir PBO cambia la estructura, no la compresión. Guarda y exporta a otra carpeta. El tamaño ilustrativo no predice el PBO final. **Extras/Texture_Encoding_Report.txt** muestra los ajustes, formatos, dimensiones, mipmaps comprimidos y bytes reales. Compara dos exportaciones del mismo proyecto.
 - Haz una copia de seguridad antes de actualizar. Las versiones antiguas quizá no reconozcan el nuevo orden. Se conservan la composición de decals, orientación, máscaras y protecciones de codificación.
 
+## RC12 — Nombres PBO automáticos
+
+Retexture, Zombies y Animals: el nombre de la colección determina el archivo PBO (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). En Export settings, Rename PBO permite sustituirlo y Reset filename restablece el nombre automático. Los valores predeterminados inventory.pbo y vehicle.pbo se mantienen. La exportación principal genera identidades internas únicas según los identificadores del mod y módulo. Conserva las clases públicas, los slots y los bytes de las texturas; actualiza dependencias y rutas internas. Abra y guarde el proyecto, exporte a una carpeta nueva, firme los PBO y reemplace los antiguos en servidor y cliente. Mantenga el identificador principal y actualice las dependencias externas antiguas.

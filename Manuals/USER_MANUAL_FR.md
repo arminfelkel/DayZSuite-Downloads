@@ -1,6 +1,6 @@
 # DayZ Suite — Manuel utilisateur
 
-**1.0.0 RC11 · 29 décembre 2026**
+**1.0.0 RC12 · 29 décembre 2026**
 
 RC11 est disponible pour Windows et Linux. Les libellés anglais facilitent le repérage. Certaines captures réelles sont issues de versions antérieures avec les mêmes commandes ; les nouveautés sont décrites en texte.
 
@@ -164,3 +164,6 @@ Ouvrez **Menu → Help → Diagnostics & Troubleshooting**. View application log
 - **Stockage :** Dans Collection Wizard → Mod setup, choisir **Optimize texture storage (protect decals)** pour Auto DXT1/DXT5, LZO sans perte, limite 2048 pour les textures couleur opaques éligibles et partage des textures identiques octet par octet. Aucun changement automatique des projets existants. Les decals visibles, alpha et atlas de véhicules liés aux matériaux gardent leur résolution ; le cache accélère seulement l’export. La division des PBO change la structure, pas la compression. Enregistrer et exporter vers un nouveau dossier. La taille indicative ne prédit pas le PBO final. **Extras/Texture_Encoding_Report.txt** indique réglages, formats, dimensions, mipmaps compressés et octets réels. Comparer deux exports du même projet.
 - Sauvegarder avant mise à jour. Les anciennes versions peuvent ne pas reconnaître le nouvel ordre. Composition des decals, orientation, masques et protections d’encodage restent inchangés.
 
+## RC12 — Noms PBO automatiques
+
+Retexture, Zombies et Animals : le nom de la collection détermine le fichier PBO (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). Dans Export settings, Rename PBO permet de le remplacer et Reset filename rétablit le nom automatique. Les valeurs par défaut inventory.pbo et vehicle.pbo restent inchangées. L’export principal attribue des identifiants internes uniques selon les identifiants du mod et du module. Les classes publiques, identifiants de slots et octets des textures sont conservés ; les dépendances et chemins internes sont adaptés. Ouvrez et enregistrez le projet, exportez dans un nouveau dossier, signez les PBO et remplacez les anciens sur serveur et client. Conservez l’identifiant principal et actualisez les dépendances externes anciennes.

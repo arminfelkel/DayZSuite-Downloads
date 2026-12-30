@@ -1,28 +1,28 @@
 # DayZ Suite — Linux installation
 
-**1.0.0 RC11 · 29 December 2026**
+**1.0.0 RC12 · 29 December 2026**
 
-- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc11/DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage.sha256)
+- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage.sha256)
 
 Download the AppImage to a writable folder. In your file manager, open Properties → Permissions and enable executing the file as a program, then double-click from desktop mode. No compilation or Wine is needed. The launcher prefers a live Wayland compositor, falls back to XCB/XWayland when DISPLAY is available and respects an explicit QT_QPA_PLATFORM setting. If startup fails, run from a terminal to capture diagnostics; you may try `QT_QPA_PLATFORM=xcb` or `QT_QPA_PLATFORM=wayland` explicitly. On systems without working FUSE, try the AppImage extraction fallback. The build uses Ubuntu 24.04 as a baseline; Bazzite, SteamOS and other distributions are targets, not certified platforms. Back up projects, scan only authorized local DayZ/Workshop assets, and test exports in DayZ.
 
 ```bash
-sha256sum -c DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage.sha256
-chmod +x DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage
-./DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage
+sha256sum -c DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage.sha256
+chmod +x DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage
+./DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage
 # FUSE fallback
-./DayZSuite-1.0.0-rc11-Linux-x86_64.AppImage --appimage-extract-and-run
+./DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage --appimage-extract-and-run
 ```
 
 ![DayZ Suite](screenshots/home-studios.jpg)
 
 [Guide](USER_GUIDE.md) · [Manual](USER_MANUAL.md)
 
-Both packages include the full updated RC11 manuals in the Manuals folder; a separate manuals ZIP is also available from the release.
+Both packages include the full updated RC12 manuals in the Manuals folder; a separate manuals ZIP is also available from the release.
 
 
-RC11 passed 64 native, 173 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
+RC12 passed 64 native, 178 Python and 5 PBO-helper tests per platform; the packaged Linux AppImage passed X11 and Wayland UI smoke tests, and the Windows portable runtime audit passed. Physical desktop/GPU and DayZ tests remain required.
 
 
 If the application opens, use Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP. Review the local redacted preview before sharing. If it cannot start, keep the terminal/launcher error and any available previous-session log; very early startup failures may not be captured.
@@ -45,3 +45,6 @@ If the application opens, use Menu → Help → Diagnostics & Troubleshooting �
 - **Storage:** In Collection Wizard → Mod setup, click **Optimize texture storage (protect decals)** to select Auto DXT1/DXT5, optional lossless LZO, max 2048 for eligible opaque colour textures and byte-identical sharing. It does not force a profile on existing projects. Visible decals, alpha and material-linked vehicle atlases keep original resolution; cache reuse only speeds subsequent exports. Split PBOs changes layout, not compression. Save and export to a fresh folder. The illustrative size is not a final PBO estimate: multiple texture slots and original 4096 textures can be larger. Read **Extras/Texture_Encoding_Report.txt** for the requested settings, actual PAA formats, dimensions, compressed mipmaps and bytes. Compare original and optimized exports of the same saved project.
 - Back up projects before upgrading. Old builds may not understand a saved slot-order preference. Existing decal composition, orientation, masks and texture encoding safeguards are unchanged.
 
+## RC12 — Automatic PBO filenames and unique addon identities
+
+Retexture, Zombies and Animals: the collection name now determines the default exported PBO filename (RC_SpecialItems_Gear → rc_specialitems_gear.pbo). Export settings → Collection names and PBO filenames: Rename PBO overrides the default; Reset filename restores it. Inventory and vehicle defaults remain inventory.pbo and vehicle.pbo. Master export now assigns a unique internal addon identity based on the master mod identifier and the original module identifier. Public classnames, slot IDs and texture bytes remain unchanged; linked inventory dependencies and generated resource paths are updated. Reopen the old project, save, export to a clean folder, sign the new PBOs and replace obsolete PBOs on server and client. Keep the master identifier stable; external addons that explicitly depend on an old internal addon name must be updated.

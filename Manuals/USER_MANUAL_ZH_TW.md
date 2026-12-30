@@ -1,6 +1,6 @@
 # DayZ Suite — 使用者手冊
 
-**1.0.0 RC11 · 2026 年 12 月 29 日**
+**1.0.0 RC12 · 2026 年 12 月 29 日**
 
 RC11 現已提供 Windows 與 Linux 版本。保留英文介面名稱以便在不同語言中辨識功能。部分真實截圖來自具相同控制項的舊版；新功能以文字說明。
 
@@ -164,3 +164,6 @@ RC11 每個平台通過 64 個原生測試、173 個 Python 測試及 5 個 PBO 
 - **儲存空間：** 在 Collection Wizard → Mod setup 按 **Optimize texture storage (protect decals)**，選擇 Auto DXT1/DXT5、無失真 LZO、符合條件的不透明色彩材質最高 2048，以及共享位元組完全相同的材質。既有專案不會自動變更。可見貼花、Alpha 及連結材質的車輛圖集會保留原解析度；快取只加快匯出。PBO 分割改變結構而非壓縮。儲存並匯出到新資料夾。示例大小並非最終 PBO 大小預測；**Extras/Texture_Encoding_Report.txt** 提供設定、實際 PAA 格式、尺寸、壓縮 mipmap 及位元組數。請比較同一儲存專案的原始及最佳化匯出。
 - 更新前備份專案。舊版可能無法識別新插槽排序。貼花合成、方向、遮罩及編碼保護維持不變。
 
+## RC12 — 自動 PBO 檔名
+
+Retexture、Zombies 和 Animals：集合名稱決定預設 PBO 檔名（RC_SpecialItems_Gear → rc_specialitems_gear.pbo）。在 Export settings 中，Rename PBO 可覆寫檔名，Reset filename 可恢復自動命名。inventory.pbo 和 vehicle.pbo 的預設名稱保持不變。主專案匯出會根據模組與主模組識別名稱產生唯一的內部 addon 識別名稱。公開類別、插槽 ID 與材質位元組保持不變；內部依賴及資源路徑會更新。重新開啟並儲存舊專案，匯出至新資料夾，簽署新 PBO，並在伺服器與用戶端取代舊檔案。保持主模組識別名稱不變，並更新引用舊 addon 名稱的外部依賴。
