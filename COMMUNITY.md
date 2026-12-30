@@ -8,7 +8,7 @@ Welcome to the DayZ Suite community. It is independent freeware for Windows and 
 
 When reporting a problem, share only what helps reproduce it:
 
-1. DayZ Suite version (e.g. 1.0.0 RC12 public or RC13 test candidate), operating system/distribution and, if relevant, GPU.
+1. DayZ Suite version (e.g. 1.0.0 RC13 public release candidate), operating system/distribution and, if relevant, GPU.
 2. Studio or menu, steps to reproduce, expected result and actual result.
 3. If helpful, a screenshot or relevant excerpt from the export report, with personal paths and private details removed.
 

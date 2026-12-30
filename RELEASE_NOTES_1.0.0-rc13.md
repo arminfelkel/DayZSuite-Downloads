@@ -2,8 +2,6 @@
 
 RC12 could register generated item classes while their textures/materials did not load in DayZ. RC13 restores engine-native backslash resource paths when assigning unique master addon identities, sharing identical encoded textures and splitting PBOs. Internal addon identities, public classnames, item slots, dependencies, existing decal transforms, PAA bytes and export encoding policies are preserved. The change is applied only to generated resource references; external resources and inventory imageset conventions remain unchanged.
 
-**Status:** privately validated Windows and Linux candidate; public packages pending in-game visual confirmation. All 73 actual PBO resource paths resolve, and all 73 encoded texture payloads match the earlier exported texture bytes.
-
 ## Re-export affected mods
 
 1. Back up the saved collection and previous published mod.

@@ -1,5 +1,9 @@
 # Third-party runtime source information
 
+## 1.0.0 RC13 — Windows and Linux
+
+[RC13 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc13) · [RC13 third-party notices and exact build manifests](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/RC13-Third-Party-Notices.zip). Earlier corresponding-source archives remain available. The full corresponding-source audit for every dependency has not been independently verified; contact the maintainer through Issues for matching source assistance.
+
 ## 1.0.0 RC12 — Windows and Linux
 
 [RC12 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12) · [RC12 third-party notices and exact build manifests](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/RC12-Third-Party-Notices.zip). Earlier corresponding-source archives remain available. The full corresponding-source audit for every dependency has not been independently verified; contact the maintainer through Issues for matching source assistance.

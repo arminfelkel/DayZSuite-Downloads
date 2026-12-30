@@ -1,11 +1,11 @@
 # DayZ Suite — Changelog
 
-## 1.0.0 RC13 — validated private candidate (Windows x64 and Linux x86_64)
+## 1.0.0 RC13 — public release candidate (Windows x64 and Linux x86_64)
 
 - Repair engine-native texture and material references through addon namespacing, identical-texture sharing and PBO splitting; preserve classnames, decal transforms, encoding policies and PAA bytes.
 - All 73 references in representative real exported PBOs resolve to the corresponding packed PAA with identical payload hashes.
 - Both platforms passed 64 native, 179 Python and 5 PBO-helper tests each; packaged runtime checks passed. Physical desktop and in-game verification remain outstanding.
-- [Repair instructions](RELEASE_NOTES_1.0.0-rc13.md) · [Candidate manifest](RELEASE_MANIFEST_1.0.0-rc13.md) · [Updated manuals in six languages](Manuals/README.md). RC12 remains the last public package.
+- [Repair instructions](RELEASE_NOTES_1.0.0-rc13.md) · [Release manifest](RELEASE_MANIFEST_1.0.0-rc13.md) · [Updated manuals in six languages](Manuals/README.md). RC13 supersedes RC12.
 
 ## 1.0.0 RC12 — Windows x64 and Linux x86_64
 
