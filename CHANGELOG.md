@@ -1,5 +1,13 @@
 # DayZ Suite — Changelog
 
+## 1.0.0 RC12 — Windows x64 and Linux x86_64
+
+- Default collection-derived PBO filenames for Retexture, Zombies and Animals, with explicit override and reset; inventory and vehicle defaults retained.
+- Unique internal master/module addon identities, updated CfgPatches and dependent resource paths; existing public classnames, inventory slot IDs and texture bytes preserved.
+- Reopen, save and re-export existing projects; replace obsolete PBOs and update external references to old addon identities.
+- Both platforms passed 64 native, 178 Python and 5 helper tests each; package checks passed. Physical desktop and DayZ validation remain required.
+- All 24 guides and manuals updated in six languages. [RC12 release](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12) · [Manifest](RELEASE_MANIFEST_1.0.0-rc12.md).
+
 ## 1.0.0 RC11 — Windows x64 and Linux x86_64
 
 - Viewport-first zoomable colour picker (up to 1600%), panning and exact rendered pixel sampling, including on Wayland.
@@ -98,3 +106,4 @@
 - Existing equipment collections, masks and export engine remain unchanged by this update.
 
 The candidate was built and tested in CI, but physical Windows/GPU and in-game verification remain required. Public binary distribution is pending review of dependency licenses.
+
