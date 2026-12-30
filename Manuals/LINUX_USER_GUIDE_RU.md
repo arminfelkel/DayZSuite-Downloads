@@ -2,26 +2,24 @@
 
 **1.0.0 RC13 · 30 декабря 2026 г.**
 
-RC13 — последний кандидат для Windows и Linux, прошедший приватную проверку; визуальная проверка в игре и публикация ещё ожидаются. RC12 остаётся последним публичным пакетом, но в затронутых мастер-экспортах могут отсутствовать текстуры. Сохраните проекты и повторите экспорт в RC13, когда он станет доступен.
-
-- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage.sha256)
+- [AppImage x86_64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Linux-x86_64.AppImage)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Linux-x86_64.AppImage.sha256)
 
 Загрузите AppImage в папку с правом записи. В файловом менеджере откройте свойства → разрешения, разрешите запуск как программы и дважды щёлкните файл в режиме рабочего стола. Компиляция и Wine не нужны. Программа запуска предпочитает действующий композитор Wayland, использует XCB/XWayland при наличии DISPLAY как запасной вариант и учитывает явный QT_QPA_PLATFORM. При сбое запустите из терминала для диагностики; можно явно задать `QT_QPA_PLATFORM=xcb` или `QT_QPA_PLATFORM=wayland`. При проблемах с FUSE используйте извлечение AppImage. База — Ubuntu 24.04; Bazzite, SteamOS и другие дистрибутивы — целевые, но не сертифицированные платформы. Создавайте резервные копии, сканируйте только разрешённые локальные ресурсы DayZ/Workshop, проверяйте экспорт в игре.
 
 ```bash
-sha256sum -c DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage.sha256
-chmod +x DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage
-./DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage
+sha256sum -c DayZSuite-1.0.0-rc13-Linux-x86_64.AppImage.sha256
+chmod +x DayZSuite-1.0.0-rc13-Linux-x86_64.AppImage
+./DayZSuite-1.0.0-rc13-Linux-x86_64.AppImage
 # FUSE fallback
-./DayZSuite-1.0.0-rc12-Linux-x86_64.AppImage --appimage-extract-and-run
+./DayZSuite-1.0.0-rc13-Linux-x86_64.AppImage --appimage-extract-and-run
 ```
 
 ![DayZ Suite](screenshots/home-studios.jpg)
 
 [Guide](USER_GUIDE_RU.md) · [Manual](USER_MANUAL_RU.md)
 
-Приватные тестовые пакеты RC13 содержат инструкции по исправлению. Публичные пакеты RC12 и их ZIP руководств остаются архивными; онлайн-руководства описывают RC13. До публикации RC13 ссылки и примеры команд используют публичные имена файлов RC12. Для приватного теста RC13 используйте его фактические имена файлов.
+Оба пакета содержат полные обновлённые руководства RC13 в папке Manuals; отдельный ZIP также доступен на странице релиза.
 
 
 RC13 прошёл 64 нативных, 179 Python-теста и 5 тестов PBO-помощника на каждой платформе; тесты AppImage под X11/Wayland и аудит переносимой среды Windows пройдены. Необходима проверка на реальном GPU/рабочем столе и в DayZ.

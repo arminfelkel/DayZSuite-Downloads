@@ -2,16 +2,16 @@
 
 **1.0.0 RC13 · 30 de diciembre de 2026**
 
-RC13 es la versión candidata más reciente validada en privado para Windows y Linux; está pendiente la comprobación visual en el juego y la publicación. RC12 sigue siendo el último paquete público, pero las exportaciones principales afectadas pueden mostrar texturas ausentes. Conserve los proyectos y vuelva a exportar los mods afectados con RC13 cuando esté disponible.
+RC13 es la versión portátil x64 actual de Windows.
 
-- [RC12 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12)
-- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip.sha256)
+- [RC13 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc13)
+- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Windows-x64.zip)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Windows-x64.zip.sha256)
 
-1. Descarga el ZIP completo y la suma de comprobación de la página de la versión. Compara SHA-256 en PowerShell con DayZSuite-1.0.0-rc12-Windows-x64.zip.sha256. Si no coincide, vuelve a descargarlo.
+1. Descarga el ZIP completo y la suma de comprobación de la página de la versión. Compara SHA-256 en PowerShell con DayZSuite-1.0.0-rc13-Windows-x64.zip.sha256. Si no coincide, vuelve a descargarlo.
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc12-Windows-x64.zip
+   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc13-Windows-x64.zip
    ```
 
 2. Extrae todos los archivos en una carpeta con permisos de escritura, p. ej. Documents\DayZSuite-RC13. Ejecuta allí Run-DayZSuite.cmd, no dentro del ZIP. Mantén juntos el EXE, DLL, complementos Qt, Python y herramientas auxiliares. Normalmente no requiere instalador ni privilegios de administrador. No sobrescribas proyectos existentes.
@@ -21,10 +21,10 @@ RC13 es la versión candidata más reciente validada en privado para Windows y L
 
 [Guía](USER_GUIDE_ES.md) · [Manual](USER_MANUAL_ES.md)
 
-Los paquetes privados de prueba de RC13 incluyen las instrucciones de reparación. Los paquetes públicos de RC12 y su ZIP de manuales son históricos; las guías en línea describen RC13. Hasta la publicación de RC13, los enlaces y comandos de ejemplo utilizan los nombres públicos de RC12. Para probar RC13 en privado, utilice sus nombres reales.
+Ambos paquetes incluyen los manuales RC13 completos en la carpeta Manuals; también hay un ZIP de manuales separado en la página de la versión.
 
 
-RC13 superó 64 pruebas nativas, 179 de Python y 5 del auxiliar PBO por plataforma, además de las pruebas de interfaz del AppImage en X11/Wayland y la auditoría del entorno portátil Windows. Se requieren pruebas con escritorio/GPU reales y en DayZ.
+RC13 superó 64 pruebas nativas, 178 de Python y 5 del auxiliar PBO por plataforma, además de las pruebas de interfaz del AppImage en X11/Wayland y la auditoría del entorno portátil Windows. Se requieren pruebas con escritorio/GPU reales y en DayZ.
 
 
 Si la aplicación inicia, abre Menu → Help → Diagnostics & Troubleshooting → Export troubleshooting ZIP. Revisa la vista local censurada antes de compartirla. Si no inicia, conserva el error de terminal/lanzador y el registro anterior disponible; los fallos muy tempranos pueden no registrarse.

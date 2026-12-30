@@ -2,16 +2,16 @@
 
 **1.0.0 RC13 · 30 декабря 2026 г.**
 
-RC13 — последний кандидат для Windows и Linux, прошедший приватную проверку; визуальная проверка в игре и публикация ещё ожидаются. RC12 остаётся последним публичным пакетом, но в затронутых мастер-экспортах могут отсутствовать текстуры. Сохраните проекты и повторите экспорт в RC13, когда он станет доступен.
+RC13 — актуальная переносимая версия Windows x64.
 
-- [RC12 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12)
-- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip.sha256)
+- [RC13 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc13)
+- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Windows-x64.zip)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Windows-x64.zip.sha256)
 
-1. Загрузите полный ZIP и контрольную сумму со страницы релиза. Сравните SHA-256 в PowerShell со строкой DayZSuite-1.0.0-rc12-Windows-x64.zip.sha256. При несовпадении загрузите снова.
+1. Загрузите полный ZIP и контрольную сумму со страницы релиза. Сравните SHA-256 в PowerShell со строкой DayZSuite-1.0.0-rc13-Windows-x64.zip.sha256. При несовпадении загрузите снова.
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc12-Windows-x64.zip
+   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc13-Windows-x64.zip
    ```
 
 2. Распакуйте все файлы в доступную для записи папку, например Documents\DayZSuite-RC13. Запускайте Run-DayZSuite.cmd из этой папки, а не из ZIP. Не разделяйте EXE, DLL, плагины Qt, Python и вспомогательные программы. Обычно установщик и права администратора не нужны. Не перезаписывайте проекты.
@@ -21,7 +21,7 @@ RC13 — последний кандидат для Windows и Linux, проше
 
 [Руководство](USER_GUIDE_RU.md) · [Справочник](USER_MANUAL_RU.md)
 
-Приватные тестовые пакеты RC13 содержат инструкции по исправлению. Публичные пакеты RC12 и их ZIP руководств остаются архивными; онлайн-руководства описывают RC13. До публикации RC13 ссылки и примеры команд используют публичные имена файлов RC12. Для приватного теста RC13 используйте его фактические имена файлов.
+Оба пакета содержат полные обновлённые руководства RC13 в папке Manuals; отдельный ZIP также доступен на странице релиза.
 
 
 RC13 прошёл 64 нативных, 179 Python-теста и 5 тестов PBO-помощника на каждой платформе; тесты AppImage под X11/Wayland и аудит переносимой среды Windows пройдены. Необходима проверка на реальном GPU/рабочем столе и в DayZ.

@@ -2,16 +2,16 @@
 
 **1.0.0 RC13 · 2026 年 12 月 30 日**
 
-RC13 是 Windows 與 Linux 最新的私人驗證候選版本，尚待遊戲內外觀確認及公開發布。RC12 仍是最新公開套件，但受影響的主專案匯出可能遺失貼圖。請保留既有專案，待 RC13 可用時重新匯出受影響的模組。
+RC13 為目前的 Windows x64 可攜式版本。
 
-- [RC12 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12)
-- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip.sha256)
+- [RC13 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc13)
+- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Windows-x64.zip)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Windows-x64.zip.sha256)
 
-1. 從版本頁下載完整 ZIP 與校驗碼。在 PowerShell 比較 SHA-256 與 DayZSuite-1.0.0-rc12-Windows-x64.zip.sha256 內的值。不一致時重新下載。
+1. 從版本頁下載完整 ZIP 與校驗碼。在 PowerShell 比較 SHA-256 與 DayZSuite-1.0.0-rc13-Windows-x64.zip.sha256 內的值。不一致時重新下載。
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc12-Windows-x64.zip
+   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc13-Windows-x64.zip
    ```
 
 2. 將所有檔案解壓到可寫入的資料夾，例如 Documents\DayZSuite-RC13。在該資料夾啟動 Run-DayZSuite.cmd，不要在 ZIP 內直接執行。EXE、DLL、Qt 外掛、Python 及輔助工具必須放在一起。通常不需要安裝程式或系統管理員權限。勿覆蓋既有專案。
@@ -21,7 +21,7 @@ RC13 是 Windows 與 Linux 最新的私人驗證候選版本，尚待遊戲內�
 
 [指南](USER_GUIDE_ZH_TW.md) · [手冊](USER_MANUAL_ZH_TW.md)
 
-RC13 私人測試套件包含修復指引。公開的 RC12 套件與手冊 ZIP 為歷史版本；線上指南描述 RC13。在 RC13 公開前，下載連結與範例指令使用 RC12 公開檔名。測試私人 RC13 時請使用其實際檔名。
+兩種套件均在 Manuals 資料夾內附完整 RC13 更新手冊；版本頁另提供獨立手冊 ZIP。
 
 
 RC13 每個平台通過 64 個原生測試、179 個 Python 測試及 5 個 PBO 輔助測試；Linux AppImage 亦通過 X11/Wayland 介面冒煙測試，Windows 通過可攜執行環境稽核。仍需實體桌面/GPU 與 DayZ 遊戲測試。

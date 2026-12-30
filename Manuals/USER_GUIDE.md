@@ -2,7 +2,7 @@
 
 **1.0.0 RC13 · 30 December 2026**
 
-RC13 is the latest privately validated candidate for Windows and Linux, pending an in-game visual check and public release. RC12 remains the last public package, but affected master exports may have missing textures. Keep existing projects; use RC13 to re-export affected mods when available. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
+RC13 is available for Windows and Linux. English UI labels are shown for orientation in every language. Some real screenshots are from earlier builds with the same controls; newer controls are explained in text.
 
 ## 1. Install and open
 

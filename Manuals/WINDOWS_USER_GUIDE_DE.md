@@ -2,16 +2,16 @@
 
 **1.0.0 RC13 · 30. Dezember 2026**
 
-RC13 ist der neueste privat validierte Kandidat für Windows und Linux. Die visuelle Prüfung im Spiel und die öffentliche Freigabe stehen noch aus. RC12 ist das letzte öffentlich verfügbare Paket; bei betroffenen Master-Exporten können Texturen fehlen. Bestehende Projekte behalten und betroffene Mods mit RC13 erneut exportieren, sobald es verfügbar ist.
+RC13 ist die aktuelle portable Windows-x64-Version.
 
-- [RC12 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc12)
-- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip)
-- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc12/DayZSuite-1.0.0-rc12-Windows-x64.zip.sha256)
+- [RC13 — Windows x64](https://github.com/arminfelkel/DayZSuite-Downloads/releases/tag/v1.0.0-rc13)
+- [ZIP](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Windows-x64.zip)
+- [SHA-256](https://github.com/arminfelkel/DayZSuite-Downloads/releases/download/v1.0.0-rc13/DayZSuite-1.0.0-rc13-Windows-x64.zip.sha256)
 
-1. Komplettes ZIP und Prüfsumme von der Release-Seite laden. In PowerShell SHA-256 mit der Zeile in DayZSuite-1.0.0-rc12-Windows-x64.zip.sha256 vergleichen. Bei Abweichung erneut laden.
+1. Komplettes ZIP und Prüfsumme von der Release-Seite laden. In PowerShell SHA-256 mit der Zeile in DayZSuite-1.0.0-rc13-Windows-x64.zip.sha256 vergleichen. Bei Abweichung erneut laden.
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc12-Windows-x64.zip
+   Get-FileHash -Algorithm SHA256 .\DayZSuite-1.0.0-rc13-Windows-x64.zip
    ```
 
 2. Alle Dateien in einen beschreibbaren Ordner entpacken, z. B. Documents\DayZSuite-RC13. Dort Run-DayZSuite.cmd starten, nicht im ZIP. EXE, DLLs, Qt-Plugins, Python und Hilfsprogramme zusammenlassen. Normalerweise sind weder Installer noch Administratorrechte nötig. Bestehende Projekte nicht überschreiben.
@@ -21,7 +21,7 @@ RC13 ist der neueste privat validierte Kandidat für Windows und Linux. Die visu
 
 [Anleitung](USER_GUIDE_DE.md) · [Handbuch](USER_MANUAL_DE.md)
 
-Die privaten RC13-Testpakete enthalten Reparaturhinweise. Die öffentlichen RC12-Pakete samt Handbuch-ZIP bleiben historisch; die Online-Anleitungen beschreiben RC13. Bis zur Veröffentlichung von RC13 verwenden Downloadlinks und Beispielbefehle öffentliche RC12-Dateinamen. Für den privaten RC13-Test die tatsächlichen Dateinamen verwenden.
+Beide Pakete enthalten die vollständigen aktualisierten RC13-Handbücher im Ordner Manuals; ein separates Handbuch-ZIP ist ebenfalls auf der Release-Seite verfügbar.
 
 
 RC13 bestand je Plattform 64 native, 179 Python- und 5 PBO-Hilfstests; AppImage-UI-Tests unter X11/Wayland und die Windows-Laufzeitprüfung waren erfolgreich. Physische Desktop-/GPU- und DayZ-Tests bleiben erforderlich.
